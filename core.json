@@ -1,0 +1,34 @@
+{
+    "physical": {
+        "life": {"$template":"$amount"},
+        "health": {"$template":"$amount"},
+        "soul": {"$template":"$amount"},
+        "absorption": {"$template":"$amount"}
+    },
+    "protection": {
+        "defence": {"$template":"$amount"},
+        "armor": {"$template":"$amount"}
+    },
+    "energy": {
+        "mana": {"$template":"$amount"},
+        "stamina": {"$template":"$amount"},
+        "hunger": {"$template":"$amount"},
+        "charge": {"$template":"$amount"}
+    },
+    "movement": {
+        "evasion": {"$template":"$amount"},
+        "speed": {"$template":"$amount"}
+    },
+    
+    "experience": {
+        "level": {"$template":"$amount"},
+        "promotion": {"$template":"$amount"},
+        "xp": {"$template":"$amount"}
+    
+    },
+    "combat": {
+        "usage": {"$template":"$amount"},
+        "range": {"$template":"$amount"},
+        "accuracy": {"$template":"$amount"}
+    }
+}

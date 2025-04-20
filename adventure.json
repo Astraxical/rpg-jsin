@@ -1,0 +1,35 @@
+{
+    "identity": {"$template":"$identity"},
+    "partysize": 0,
+    "partyrequirement": {
+        "min": 0,
+        "max": 0
+    },
+    "description": {
+        "text": "---",
+        "ingame": "---"
+    },
+    "time": {
+    "timelimit": 0,
+    "uptime": 0,
+    "start": 0,
+    "end": 0
+    },
+    "status": {
+    "active": {
+        "isactive": false,
+        "givenon": 0,
+        "isstarted": false,
+        "date": 0
+    },
+    "failed": {
+        "isfailed": false,
+        "date": 0,
+        "reason": {}
+    },
+    "complete": {
+        "iscomplete": false,
+        "date": 0
+    }
+    }
+}

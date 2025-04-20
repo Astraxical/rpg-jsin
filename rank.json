@@ -1,0 +1,6 @@
+{
+    "Bronze": {"$template":"$class"},
+    "Silver": {"$template":"$class"},
+    "Gold": {"$template":"$class"},
+    "Platinum": {"$template":"$class"}
+}

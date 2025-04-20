@@ -1,0 +1,22 @@
+{
+      "combat": {
+        "melee": 10,
+        "ranged": 10,
+        "magic": 10
+      },
+      "survival": {
+        "fishing": 10,
+        "hunting": 10,
+        "foraging": 10
+      },
+      "crafting": {
+        "blacksmithing": 10,
+        "enchanting": 10,
+        "cooking": 10
+      },
+      "social": {
+        "persuasion": 10,
+        "intimidation": 10,
+        "deception": 10
+      }
+}

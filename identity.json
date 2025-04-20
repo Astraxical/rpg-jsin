@@ -1,0 +1,46 @@
+{
+    "local": {
+        "name": "---",
+        "displayName": "---",
+        "nickname": "---",
+        "ingame": "---"
+    },
+    "identifer": {
+        "id": "---",
+        "global": "---",
+        "trigger": "---",
+        "index": "---",
+        "grade":"---",
+        "exclusive": "---",
+        "legacy": "---",
+        "control": "---",
+        "lock": "---",
+        "creature": "---",
+        "auth":"---",
+        "error": "---",
+        "ledger": "---"
+    },
+    "creature": {
+        "race": "---",
+        "gender": "---",
+        
+    },
+    "speration": {
+        "archetype": "---",
+        "category": "---",
+        "type": "---",
+        "rarity": "---",
+        "tier": "---",
+        "rank": "---",
+        "star": "---",
+        "class": "---",
+        "material": "---",
+        "limited": "---",
+        "set": "---",
+        "placement": "---"
+    },
+    "auth": {
+        "platform": "---",
+        "OAuth": "---"
+    }
+}

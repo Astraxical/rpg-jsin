@@ -1,0 +1,28 @@
+{
+    "activated": false,
+    "identity": {"$template":"$identity"},
+    "apikey": "---",
+    "client": {
+        "id": "---",
+        "password": "---",
+        "auth": "---"
+    },
+    "ratelimit": {
+        "max": 0,
+        "cur": 0,
+        "e": 1000,
+        "lastupdate": 0
+    },
+    "ips": ["---"],
+    "blacklist": {
+        "active": false,
+        "until": 0,
+        "counter": 0,
+        "poison": false,
+        "reason": [
+            "---"
+        ],
+        "note": ["---"]
+    },
+    "note": ["---"]
+}

@@ -1,0 +1,58 @@
+{
+    "identity": {"$template":"$identity"},
+    "core": {"$template":"$core"},
+    "description": {
+        "text": "---",
+        "ingame": "---"
+    },
+    "priority": 0,
+    "active": false,
+    "curse": false,
+    "condition": ["---"],
+    "activation": {
+        "type": "---",
+        "casting_time": 0,
+    },
+    
+    "attack_type": "???",
+    "area_of_effect": {
+        "type": "---",
+        "size": 0
+    },
+    "time": {"$template":"$time"}
+    "power": 0,
+    "target": "---",
+    "visuals": {},
+    "interactions": {
+        "mouse": {
+            "left": {
+                "normal": "---",
+                "control": "---",
+                "hold": "---"
+            },
+            "middle": {
+                "normal": "---",
+                "control": "---",
+                "hold": "---"
+            },
+            "right": {
+                "normal": "---",
+                "control": "---",
+                "hold": "---"
+            }
+        },
+    },
+    "sequence": {
+        "---": {
+            "action": 0,
+            "index": "---",
+            "name": "---",
+            "cooldown": 0
+        }
+    },
+    "payload": [
+        {
+            "action": 0
+        }
+    ]
+}

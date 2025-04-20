@@ -1,0 +1,22 @@
+{
+        "identity": {"$template":"$identity"}
+        "rank": "---",
+        "placement": "---",
+        "completionrate": "avalable_after_5_quest",
+        "lastupdate": 0,
+        "promotion": {
+            "max": 0,
+            "cur": 0,
+            "min": 0
+        },
+        "result": {
+            "complete": 0,
+            "active": 0,
+            "failed": 0
+        },
+        "list": {
+            "complete": [],
+            "active": [],
+            "failed": []
+        }
+    }

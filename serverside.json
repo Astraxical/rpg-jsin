@@ -1,0 +1,33 @@
+{   
+    "serversync": {
+        "game":{
+            "Year": 0,
+            "Season": 0,
+            "Day": 0,
+            "Hour": 0,
+            "Minute": 0,
+            "Second": 0
+        }
+    },
+    "player": ["---"],
+    "gift": ["---"],
+    "item": ["---"],
+    "magic": ["---"],
+    "skill": ["---"],
+    "storage": ["---"],
+    "bank": ["---"],
+    "dungion": ["---"],
+    "achievement": ["---"],
+    "badge":["---"],
+    "transaction": ["---"],
+    "event": ["---"],
+    "grouping": {
+        "guild": ["---"],
+        "party": ["---"]
+    },
+    "moderation":{
+        "punishment": ["---"],
+        "notes": ["---"],
+        "flags": ["---"],
+    },
+}

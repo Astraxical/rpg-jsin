@@ -1,0 +1,21 @@
+{
+        "enable": [],
+        "storage": {
+            "ability": [],
+            "spells": [],
+            "skills": [],
+            "card": [],
+            "magic": [],
+            "sense": []
+        },
+        "perks": {
+            "passive": [],
+            "active ": [],
+            "weapon": [],
+            "curse": [],
+            "craft": [],
+            "special": [],
+            "extra": [], 
+            "summoned": []
+        }
+    }

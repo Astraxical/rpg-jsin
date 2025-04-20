@@ -1,0 +1,68 @@
+{
+    "head": {
+        "top": {"$template":"$item"},
+        "face": {
+            "eyes": {
+                "left": {"$template":"$item"},
+                "right": {"$template":"$item"}
+            },
+            "ears": {
+                "left": {"$template":"$item"},
+                "right": {"$template":"$item"}
+            },
+            "cheek":{
+                "left": {"$template":"$item"},
+                "right": {"$template":"$item"}
+            }
+        },
+        "neck":{"$template":"$item"}
+    },
+    "body": {"$template":"$item"},
+    "arms": {
+        "shoulder": {
+                "left": {"$template":"$item"},
+                "right": {"$template":"$item"}
+            },
+        "arm": {
+            "forearm": {
+                "left": {"$template":"$item"},
+                "right": {"$template":"$item"}
+            },
+            "backarm": {
+                "left": {"$template":"$item"},
+                "right": {"$template":"$item"}
+            }
+        },
+        "hand": {
+           "left": {
+                "thumb": {"$template":"$item"},
+                "point": {"$template":"$item"},
+                "index": {"$template":"$item"},
+                "ring": {"$template":"$item"},
+                "pinky": {"$template":"$item"}
+            },
+           "right": {
+                "thumb": {"$template":"$item"},
+                "point": {"$template":"$item"},
+                "index": {"$template":"$item"},
+                "ring": {"$template":"$item"},
+                "pinky": {"$template":"$item"}
+            }
+            
+        }
+    },
+    "leg": {
+        "thigh": {
+                "left": {"$template":"$item"},
+                "right": {"$template":"$item"}
+            },
+        "ankle": {
+                "left": {"$template":"$item"},
+                "right": {"$template":"$item"}
+            },
+        "foot": {
+                "left": {"$template":"$item"},
+                "right": {"$template":"$item"}
+            }
+    },
+}

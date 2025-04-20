@@ -1,0 +1,45 @@
+{
+    "identity": {"$template":"$identity"},
+    "core": {"$template":"$core"},
+    "loc": {"$template":"$loc"},
+    "size": 0,
+    "profession": [],
+    "reputation": {"$template":"$reputation"},
+    "weaponlocked": {
+        "weapon": {"$template":"$wardrobe"},
+        "start": 0,
+        "end": 0
+    },
+    "equipment": {"$template":"$wardrobe"},
+    "affinity": [],
+    "currency": [],
+    "items": {
+        "inventory": [],
+        "wardrobe": [],
+        "accessories": [],
+        "quiver": [],
+        "itembox": []
+    },
+    "attributes": {"$template":"$attributes"},
+    "job":{"$template":"$job"},
+    "skills": {
+        "basic": [],
+        "unique": [],
+        "curse": [],
+    },
+    "pets": {
+        "limit": 0,
+        "storage": []
+    },
+    "quest": {"$template":"$records"},
+    "body": {
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+    },
+    "statistic": {"$template":"$statistic"},
+    "flags": [],
+    "stats": {"$template":"$stats"},
+    "loot": [],
+    "behavior": {"$template":"$behavior"}
+}

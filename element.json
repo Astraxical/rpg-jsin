@@ -1,0 +1,17 @@
+{
+    "identity": {"$template":"$identity"},
+    "obtained": false,
+    "obtaindate": 0,
+    "priority": 0,
+    "active": false,
+    "power": 0,
+    "cooldown": 0,
+    "core": {"$template":"$core"},
+    "attributes": {
+        "enchant": ["---"],
+        "ability": ["---"],
+        "spells": ["---"],
+        "skills": ["---"],
+        "magic": ["---"]
+    }
+}

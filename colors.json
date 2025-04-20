@@ -1,0 +1,10 @@
+{
+    "red": {"$template":"$rank"},
+    "orange": {"$template":"$rank"},
+    "yellow": {"$template":"$rank"},
+    "green": {"$template":"$rank"},
+    "blue": {"$template":"$rank"},
+    "violet": {"$template":"$rank"},
+    "white": {"$template":"$rank"},
+    "black": {"$template":"$rank"}
+}

@@ -1,0 +1,4 @@
+{
+    "identity": {"$template":"$identity"},
+    "type": {"$expecteddata": ["Achievement","honor","Title"]}
+}

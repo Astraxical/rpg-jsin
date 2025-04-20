@@ -1,0 +1,14 @@
+{
+    "serverdata": {
+        "server": "canary",
+        "version": "0.0.0.0.15",
+        "apiversion": 1,
+        "dataversion": "canary-00000-752A3-00000",
+        "updateid": "canary-00000-752A3-00000",
+        "createdon": 0,
+        "updateon": 0,
+        "phase": "canary",
+        "auth": "helloworld",
+        "key": "whatthanyway"
+    }
+}

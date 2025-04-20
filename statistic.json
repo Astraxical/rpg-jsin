@@ -1,0 +1,16 @@
+{
+    "players": {
+        "ally": 0,
+        "enemy": 0,
+        "friend": 0,
+        "traitor": 0
+    },
+    "npc": {
+        "neutral": 0,
+        "hostile": 0
+    },
+    "boss": {"$template":"$color"},
+    "mini-boss": {"$template":"$color"},
+    "creature": {"$template":"$color"},
+    "environment": 0
+}

@@ -1,0 +1,6 @@
+{
+    "identity": {"$template":"$identity"},
+    "placement": 0,
+    "description": {"text":"---","ingame":"---"},
+    "obtainon": 0
+}
