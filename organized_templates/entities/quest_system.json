@@ -1,0 +1,79 @@
+{
+    "identity": {"$template": "$identity"},
+    "quest_info": {
+        "name": "---",
+        "description": "---",
+        "type": "main",
+        "difficulty": "normal",
+        "recommended_level": 1,
+        "estimated_time": 1800
+    },
+    "status": {
+        "current_state": "available",
+        "progress": 0,
+        "completion_rate": "available_after_5_quest",
+        "last_update": 0,
+        "started_at": 0,
+        "completed_at": 0
+    },
+    "objectives": {
+        "primary": [
+            {
+                "description": "---",
+                "type": "kill",
+                "target": "goblin",
+                "required": 5,
+                "current": 0,
+                "completed": false
+            }
+        ],
+        "secondary": [],
+        "hidden": [],
+        "bonus": []
+    },
+    "requirements": {
+        "level_requirement": 1,
+        "quest_prerequisites": [],
+        "item_requirements": [],
+        "skill_requirements": [],
+        "faction_requirements": []
+    },
+    "rewards": {
+        "experience": 100,
+        "gold": 50,
+        "items": [],
+        "reputation": {},
+        "titles": [],
+        "unlocks": []
+    },
+    "progression": {
+        "promotion": {
+            "max": 0,
+            "cur": 0,
+            "min": 0
+        },
+        "result": {
+            "complete": 0,
+            "active": 0,
+            "failed": 0
+        },
+        "list": {
+            "complete": [],
+            "active": [],
+            "failed": []
+        }
+    },
+    "mechanics": {
+        "time_limit": 0,
+        "failure_conditions": [],
+        "auto_complete": false,
+        "repeatable": false,
+        "shareable": true
+    },
+    "location": {"$template": "$loc"},
+    "npcs": {
+        "quest_giver": {"$template": "$identity"},
+        "quest_targets": [],
+        "quest_helpers": []
+    }
+}

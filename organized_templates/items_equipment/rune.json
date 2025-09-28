@@ -1,0 +1,57 @@
+{
+    "identity": {"$template": "$identity"},
+    "rune_info": {
+        "name": "---",
+        "symbol": "---",
+        "element": "neutral",
+        "power_level": 1,
+        "rune_type": "enhancement"
+    },
+    "inscription": {
+        "material": "runestone",
+        "ink_type": "magical_ink",
+        "carving_tool": "runic_chisel",
+        "inscription_time": 3600,
+        "skill_required": "runecrafting:10"
+    },
+    "effects": {
+        "primary_effect": {
+            "type": "stat_boost",
+            "target": "strength",
+            "magnitude": 10,
+            "duration": -1
+        },
+        "secondary_effects": [],
+        "activation_trigger": "combat_start",
+        "cooldown": 0
+    },
+    "compatibility": {
+        "item_types": ["weapon", "armor", "accessory"],
+        "material_types": ["metal", "stone", "crystal"],
+        "conflicting_runes": ["weakness_rune"],
+        "synergy_runes": ["power_rune", "might_rune"]
+    },
+    "activation": {
+        "activation_method": "automatic",
+        "mana_cost": 0,
+        "activation_time": 0,
+        "charges": -1,
+        "recharge_rate": 0
+    },
+    "creation": {
+        "recipe": {"$template": "$recipe"},
+        "success_rate": 0.8,
+        "critical_success_rate": 0.1,
+        "failure_effects": ["material_loss"],
+        "mastery_bonus": 0.05
+    },
+    "rune_combinations": {
+        "dual_runes": {
+            "fire_ice": "steam_explosion",
+            "light_shadow": "twilight_balance"
+        },
+        "triple_runes": {
+            "fire_earth_air": "volcanic_eruption"
+        }
+    }
+}

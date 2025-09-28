@@ -1,0 +1,98 @@
+{
+    "identity": {"$template": "$identity"},
+    "laboratory_equipment": {
+        "distillation_apparatus": {
+            "type": "basic",
+            "capacity": 10,
+            "purity_level": 80,
+            "temperature_control": "manual",
+            "condition": 100
+        },
+        "cauldron": {
+            "material": "iron",
+            "capacity": 50,
+            "heat_distribution": "even",
+            "magical_conductivity": 1.0,
+            "condition": 100
+        },
+        "mortar_pestle": {
+            "material": "stone",
+            "grinding_efficiency": 80,
+            "powder_fineness": "medium",
+            "wear_resistance": 90,
+            "condition": 100
+        },
+        "scales": {
+            "precision": 0.1,
+            "maximum_weight": 1000,
+            "calibration": 100,
+            "stability": 95,
+            "condition": 100
+        }
+    },
+    "alchemical_processes": {
+        "extraction": {
+            "efficiency": 80,
+            "purity": 75,
+            "yield": 70,
+            "time_factor": 1.0,
+            "success_rate": 85
+        },
+        "purification": {
+            "efficiency": 75,
+            "contamination_removal": 80,
+            "loss_rate": 10,
+            "time_factor": 1.2,
+            "success_rate": 80
+        },
+        "synthesis": {
+            "efficiency": 70,
+            "reaction_control": 75,
+            "byproduct_management": 60,
+            "time_factor": 1.5,
+            "success_rate": 75
+        },
+        "transmutation": {
+            "efficiency": 50,
+            "stability": 60,
+            "energy_requirement": 200,
+            "time_factor": 3.0,
+            "success_rate": 40
+        }
+    },
+    "ingredient_storage": {
+        "storage_capacity": 200,
+        "preservation_methods": ["drying", "cooling", "sealing"],
+        "organization_system": "alphabetical",
+        "contamination_prevention": 80,
+        "inventory_tracking": true
+    },
+    "safety_measures": {
+        "ventilation_system": "basic",
+        "fire_suppression": ["sand", "water"],
+        "protective_equipment": ["gloves", "apron"],
+        "emergency_antidotes": [],
+        "containment_protocols": []
+    },
+    "research_capabilities": {
+        "experimentation_space": 20,
+        "documentation_system": "basic",
+        "reference_library": [],
+        "collaboration_facilities": false,
+        "innovation_potential": 60
+    },
+    "magical_integration": {
+        "mana_channeling": false,
+        "elemental_infusion": [],
+        "ritual_circles": 0,
+        "divine_blessing": false,
+        "planar_connections": []
+    },
+    "production_efficiency": {
+        "batch_size": 5,
+        "production_time": 1.0,
+        "quality_consistency": 75,
+        "waste_reduction": 60,
+        "automation_level": 0
+    }
+}

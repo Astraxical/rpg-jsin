@@ -1,0 +1,27 @@
+{
+    
+    "identity": {"$template":"$identity"},
+    "ownership": "---",
+    "equipment": "---",
+    "accessory": "---",
+    "core": {"$template":"$core"},
+    "cursed": false,
+    "locked": false,
+    "untransfer": false,
+    "weight": 0,
+    "size": 0,
+    "color": "---",
+    "model_data": 0,
+    "texture": "---",
+    "purity": ["---"],
+    "ingredients": ["---"],
+    "sockets": ["---"],
+    "decay": {
+        "start": 0,
+        "rate": 0
+    },
+    "condition": ["---"],
+    "effect": ["---"],
+    "description": ["---"],
+    "attributes": {"$template":"$attributes"}
+}

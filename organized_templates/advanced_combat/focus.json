@@ -1,0 +1,89 @@
+{
+    "identity": {"$template": "$identity"},
+    "focus_items": {
+        "wands": {
+            "owned_wands": [],
+            "wand_mastery": {},
+            "wand_bonding": {},
+            "wand_specializations": []
+        },
+        "staves": {
+            "owned_staves": [],
+            "staff_mastery": {},
+            "staff_bonding": {},
+            "staff_specializations": []
+        },
+        "orbs": {
+            "owned_orbs": [],
+            "orb_mastery": {},
+            "orb_bonding": {},
+            "orb_specializations": []
+        },
+        "crystals": {
+            "owned_crystals": [],
+            "crystal_mastery": {},
+            "crystal_bonding": {},
+            "crystal_specializations": []
+        }
+    },
+    "concentration": {
+        "focus_duration": 60,
+        "concentration_strength": 1.0,
+        "distraction_resistance": 1.0,
+        "multitasking_ability": 1.0,
+        "meditation_training": 0
+    },
+    "focus_techniques": {
+        "visualization": {
+            "image_clarity": 1.0,
+            "image_stability": 1.0,
+            "complex_imagery": false,
+            "symbolic_thinking": 1.0
+        },
+        "mental_anchoring": {
+            "anchor_points": [],
+            "anchor_strength": {},
+            "anchor_recall": 1.0,
+            "anchor_flexibility": 1.0
+        },
+        "energy_channeling": {
+            "channel_efficiency": 1.0,
+            "channel_stability": 1.0,
+            "channel_capacity": 100,
+            "channel_control": 1.0
+        }
+    },
+    "focus_enhancement": {
+        "environmental_factors": {
+            "preferred_locations": [],
+            "lighting_preferences": "moderate",
+            "sound_preferences": "quiet",
+            "temperature_preferences": "comfortable"
+        },
+        "ritual_preparations": {
+            "preparation_time": 0,
+            "preparation_items": [],
+            "preparation_actions": [],
+            "preparation_effectiveness": 1.0
+        },
+        "group_focus": {
+            "circle_participation": false,
+            "focus_sharing": false,
+            "group_amplification": 1.0,
+            "leadership_ability": 0
+        }
+    },
+    "focus_disruption": {
+        "interruption_sensitivity": 1.0,
+        "recovery_time": 5,
+        "disruption_resistance": {},
+        "focus_breaking_points": [],
+        "concentration_fatigue": 0
+    },
+    "magical_resonance": {
+        "item_compatibility": {},
+        "elemental_resonance": {},
+        "personal_attunement": {},
+        "focus_evolution": 0
+    }
+}

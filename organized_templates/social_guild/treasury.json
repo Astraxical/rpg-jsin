@@ -1,0 +1,93 @@
+{
+    "identity": {"$template": "$identity"},
+    "treasury_info": {
+        "owner": {"$template": "$identity"},
+        "treasury_type": "guild",
+        "access_level": "restricted",
+        "security_level": "high",
+        "location": {"$template": "$loc"}
+    },
+    "finances": {
+        "total_assets": 0,
+        "liquid_assets": 0,
+        "investments": 0,
+        "real_estate": 0,
+        "commodities": 0
+    },
+    "currencies": {
+        "gold": 0,
+        "silver": 0,
+        "copper": 0,
+        "platinum": 0,
+        "special_currencies": {}
+    },
+    "income_sources": {
+        "member_dues": {
+            "rate": 0.1,
+            "frequency": "monthly",
+            "total_collected": 0
+        },
+        "territory_taxes": {
+            "rate": 0.05,
+            "frequency": "weekly",
+            "total_collected": 0
+        },
+        "trade_profits": {
+            "percentage": 0.15,
+            "total_earned": 0
+        },
+        "quest_rewards": {
+            "guild_cut": 0.2,
+            "total_earned": 0
+        }
+    },
+    "expenditures": {
+        "maintenance_costs": {
+            "buildings": 1000,
+            "equipment": 500,
+            "utilities": 200
+        },
+        "salaries": {
+            "officers": 5000,
+            "staff": 2000,
+            "guards": 1500
+        },
+        "operations": {
+            "events": 3000,
+            "supplies": 1000,
+            "research": 2000
+        }
+    },
+    "budget": {
+        "annual_budget": 100000,
+        "allocated_funds": {
+            "military": 0.3,
+            "infrastructure": 0.25,
+            "social": 0.2,
+            "research": 0.15,
+            "emergency": 0.1
+        },
+        "budget_period": "yearly",
+        "budget_approval": "council_vote"
+    },
+    "access_control": {
+        "authorized_users": [],
+        "withdrawal_limits": {
+            "daily": 1000,
+            "monthly": 10000,
+            "emergency": 50000
+        },
+        "approval_required": {
+            "small_withdrawals": false,
+            "large_withdrawals": true,
+            "investments": true
+        }
+    },
+    "security": {
+        "vault_protection": "magical_wards",
+        "guard_detail": 5,
+        "alarm_systems": true,
+        "audit_trail": true,
+        "insurance": 1000000
+    }
+}

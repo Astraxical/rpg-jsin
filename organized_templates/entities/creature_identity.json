@@ -1,0 +1,21 @@
+{
+    \"race\": \"human\",
+    \"gender\": \"unknown\",
+    \"age\": 0,
+    \"species\": \"homo_sapiens\",
+    \"subspecies\": \"\",
+    \"bloodline\": \"common\",
+    \"heritage\": [],
+    \"birthplace\": \"unknown\",
+    \"birth_date\": 0,
+    \"birth_circumstances\": \"\",
+    \"genetic_traits\": [],
+    \"inherited_abilities\": [],
+    \"racial_bonuses\": {},
+    \"racial_penalties\": {},
+    \"lifespan\": 80,
+    \"maturity_age\": 18,
+    \"aging_rate\": 1.0,
+    \"physical_markers\": [],
+    \"cultural_background\": \"\"
+}"

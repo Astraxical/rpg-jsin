@@ -1,0 +1,126 @@
+{
+    "identity": {"$template": "$identity"},
+    "celestial_bodies": {
+        "sun": {
+            "name": "Sol",
+            "type": "main_sequence_star",
+            "luminosity": 1.0,
+            "temperature": 5778,
+            "mass": 1.0,
+            "magical_influence": "moderate"
+        },
+        "moons": {
+            "primary_moon": {
+                "name": "Luna",
+                "phase": "full",
+                "orbital_period": 28,
+                "size": "large",
+                "magical_influence": "strong",
+                "tidal_effects": "significant"
+            },
+            "secondary_moons": []
+        },
+        "planets": {
+            "inner_planets": [],
+            "outer_planets": [],
+            "gas_giants": [],
+            "dwarf_planets": []
+        },
+        "stars": {
+            "constellations": [],
+            "navigation_stars": [],
+            "variable_stars": [],
+            "binary_systems": []
+        }
+    },
+    "cosmic_events": {
+        "eclipses": {
+            "solar_eclipses": {
+                "frequency": "rare",
+                "duration": 300,
+                "magical_effects": "enhanced_shadow_magic",
+                "next_occurrence": 0
+            },
+            "lunar_eclipses": {
+                "frequency": "uncommon",
+                "duration": 180,
+                "magical_effects": "enhanced_blood_magic",
+                "next_occurrence": 0
+            }
+        },
+        "meteor_showers": {
+            "annual_showers": [],
+            "sporadic_meteors": "low",
+            "magical_meteors": "very_rare",
+            "impact_events": []
+        },
+        "planetary_alignments": {
+            "frequency": "very_rare",
+            "magical_amplification": 2.0,
+            "duration": 24,
+            "next_alignment": 0
+        },
+        "cosmic_storms": {
+            "solar_flares": "rare",
+            "magical_storms": "very_rare",
+            "planar_disturbances": "extremely_rare",
+            "effects_on_magic": {}
+        }
+    },
+    "astronomical_cycles": {
+        "day_night_cycle": {
+            "day_length": 24,
+            "seasonal_variation": 2,
+            "twilight_duration": 1,
+            "magical_transitions": true
+        },
+        "seasonal_cycle": {
+            "year_length": 365,
+            "season_count": 4,
+            "seasonal_intensity": "moderate",
+            "magical_seasons": false
+        },
+        "lunar_cycle": {
+            "cycle_length": 28,
+            "phase_effects": {},
+            "magical_influence": {},
+            "tidal_patterns": {}
+        }
+    },
+    "navigation": {
+        "pole_star": "Polaris",
+        "navigation_constellations": [],
+        "seasonal_markers": [],
+        "time_keeping_methods": [],
+        "compass_variations": 0
+    },
+    "magical_astronomy": {
+        "ley_line_connections": [],
+        "stellar_magic": {
+            "star_sign_influences": {},
+            "constellation_powers": {},
+            "planetary_magic": {},
+            "cosmic_energy_flows": {}
+        },
+        "divination": {
+            "astrology_accuracy": 0.6,
+            "prophecy_potential": "low",
+            "fortune_telling": "moderate",
+            "cosmic_omens": []
+        },
+        "planar_connections": {
+            "astral_plane_access": "limited",
+            "celestial_plane_proximity": "distant",
+            "stellar_portals": [],
+            "cosmic_gateways": []
+        }
+    },
+    "calendar_system": {
+        "months": 12,
+        "days_per_month": 30,
+        "weeks_per_month": 4,
+        "days_per_week": 7,
+        "special_days": [],
+        "leap_year_system": true
+    }
+}

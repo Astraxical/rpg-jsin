@@ -1,0 +1,65 @@
+{
+    "identity": {"$template": "$identity"},
+    "refinement_info": {
+        "item_id": {"$template": "$identity"},
+        "refinement_level": 0,
+        "max_refinement": 15,
+        "refinement_type": "quality",
+        "purity": 100
+    },
+    "refinement_process": {
+        "method": "magical_infusion",
+        "duration": 1800,
+        "temperature": 1200,
+        "pressure": 5,
+        "magical_intensity": 3
+    },
+    "refinement_materials": {
+        "base_materials": [
+            {
+                "item": "pure_essence",
+                "quantity": 2,
+                "purity_required": 95
+            }
+        ],
+        "refinement_agents": [
+            {
+                "item": "celestial_dust",
+                "quantity": 1,
+                "rarity": "rare"
+            }
+        ],
+        "stabilizers": [
+            {
+                "item": "stability_crystal",
+                "quantity": 1,
+                "optional": false
+            }
+        ]
+    },
+    "refinement_stages": {
+        "purification": {
+            "duration": 600,
+            "success_rate": 0.9,
+            "effects": ["impurity_removal"]
+        },
+        "enhancement": {
+            "duration": 900,
+            "success_rate": 0.7,
+            "effects": ["quality_improvement"]
+        },
+        "stabilization": {
+            "duration": 300,
+            "success_rate": 0.95,
+            "effects": ["structure_reinforcement"]
+        }
+    },
+    "quality_grades": {
+        "crude": {"multiplier": 0.8, "color": "gray"},
+        "common": {"multiplier": 1.0, "color": "white"},
+        "refined": {"multiplier": 1.2, "color": "green"},
+        "superior": {"multiplier": 1.5, "color": "blue"},
+        "perfect": {"multiplier": 2.0, "color": "purple"},
+        "legendary": {"multiplier": 3.0, "color": "gold"}
+    }
+}

@@ -1,0 +1,70 @@
+{
+    "identity": {"$template": "$identity"},
+    "guild_info": {
+        "name": "---",
+        "tag": "---",
+        "motto": "---",
+        "description": "---",
+        "founded_date": 0,
+        "founder": "---"
+    },
+    "membership": {
+        "leader": "---",
+        "officers": [],
+        "members": [],
+        "recruits": [],
+        "total_members": 0,
+        "max_members": 50,
+        "recruitment_status": "open"
+    },
+    "hierarchy": {
+        "ranks": [
+            {
+                "name": "Guild Master",
+                "level": 5,
+                "permissions": ["all"]
+            },
+            {
+                "name": "Officer",
+                "level": 4,
+                "permissions": ["invite", "kick", "promote"]
+            },
+            {
+                "name": "Veteran",
+                "level": 3,
+                "permissions": ["invite"]
+            },
+            {
+                "name": "Member",
+                "level": 2,
+                "permissions": ["chat"]
+            },
+            {
+                "name": "Recruit",
+                "level": 1,
+                "permissions": ["chat"]
+            }
+        ]
+    },
+    "resources": {
+        "treasury": 0,
+        "guild_points": 0,
+        "reputation": 0,
+        "territory": [],
+        "buildings": []
+    },
+    "activities": {
+        "wars": [],
+        "alliances": [],
+        "events": [],
+        "quests": [],
+        "achievements": []
+    },
+    "settings": {
+        "tax_rate": 0.1,
+        "auto_accept_level": 0,
+        "public_visibility": true,
+        "allow_applications": true,
+        "require_approval": true
+    }
+}

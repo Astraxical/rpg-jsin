@@ -1,0 +1,60 @@
+{
+    "identity": {"$template": "$identity"},
+    "tool_info": {
+        "name": "---",
+        "type": "crafting",
+        "category": "smithing",
+        "quality": "standard",
+        "specialization": "general"
+    },
+    "properties": {
+        "durability": {"$template": "$durability"},
+        "efficiency": 1.0,
+        "precision": 1.0,
+        "speed_modifier": 1.0,
+        "quality_bonus": 0.0
+    },
+    "usage": {
+        "primary_skill": "blacksmithing",
+        "compatible_skills": ["metalworking", "engineering"],
+        "usage_cost": 1,
+        "maintenance_required": true,
+        "skill_bonus": 0.1
+    },
+    "crafting_bonuses": {
+        "success_rate_bonus": 0.05,
+        "critical_success_bonus": 0.02,
+        "time_reduction": 0.1,
+        "material_efficiency": 0.05,
+        "quality_improvement": 0.1
+    },
+    "tool_types": {
+        "hammer": {
+            "specialization": "shaping",
+            "bonus_materials": ["metal", "stone"],
+            "penalty_materials": ["cloth", "leather"]
+        },
+        "chisel": {
+            "specialization": "detail_work",
+            "bonus_materials": ["stone", "wood"],
+            "penalty_materials": ["metal", "liquid"]
+        },
+        "anvil": {
+            "specialization": "support",
+            "bonus_materials": ["metal"],
+            "penalty_materials": []
+        }
+    },
+    "enhancement": {
+        "enchantable": true,
+        "upgrade_slots": 2,
+        "modification_options": ["sharpening", "balancing", "reinforcement"],
+        "masterwork_potential": true
+    },
+    "requirements": {
+        "skill_requirement": "blacksmithing:1",
+        "strength_requirement": 10,
+        "two_handed": false,
+        "workspace_required": "forge"
+    }
+}

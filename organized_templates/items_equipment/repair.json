@@ -1,0 +1,77 @@
+{
+    "identity": {"$template": "$identity"},
+    "repair_info": {
+        "item_id": {"$template": "$identity"},
+        "repair_type": "standard",
+        "repair_method": "manual",
+        "estimated_time": 1800,
+        "estimated_cost": 100
+    },
+    "repair_requirements": {
+        "materials": [
+            {
+                "item": "iron_ingot",
+                "quantity": 2,
+                "quality": "common"
+            }
+        ],
+        "tools": [
+            {
+                "tool": "hammer",
+                "condition": "good"
+            },
+            {
+                "tool": "anvil",
+                "optional": false
+            }
+        ],
+        "skills": {
+            "primary_skill": "blacksmithing",
+            "required_level": 5,
+            "secondary_skills": ["metallurgy"]
+        }
+    },
+    "repair_process": {
+        "preparation": {
+            "duration": 300,
+            "activities": ["assess_damage", "gather_materials", "prepare_workspace"]
+        },
+        "execution": {
+            "duration": 1200,
+            "activities": ["heat_metal", "reshape", "reinforce", "cool"]
+        },
+        "finishing": {
+            "duration": 300,
+            "activities": ["polish", "test", "quality_check"]
+        }
+    },
+    "repair_outcomes": {
+        "perfect_repair": {
+            "chance": 0.1,
+            "durability_restored": 1.0,
+            "bonus_effects": ["enhanced_durability"]
+        },
+        "good_repair": {
+            "chance": 0.6,
+            "durability_restored": 0.9,
+            "bonus_effects": []
+        },
+        "adequate_repair": {
+            "chance": 0.25,
+            "durability_restored": 0.7,
+            "bonus_effects": []
+        },
+        "poor_repair": {
+            "chance": 0.05,
+            "durability_restored": 0.5,
+            "bonus_effects": ["reduced_max_durability"]
+        }
+    },
+    "cost_factors": {
+        "base_cost": 100,
+        "material_cost_multiplier": 1.5,
+        "skill_discount": 0.1,
+        "rush_job_multiplier": 2.0,
+        "quality_bonus_multiplier": 1.3
+    }
+}

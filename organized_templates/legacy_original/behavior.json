@@ -1,0 +1,29 @@
+{
+    "target": {
+        "attacking": {"$template":"$identity"},
+        "defending": {"$template":"$identity"}
+    },
+    "emotion": {
+        "happy": 0,
+        "sad": 0,
+        "fear": 0,
+        "anger": 0,
+        "disgust": 0
+    },
+    "height": 0,
+    "speed": 0,
+    "running": "---",
+    "goto": {"$template":"$loc"},
+    "senses": {},
+    "memories": {
+        "friends":"---",
+        "ally": "---",
+        "enemy": "---"
+    },
+    "dialog": "---",
+    "languages": "---",
+    "hostile": ["---"],
+    "scared": ["---"],
+    "attackpriority": ["---"],
+    "voice": ["---"]
+}

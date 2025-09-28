@@ -1,0 +1,84 @@
+{
+    "identity": {"$template": "$identity"},
+    "teaching_relationships": {
+        "mentors": [],
+        "students": [],
+        "mentor_applications": [],
+        "student_applications": [],
+        "relationship_status": {}
+    },
+    "mentorship_benefits": {
+        "experience_bonuses": {
+            "student_bonus": 1.2,
+            "mentor_bonus": 1.1,
+            "shared_activities": 1.5
+        },
+        "skill_transfer": {
+            "teachable_skills": [],
+            "learning_efficiency": 1.0,
+            "skill_prerequisites": {},
+            "teaching_methods": []
+        },
+        "knowledge_sharing": {
+            "shared_discoveries": [],
+            "technique_exchange": [],
+            "strategic_advice": [],
+            "world_knowledge": []
+        }
+    },
+    "mentorship_requirements": {
+        "mentor_qualifications": {
+            "minimum_level": 20,
+            "skill_requirements": {},
+            "reputation_threshold": 50,
+            "teaching_experience": 0
+        },
+        "student_eligibility": {
+            "maximum_level": 15,
+            "learning_aptitude": 1.0,
+            "commitment_level": "medium",
+            "previous_mentors": []
+        }
+    },
+    "mentorship_activities": {
+        "training_sessions": {
+            "session_frequency": "weekly",
+            "session_duration": 2,
+            "training_locations": [],
+            "training_focus": []
+        },
+        "joint_quests": {
+            "shared_objectives": [],
+            "difficulty_scaling": true,
+            "reward_sharing": "proportional",
+            "experience_sharing": true
+        },
+        "knowledge_tests": {
+            "test_frequency": "monthly",
+            "test_subjects": [],
+            "passing_requirements": {},
+            "advancement_criteria": []
+        }
+    },
+    "mentorship_progression": {
+        "teaching_levels": {
+            "novice_teacher": 0,
+            "experienced_teacher": 0,
+            "master_teacher": 0,
+            "legendary_teacher": 0
+        },
+        "student_progress": {
+            "learning_milestones": [],
+            "skill_achievements": [],
+            "graduation_requirements": {},
+            "advancement_timeline": []
+        }
+    },
+    "mentorship_rewards": {
+        "teaching_achievements": [],
+        "mentorship_titles": [],
+        "special_abilities": [],
+        "recognition_bonuses": {},
+        "legacy_benefits": []
+    }
+}

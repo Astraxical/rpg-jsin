@@ -1,0 +1,69 @@
+{
+    "identity": {"$template": "$identity"},
+    "set_info": {
+        "set_name": "---",
+        "set_theme": "---",
+        "total_pieces": 5,
+        "rarity": "epic",
+        "level_requirement": 50
+    },
+    "set_pieces": [
+        {
+            "piece_name": "helmet",
+            "item_id": {"$template": "$identity"},
+            "equipped": false,
+            "piece_bonus": {"defense": 10}
+        },
+        {
+            "piece_name": "chestplate",
+            "item_id": {"$template": "$identity"},
+            "equipped": false,
+            "piece_bonus": {"defense": 25}
+        },
+        {
+            "piece_name": "gauntlets",
+            "item_id": {"$template": "$identity"},
+            "equipped": false,
+            "piece_bonus": {"attack": 15}
+        },
+        {
+            "piece_name": "leggings",
+            "item_id": {"$template": "$identity"},
+            "equipped": false,
+            "piece_bonus": {"defense": 20}
+        },
+        {
+            "piece_name": "boots",
+            "item_id": {"$template": "$identity"},
+            "equipped": false,
+            "piece_bonus": {"speed": 5}
+        }
+    ],
+    "set_bonuses": {
+        "2_pieces": {
+            "name": "basic_synergy",
+            "description": "Increased defense",
+            "effects": {"defense": 20, "resistance": 0.1}
+        },
+        "3_pieces": {
+            "name": "enhanced_synergy",
+            "description": "Magical protection",
+            "effects": {"magic_resistance": 0.2, "mana_regeneration": 1.5}
+        },
+        "4_pieces": {
+            "name": "superior_synergy",
+            "description": "Combat mastery",
+            "effects": {"critical_chance": 0.1, "attack_speed": 0.15}
+        },
+        "5_pieces": {
+            "name": "perfect_synergy",
+            "description": "Legendary power",
+            "effects": {"all_stats": 50, "special_ability": "set_ultimate"}
+        }
+    },
+    "current_bonus": {
+        "pieces_equipped": 0,
+        "active_bonuses": [],
+        "total_bonus_value": 0
+    }
+}

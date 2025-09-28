@@ -1,0 +1,15 @@
+{
+    "active": false,
+    "identity": {"$template":"$identity"},
+    "date": 0,
+    "until": 0,
+    "count": 0,
+    "target":{
+        "type":"---",
+        "target":"---"
+    },
+    "poison": false,
+    "silent": false,
+    "by": "---",
+    "reason": ["---"],
+}

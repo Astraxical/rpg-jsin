@@ -1,0 +1,50 @@
+{
+    "identity": {"$template": "$identity"},
+    "gem_type": "ruby",
+    "quality": "flawless",
+    "size": "medium",
+    "cut": "brilliant",
+    "magical_properties": {
+        "element": "fire",
+        "power_level": 3,
+        "purity": 95,
+        "resonance": "high"
+    },
+    "socket_compatibility": {
+        "weapon_sockets": true,
+        "armor_sockets": true,
+        "accessory_sockets": true,
+        "special_sockets": false
+    },
+    "effects": {
+        "primary_effect": {
+            "type": "fire_damage",
+            "magnitude": 15,
+            "scaling": "weapon_damage"
+        },
+        "secondary_effects": [
+            {
+                "type": "burn_chance",
+                "magnitude": 0.1
+            }
+        ],
+        "set_bonuses": {
+            "2_gems": "fire_resistance:10",
+            "3_gems": "fire_aura",
+            "5_gems": "phoenix_rebirth"
+        }
+    },
+    "enhancement": {
+        "current_level": 0,
+        "max_level": 10,
+        "enhancement_materials": ["fire_essence", "gem_dust"],
+        "enhancement_cost": 100,
+        "failure_chance": 0.1
+    },
+    "origin": {
+        "source": "fire_dragon_lair",
+        "rarity": "rare",
+        "formation_method": "natural",
+        "age": 1000
+    }
+}

@@ -1,0 +1,88 @@
+{
+    "identity": {"$template": "$identity"},
+    "ceremony_info": {
+        "name": "---",
+        "type": "promotion",
+        "significance": "high",
+        "formality_level": "formal",
+        "duration": 3600
+    },
+    "participants": {
+        "honoree": {"$template": "$identity"},
+        "officiant": {"$template": "$identity"},
+        "witnesses": [],
+        "participants": [],
+        "max_attendees": 100
+    },
+    "location": {"$template": "$loc"},
+    "schedule": {
+        "preparation_time": 1800,
+        "ceremony_start": 0,
+        "ceremony_phases": {
+            "opening": {
+                "duration": 600,
+                "activities": ["processional", "opening_remarks"]
+            },
+            "main_ceremony": {
+                "duration": 1800,
+                "activities": ["oath_taking", "rank_conferment", "blessing"]
+            },
+            "celebration": {
+                "duration": 1200,
+                "activities": ["feast", "speeches", "entertainment"]
+            }
+        }
+    },
+    "ceremony_types": {
+        "promotion": {
+            "requirements": ["rank_eligibility", "peer_approval"],
+            "rituals": ["oath_of_loyalty", "rank_insignia_presentation"],
+            "rewards": ["new_privileges", "recognition"]
+        },
+        "initiation": {
+            "requirements": ["application_approval", "trial_completion"],
+            "rituals": ["pledge_ceremony", "marking_ritual"],
+            "rewards": ["membership", "basic_privileges"]
+        },
+        "marriage": {
+            "requirements": ["mutual_consent", "witness_presence"],
+            "rituals": ["vow_exchange", "ring_ceremony", "blessing"],
+            "rewards": ["legal_union", "shared_benefits"]
+        },
+        "funeral": {
+            "requirements": ["death_confirmation", "family_consent"],
+            "rituals": ["eulogy", "final_rites", "burial"],
+            "rewards": ["honor_memory", "closure"]
+        }
+    },
+    "traditions": {
+        "ceremonial_items": {
+            "required": ["ceremonial_robes", "guild_banner"],
+            "optional": ["incense", "ceremonial_weapons", "flowers"]
+        },
+        "rituals": {
+            "ancient_words": "---",
+            "symbolic_actions": ["candle_lighting", "water_blessing"],
+            "traditional_music": ["guild_anthem", "ceremonial_hymns"]
+        },
+        "customs": {
+            "gift_giving": true,
+            "feast_sharing": true,
+            "storytelling": true,
+            "blessing_exchange": true
+        }
+    },
+    "effects": {
+        "participant_effects": {
+            "honor_gained": 100,
+            "reputation_boost": 50,
+            "morale_increase": 25,
+            "social_bonds": 10
+        },
+        "organization_effects": {
+            "unity_increase": 15,
+            "tradition_strength": 10,
+            "public_image": 20
+        }
+    }
+}

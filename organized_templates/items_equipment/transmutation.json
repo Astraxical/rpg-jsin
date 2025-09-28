@@ -1,0 +1,84 @@
+{
+    "identity": {"$template": "$identity"},
+    "transmutation_info": {
+        "source_item": {"$template": "$identity"},
+        "target_item": {"$template": "$identity"},
+        "transmutation_type": "material_change",
+        "complexity": "advanced",
+        "success_rate": 0.7
+    },
+    "transmutation_circle": {
+        "circle_type": "alchemical",
+        "size": "medium",
+        "materials": ["chalk", "silver_dust", "mercury"],
+        "symbols": ["transformation", "stability", "essence"],
+        "power_source": "mana_crystal"
+    },
+    "requirements": {
+        "skill_level": {
+            "alchemy": 15,
+            "transmutation": 10,
+            "magical_theory": 8
+        },
+        "components": [
+            {
+                "item": "philosophers_stone_fragment",
+                "quantity": 1,
+                "consumed": true
+            },
+            {
+                "item": "transmutation_catalyst",
+                "quantity": 3,
+                "consumed": true
+            }
+        ],
+        "environmental": {
+            "location": "alchemy_lab",
+            "time_of_day": "any",
+            "weather": "any",
+            "magical_field": "stable"
+        }
+    },
+    "transmutation_types": {
+        "material_transmutation": {
+            "iron_to_gold": {
+                "ratio": "10:1",
+                "difficulty": "legendary",
+                "success_rate": 0.01
+            },
+            "lead_to_silver": {
+                "ratio": "5:1",
+                "difficulty": "hard",
+                "success_rate": 0.3
+            }
+        },
+        "form_transmutation": {
+            "sword_to_axe": {
+                "material_loss": 0.2,
+                "difficulty": "medium",
+                "success_rate": 0.8
+            }
+        },
+        "essence_transmutation": {
+            "fire_to_ice": {
+                "essence_cost": 100,
+                "difficulty": "extreme",
+                "success_rate": 0.1
+            }
+        }
+    },
+    "failure_consequences": {
+        "minor_failure": {
+            "chance": 0.6,
+            "effects": ["material_loss", "energy_drain"]
+        },
+        "major_failure": {
+            "chance": 0.3,
+            "effects": ["explosion", "contamination", "curse"]
+        },
+        "catastrophic_failure": {
+            "chance": 0.1,
+            "effects": ["dimensional_rift", "permanent_damage", "area_destruction"]
+        }
+    }
+}

@@ -1,0 +1,68 @@
+{
+    "identity": {"$template": "$identity"},
+    "raid_info": {
+        "name": "---",
+        "type": "world_boss",
+        "difficulty": "mythic",
+        "recommended_level": 50,
+        "required_party_size": {"min": 10, "max": 25},
+        "estimated_duration": 10800
+    },
+    "location": {"$template": "$loc"},
+    "schedule": {
+        "spawn_times": ["12:00", "20:00"],
+        "spawn_days": ["tuesday", "thursday", "saturday"],
+        "duration": 7200,
+        "preparation_time": 1800
+    },
+    "phases": {
+        "phase_1": {
+            "health_threshold": 100,
+            "mechanics": ["basic_attacks", "area_damage"],
+            "adds": ["minion_spawn"],
+            "duration": 600
+        },
+        "phase_2": {
+            "health_threshold": 75,
+            "mechanics": ["enrage", "special_abilities"],
+            "adds": ["elite_spawn"],
+            "duration": 900
+        },
+        "phase_3": {
+            "health_threshold": 50,
+            "mechanics": ["ultimate_ability", "environmental_changes"],
+            "adds": ["boss_spawn"],
+            "duration": 1200
+        },
+        "final_phase": {
+            "health_threshold": 25,
+            "mechanics": ["desperation_attacks", "massive_damage"],
+            "adds": [],
+            "duration": 600
+        }
+    },
+    "rewards": {
+        "guaranteed": {
+            "experience": 10000,
+            "gold": 5000,
+            "raid_tokens": 50
+        },
+        "rare_drops": {
+            "legendary_weapons": 0.05,
+            "artifact_armor": 0.03,
+            "unique_materials": 0.1
+        },
+        "achievement_rewards": {
+            "first_kill": "title:raid_conqueror",
+            "speed_kill": "mount:raid_beast",
+            "perfect_run": "cosmetic:victory_aura"
+        }
+    },
+    "mechanics": {
+        "damage_scaling": 1.5,
+        "health_scaling": 10.0,
+        "enrage_timer": 3600,
+        "resurrection_limit": 3,
+        "coordination_required": true
+    }
+}

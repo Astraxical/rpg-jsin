@@ -1,0 +1,58 @@
+{
+    "identity": {"$template": "$identity"},
+    "prestige_info": {
+        "current_prestige": 0,
+        "max_prestige": 10,
+        "prestige_points": 0,
+        "total_prestige_points": 0,
+        "next_prestige_cost": 1000000
+    },
+    "requirements": {
+        "max_level_required": 100,
+        "all_skills_mastered": false,
+        "special_achievements": [],
+        "legendary_items": 0,
+        "world_completion": 0.0
+    },
+    "benefits": {
+        "experience_multiplier": 1.0,
+        "rare_drop_chance": 1.0,
+        "skill_point_bonus": 0,
+        "attribute_point_bonus": 0,
+        "special_abilities": [],
+        "cosmetic_rewards": []
+    },
+    "prestige_levels": {
+        "1": {
+            "cost": 1000000,
+            "rewards": {
+                "experience_bonus": 0.1,
+                "title": "Prestigious",
+                "cosmetic": "golden_aura"
+            }
+        },
+        "5": {
+            "cost": 10000000,
+            "rewards": {
+                "experience_bonus": 0.5,
+                "skill_points": 10,
+                "special_ability": "prestige_strike"
+            }
+        },
+        "10": {
+            "cost": 100000000,
+            "rewards": {
+                "experience_bonus": 1.0,
+                "legendary_status": true,
+                "unique_class": "prestige_master"
+            }
+        }
+    },
+    "reset_effects": {
+        "level_reset": true,
+        "skills_reset": true,
+        "equipment_kept": false,
+        "currency_kept": 0.1,
+        "achievements_kept": true
+    }
+}

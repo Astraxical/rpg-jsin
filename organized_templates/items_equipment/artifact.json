@@ -1,0 +1,65 @@
+{
+    "identity": {"$template": "$identity"},
+    "artifact_info": {
+        "name": "---",
+        "title": "---",
+        "artifact_type": "weapon",
+        "rarity": "legendary",
+        "power_rating": 1000,
+        "age": 1000
+    },
+    "origin": {
+        "creator": {"$template": "$identity"},
+        "creation_method": "divine_forging",
+        "creation_location": "celestial_forge",
+        "creation_date": 0,
+        "purpose": "---"
+    },
+    "legend": {
+        "historical_events": [],
+        "famous_wielders": [],
+        "great_deeds": [],
+        "tragic_events": [],
+        "prophecies": []
+    },
+    "powers": {
+        "passive_abilities": [
+            {
+                "name": "eternal_sharpness",
+                "description": "Never dulls or breaks",
+                "effect": "durability_infinite"
+            }
+        ],
+        "active_abilities": [
+            {
+                "name": "divine_strike",
+                "description": "Channels divine power",
+                "cooldown": 86400,
+                "mana_cost": 100,
+                "effect": "holy_damage_x10"
+            }
+        ],
+        "awakened_abilities": [],
+        "sealed_abilities": []
+    },
+    "requirements": {
+        "level_requirement": 80,
+        "class_requirement": ["paladin", "cleric"],
+        "alignment_requirement": "good",
+        "quest_requirement": "divine_trial",
+        "worthiness_test": true
+    },
+    "curse_blessing": {
+        "blessed": true,
+        "cursed": false,
+        "blessing_effects": ["divine_protection", "evil_bane"],
+        "curse_effects": [],
+        "removal_conditions": []
+    },
+    "evolution": {
+        "can_evolve": true,
+        "evolution_triggers": ["divine_favor", "legendary_deeds"],
+        "evolution_stages": ["awakened", "transcendent", "mythical"],
+        "current_stage": "dormant"
+    }
+}

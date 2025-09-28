@@ -1,0 +1,67 @@
+{
+    "channels": {
+        "global": {
+            "enabled": true,
+            "level_requirement": 1,
+            "cooldown": 5,
+            "character_limit": 200,
+            "moderated": true
+        },
+        "local": {
+            "enabled": true,
+            "level_requirement": 1,
+            "cooldown": 1,
+            "character_limit": 150,
+            "range": 50
+        },
+        "guild": {
+            "enabled": true,
+            "level_requirement": 1,
+            "cooldown": 1,
+            "character_limit": 300,
+            "members_only": true
+        },
+        "party": {
+            "enabled": true,
+            "level_requirement": 1,
+            "cooldown": 1,
+            "character_limit": 200,
+            "party_only": true
+        },
+        "whisper": {
+            "enabled": true,
+            "level_requirement": 1,
+            "cooldown": 1,
+            "character_limit": 500,
+            "private": true
+        },
+        "trade": {
+            "enabled": true,
+            "level_requirement": 5,
+            "cooldown": 10,
+            "character_limit": 100,
+            "trade_only": true
+        }
+    },
+    "moderation": {
+        "profanity_filter": true,
+        "spam_protection": true,
+        "link_filtering": true,
+        "caps_limit": 0.5,
+        "repeat_limit": 3
+    },
+    "features": {
+        "emotes": true,
+        "links": false,
+        "formatting": true,
+        "timestamps": true,
+        "player_mentions": true,
+        "channel_switching": true
+    },
+    "history": {
+        "max_messages": 100,
+        "retention_time": 86400,
+        "searchable": true,
+        "exportable": false
+    }
+}

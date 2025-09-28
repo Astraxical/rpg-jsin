@@ -1,0 +1,99 @@
+{
+    "identity": {"$template": "$identity"},
+    "weather_patterns": {
+        "seasonal_patterns": {
+            "spring": {
+                "temperature_range": [10, 20],
+                "precipitation": "moderate",
+                "wind_patterns": "gentle",
+                "storm_frequency": "low"
+            },
+            "summer": {
+                "temperature_range": [20, 35],
+                "precipitation": "low",
+                "wind_patterns": "variable",
+                "storm_frequency": "moderate"
+            },
+            "autumn": {
+                "temperature_range": [5, 15],
+                "precipitation": "high",
+                "wind_patterns": "strong",
+                "storm_frequency": "high"
+            },
+            "winter": {
+                "temperature_range": [-10, 5],
+                "precipitation": "moderate",
+                "wind_patterns": "harsh",
+                "storm_frequency": "moderate"
+            }
+        },
+        "daily_patterns": {
+            "temperature_variation": 10,
+            "humidity_cycle": "normal",
+            "wind_cycle": "normal",
+            "pressure_changes": "stable"
+        }
+    },
+    "seasonal_changes": {
+        "season_length": 90,
+        "transition_period": 7,
+        "seasonal_effects": {
+            "agriculture": {},
+            "wildlife": {},
+            "magic": {},
+            "travel": {}
+        },
+        "extreme_seasons": {
+            "drought_chance": 0.1,
+            "flood_chance": 0.1,
+            "harsh_winter_chance": 0.1,
+            "early_spring_chance": 0.1
+        }
+    },
+    "climate_zones": {
+        "tropical": {
+            "temperature_base": 25,
+            "humidity_base": 80,
+            "rainfall_base": 200,
+            "seasonal_variation": "minimal"
+        },
+        "temperate": {
+            "temperature_base": 15,
+            "humidity_base": 60,
+            "rainfall_base": 100,
+            "seasonal_variation": "moderate"
+        },
+        "arctic": {
+            "temperature_base": -10,
+            "humidity_base": 40,
+            "rainfall_base": 20,
+            "seasonal_variation": "extreme"
+        },
+        "desert": {
+            "temperature_base": 30,
+            "humidity_base": 20,
+            "rainfall_base": 5,
+            "seasonal_variation": "minimal"
+        }
+    },
+    "climate_effects": {
+        "on_creatures": {
+            "adaptation_requirements": {},
+            "migration_patterns": {},
+            "breeding_cycles": {},
+            "hibernation_needs": {}
+        },
+        "on_vegetation": {
+            "growth_rates": {},
+            "flowering_seasons": {},
+            "dormancy_periods": {},
+            "adaptation_traits": {}
+        },
+        "on_civilization": {
+            "building_requirements": {},
+            "clothing_needs": {},
+            "food_preservation": {},
+            "transportation_effects": {}
+        }
+    }
+}

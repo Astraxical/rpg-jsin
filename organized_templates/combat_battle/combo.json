@@ -1,0 +1,62 @@
+{
+    "identity": {"$template": "$identity"},
+    "combo_info": {
+        "name": "---",
+        "type": "attack",
+        "difficulty": "normal",
+        "combo_length": 3,
+        "timing_window": 1.5
+    },
+    "sequence": [
+        {
+            "step": 1,
+            "action": "light_attack",
+            "timing": 0.0,
+            "input": "left_click",
+            "damage_multiplier": 1.0
+        },
+        {
+            "step": 2,
+            "action": "heavy_attack",
+            "timing": 0.8,
+            "input": "right_click",
+            "damage_multiplier": 1.5
+        },
+        {
+            "step": 3,
+            "action": "special_attack",
+            "timing": 1.6,
+            "input": "space",
+            "damage_multiplier": 2.0
+        }
+    ],
+    "requirements": {
+        "weapon_type": "sword",
+        "skill_level": 10,
+        "stamina_cost": 30,
+        "mana_cost": 0,
+        "cooldown": 5
+    },
+    "effects": {
+        "total_damage_multiplier": 1.8,
+        "status_effects": ["stun"],
+        "special_effects": ["knockback"],
+        "visual_effects": ["sword_trail", "impact_flash"]
+    },
+    "mastery": {
+        "practice_count": 0,
+        "success_rate": 0.5,
+        "perfect_executions": 0,
+        "mastery_level": "novice"
+    },
+    "variations": {
+        "speed_variant": {
+            "timing_modifier": 0.8,
+            "damage_modifier": 0.9
+        },
+        "power_variant": {
+            "timing_modifier": 1.2,
+            "damage_modifier": 1.3
+        }
+    }
+}

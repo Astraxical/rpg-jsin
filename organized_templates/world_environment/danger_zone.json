@@ -1,0 +1,92 @@
+{
+    "identity": {"$template": "$identity"},
+    "zone_info": {
+        "name": "---",
+        "zone_type": "death_valley",
+        "danger_level": "extreme",
+        "size": "large",
+        "recommended_level": 80
+    },
+    "location": {"$template": "$loc"},
+    "boundaries": {
+        "shape": "irregular",
+        "area": 10000,
+        "warning_perimeter": 200,
+        "entry_points": 3,
+        "escape_routes": 1
+    },
+    "hazards": {
+        "environmental": {
+            "toxic_atmosphere": {
+                "damage_per_second": 50,
+                "protection_required": "gas_mask",
+                "immunity_possible": false
+            },
+            "extreme_temperature": {
+                "damage_per_second": 25,
+                "protection_required": "thermal_suit",
+                "seasonal_variation": true
+            },
+            "radiation": {
+                "damage_per_second": 30,
+                "cumulative_effect": true,
+                "protection_required": "radiation_suit"
+            }
+        },
+        "magical": {
+            "mana_drain": {
+                "drain_rate": 100,
+                "affects_all_magic": true,
+                "resistance_possible": true
+            },
+            "reality_distortion": {
+                "confusion_chance": 0.3,
+                "teleportation_failure": 0.5,
+                "spell_backfire": 0.2
+            }
+        },
+        "creatures": {
+            "hostile_spawns": {
+                "spawn_rate": 3.0,
+                "aggression_level": "extreme",
+                "pack_hunting": true
+            },
+            "apex_predators": {
+                "spawn_chance": 0.1,
+                "level_range": {"min": 90, "max": 100},
+                "territorial": true
+            }
+        }
+    },
+    "entry_requirements": {
+        "level_requirement": 70,
+        "party_recommended": true,
+        "equipment_requirements": ["protective_gear"],
+        "preparation_items": ["antidotes", "healing_potions"],
+        "warning_acknowledgment": true
+    },
+    "rewards": {
+        "high_value_resources": {
+            "rare_materials": 0.3,
+            "legendary_components": 0.1,
+            "unique_artifacts": 0.05
+        },
+        "experience_bonus": 3.0,
+        "achievement_unlocks": ["danger_seeker", "survivor"],
+        "exclusive_content": ["hidden_dungeons", "secret_bosses"]
+    },
+    "survival_mechanics": {
+        "death_penalty": "severe",
+        "resurrection_difficulty": "extreme",
+        "equipment_loss": 0.5,
+        "corruption_effects": ["stat_drain", "curse_accumulation"],
+        "time_limit": 7200
+    },
+    "navigation": {
+        "visibility": "limited",
+        "compass_interference": true,
+        "map_accuracy": 0.3,
+        "landmark_reliability": "poor",
+        "getting_lost_chance": 0.4
+    }
+}

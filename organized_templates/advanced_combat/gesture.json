@@ -1,0 +1,71 @@
+{
+    "identity": {"$template": "$identity"},
+    "somatic_components": {
+        "hand_dexterity": 1.0,
+        "finger_precision": 1.0,
+        "gesture_speed": 1.0,
+        "gesture_fluidity": 1.0,
+        "ambidextrous": false
+    },
+    "gesture_types": {
+        "hand_signs": {
+            "known_signs": [],
+            "sign_complexity": {},
+            "combination_signs": [],
+            "secret_signs": []
+        },
+        "ritual_gestures": {
+            "ceremonial_movements": [],
+            "dance_patterns": [],
+            "symbolic_gestures": [],
+            "group_rituals": []
+        },
+        "combat_gestures": {
+            "quick_cast_gestures": [],
+            "defensive_gestures": [],
+            "channeling_poses": [],
+            "focus_positions": []
+        },
+        "meditation_poses": {
+            "sitting_positions": [],
+            "standing_forms": [],
+            "moving_meditations": [],
+            "breathing_positions": []
+        }
+    },
+    "gesture_mastery": {
+        "muscle_memory": {},
+        "gesture_accuracy": 1.0,
+        "gesture_speed": 1.0,
+        "gesture_power": 1.0,
+        "improvisation_ability": 0
+    },
+    "physical_requirements": {
+        "hand_mobility": true,
+        "arm_flexibility": 100,
+        "finger_independence": 100,
+        "coordination_level": 100,
+        "injury_compensation": []
+    },
+    "gesture_effects": {
+        "spell_focus": 1.0,
+        "power_channeling": 1.0,
+        "elemental_affinity": {},
+        "casting_stability": 1.0,
+        "mana_flow_control": 1.0
+    },
+    "gesture_limitations": {
+        "binding_vulnerability": true,
+        "hand_injury_effects": {},
+        "fatigue_accumulation": 0,
+        "cramping_threshold": 100,
+        "environmental_restrictions": []
+    },
+    "cultural_gestures": {
+        "regional_variations": {},
+        "school_traditions": {},
+        "family_techniques": {},
+        "forbidden_gestures": [],
+        "sacred_movements": []
+    }
+}

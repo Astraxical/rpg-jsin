@@ -1,0 +1,39 @@
+{
+    "identity": {"$template": "$identity"},
+    "friends": [
+        {
+            "friend_id": {"$template": "$identity"},
+            "friendship_level": 1,
+            "added_date": 0,
+            "last_interaction": 0,
+            "online_status": "offline",
+            "mutual_friends": 0,
+            "blocked": false,
+            "favorite": false
+        }
+    ],
+    "friend_requests": {
+        "incoming": [],
+        "outgoing": [],
+        "max_pending": 20
+    },
+    "settings": {
+        "max_friends": 100,
+        "auto_accept": false,
+        "show_online_status": true,
+        "allow_friend_requests": true,
+        "friend_notifications": true
+    },
+    "categories": {
+        "close_friends": [],
+        "guild_mates": [],
+        "party_members": [],
+        "acquaintances": []
+    },
+    "statistics": {
+        "total_friends": 0,
+        "online_friends": 0,
+        "mutual_connections": 0,
+        "friendship_score": 0
+    }
+}

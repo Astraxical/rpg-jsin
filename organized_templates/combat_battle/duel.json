@@ -1,0 +1,48 @@
+{
+    "identity": {"$template": "$identity"},
+    "duel_info": {
+        "challenger": {"$template": "$identity"},
+        "challenged": {"$template": "$identity"},
+        "duel_type": "honor",
+        "stakes": "reputation",
+        "witness_required": true
+    },
+    "rules": {
+        "weapons_allowed": ["sword", "rapier", "pistol"],
+        "armor_allowed": false,
+        "magic_allowed": false,
+        "healing_allowed": false,
+        "surrender_allowed": true,
+        "death_allowed": false
+    },
+    "conditions": {
+        "victory_condition": "first_blood",
+        "time_limit": 600,
+        "location": {"$template": "$loc"},
+        "witnesses": [],
+        "referee": {"$template": "$identity"}
+    },
+    "preparation": {
+        "challenge_issued": 0,
+        "response_deadline": 86400,
+        "preparation_time": 3600,
+        "weapon_selection": "---",
+        "final_words": "---"
+    },
+    "outcome": {
+        "winner": null,
+        "loser": null,
+        "result": "pending",
+        "honor_gained": 0,
+        "honor_lost": 0,
+        "reputation_change": 0,
+        "consequences": []
+    },
+    "statistics": {
+        "duration": 0,
+        "attacks_made": 0,
+        "hits_landed": 0,
+        "damage_dealt": 0,
+        "critical_moments": []
+    }
+}

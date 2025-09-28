@@ -1,0 +1,100 @@
+{
+    "identity": {"$template": "$identity"},
+    "war_info": {
+        "name": "---",
+        "war_type": "guild_war",
+        "scale": "large",
+        "status": "active",
+        "start_date": 0,
+        "estimated_duration": 604800
+    },
+    "participants": {
+        "attacking_faction": {
+            "faction_id": {"$template": "$identity"},
+            "guilds": [],
+            "total_members": 0,
+            "war_score": 0,
+            "objectives": ["capture_territory", "defeat_enemy"]
+        },
+        "defending_faction": {
+            "faction_id": {"$template": "$identity"},
+            "guilds": [],
+            "total_members": 0,
+            "war_score": 0,
+            "objectives": ["defend_territory", "repel_invaders"]
+        },
+        "neutral_parties": [],
+        "mercenaries": []
+    },
+    "battlefields": [
+        {
+            "location": {"$template": "$loc"},
+            "battlefield_type": "siege",
+            "control": "contested",
+            "strategic_value": 100,
+            "current_battle": null
+        }
+    ],
+    "war_mechanics": {
+        "victory_conditions": {
+            "territory_control": 0.8,
+            "enemy_elimination": false,
+            "objective_completion": true,
+            "time_limit": 604800
+        },
+        "battle_system": {
+            "battle_duration": 7200,
+            "respawn_allowed": true,
+            "reinforcements": true,
+            "siege_weapons": true
+        },
+        "resource_warfare": {
+            "supply_lines": true,
+            "resource_raids": true,
+            "economic_warfare": true,
+            "blockades": true
+        }
+    },
+    "war_assets": {
+        "military_units": {
+            "infantry": 0,
+            "cavalry": 0,
+            "archers": 0,
+            "siege_engines": 0,
+            "magical_units": 0
+        },
+        "fortifications": {
+            "castles": 0,
+            "outposts": 0,
+            "walls": 0,
+            "towers": 0
+        },
+        "supplies": {
+            "food": 0,
+            "weapons": 0,
+            "ammunition": 0,
+            "medical_supplies": 0
+        }
+    },
+    "war_events": {
+        "major_battles": [],
+        "sieges": [],
+        "raids": [],
+        "diplomatic_events": [],
+        "turning_points": []
+    },
+    "consequences": {
+        "territorial_changes": [],
+        "political_changes": [],
+        "economic_impact": 0,
+        "casualties": 0,
+        "war_crimes": []
+    },
+    "peace_negotiations": {
+        "negotiation_status": "none",
+        "mediators": [],
+        "peace_terms": [],
+        "ceasefire_agreements": [],
+        "reparations": 0
+    }
+}

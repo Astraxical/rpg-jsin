@@ -1,0 +1,48 @@
+{
+    "identity": {"$template": "$identity"},
+    "account_info": {
+        "account_number": "---",
+        "account_type": "standard",
+        "owner": {"$template": "$identity"},
+        "opened_date": 0,
+        "status": "active"
+    },
+    "balances": {
+        "checking": 0,
+        "savings": 0,
+        "investment": 0,
+        "total": 0
+    },
+    "services": {
+        "storage": {
+            "vault_slots": 50,
+            "used_slots": 0,
+            "monthly_fee": 10,
+            "security_level": "standard"
+        },
+        "loans": {
+            "available_credit": 1000,
+            "current_debt": 0,
+            "interest_rate": 0.05,
+            "payment_due": 0
+        },
+        "investments": {
+            "portfolio_value": 0,
+            "monthly_return": 0.02,
+            "risk_level": "low"
+        }
+    },
+    "transaction_history": [],
+    "security": {
+        "pin_required": true,
+        "two_factor_auth": false,
+        "failed_attempts": 0,
+        "locked_until": 0
+    },
+    "fees": {
+        "withdrawal_fee": 0.01,
+        "transfer_fee": 0.02,
+        "maintenance_fee": 5,
+        "overdraft_fee": 25
+    }
+}

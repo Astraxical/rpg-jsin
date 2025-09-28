@@ -1,0 +1,72 @@
+{
+    "identity": {"$template": "$identity"},
+    "siege_info": {
+        "name": "---",
+        "type": "castle_siege",
+        "scale": "large",
+        "max_participants": 200,
+        "duration": 7200,
+        "preparation_time": 3600
+    },
+    "location": {"$template": "$loc"},
+    "factions": {
+        "attackers": {
+            "faction_id": {"$template": "$identity"},
+            "participants": [],
+            "commander": {"$template": "$identity"},
+            "objectives": ["breach_walls", "capture_keep", "defeat_lord"],
+            "resources": 10000
+        },
+        "defenders": {
+            "faction_id": {"$template": "$identity"},
+            "participants": [],
+            "commander": {"$template": "$identity"},
+            "objectives": ["defend_walls", "protect_keep", "survive"],
+            "resources": 15000
+        }
+    },
+    "siege_weapons": {
+        "catapults": 0,
+        "trebuchets": 0,
+        "battering_rams": 0,
+        "siege_towers": 0,
+        "ballistas": 0,
+        "cannons": 0
+    },
+    "fortifications": {
+        "outer_walls": {
+            "health": 10000,
+            "max_health": 10000,
+            "breached": false
+        },
+        "inner_walls": {
+            "health": 15000,
+            "max_health": 15000,
+            "breached": false
+        },
+        "gates": {
+            "health": 5000,
+            "max_health": 5000,
+            "destroyed": false
+        },
+        "keep": {
+            "health": 20000,
+            "max_health": 20000,
+            "captured": false
+        }
+    },
+    "phases": {
+        "preparation": {
+            "duration": 3600,
+            "activities": ["deploy_weapons", "position_troops", "fortify"]
+        },
+        "assault": {
+            "duration": 5400,
+            "activities": ["attack_walls", "siege_warfare", "capture_points"]
+        },
+        "final_battle": {
+            "duration": 1800,
+            "activities": ["keep_assault", "lord_battle", "victory_conditions"]
+        }
+    }
+}

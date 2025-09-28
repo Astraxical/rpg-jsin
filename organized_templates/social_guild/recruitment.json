@@ -1,0 +1,101 @@
+{
+    "identity": {"$template": "$identity"},
+    "recruitment_info": {
+        "organization": {"$template": "$identity"},
+        "recruitment_type": "open",
+        "campaign_status": "active",
+        "target_positions": 10,
+        "current_applications": 5
+    },
+    "requirements": {
+        "basic_requirements": {
+            "minimum_level": 10,
+            "character_age": 30,
+            "clean_record": true,
+            "language_proficiency": "common"
+        },
+        "skill_requirements": {
+            "combat_skills": 15,
+            "crafting_skills": 10,
+            "social_skills": 5,
+            "specialized_skills": []
+        },
+        "character_requirements": {
+            "alignment": "any",
+            "reputation": 100,
+            "references": 2,
+            "background_check": true
+        }
+    },
+    "application_process": {
+        "application_form": {
+            "personal_information": true,
+            "skill_assessment": true,
+            "motivation_statement": true,
+            "references": true
+        },
+        "evaluation_stages": {
+            "initial_screening": {
+                "duration": 86400,
+                "criteria": ["basic_requirements", "application_quality"],
+                "pass_rate": 0.7
+            },
+            "skill_assessment": {
+                "duration": 3600,
+                "criteria": ["practical_tests", "knowledge_tests"],
+                "pass_rate": 0.6
+            },
+            "interview": {
+                "duration": 1800,
+                "criteria": ["personality_fit", "motivation", "communication"],
+                "pass_rate": 0.8
+            },
+            "trial_period": {
+                "duration": 604800,
+                "criteria": ["performance", "integration", "reliability"],
+                "pass_rate": 0.9
+            }
+        }
+    },
+    "recruitment_methods": {
+        "public_announcements": {
+            "active": true,
+            "reach": 1000,
+            "cost": 100,
+            "effectiveness": 0.3
+        },
+        "referral_program": {
+            "active": true,
+            "referral_bonus": 500,
+            "success_rate": 0.6,
+            "quality_rating": 0.8
+        },
+        "headhunting": {
+            "active": false,
+            "target_individuals": [],
+            "success_rate": 0.9,
+            "cost_per_recruit": 2000
+        },
+        "recruitment_events": {
+            "active": true,
+            "event_frequency": "monthly",
+            "attendance": 50,
+            "conversion_rate": 0.2
+        }
+    },
+    "incentives": {
+        "signing_bonus": 1000,
+        "equipment_package": ["basic_gear", "uniform"],
+        "training_provided": true,
+        "career_advancement": true,
+        "benefits_package": ["health", "housing", "meals"]
+    },
+    "statistics": {
+        "applications_received": 0,
+        "applications_approved": 0,
+        "recruitment_success_rate": 0.0,
+        "retention_rate": 0.0,
+        "cost_per_recruit": 0,
+        "time_to_fill": 0
+    }
+}

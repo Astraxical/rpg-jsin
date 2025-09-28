@@ -1,0 +1,47 @@
+{
+    "identity": {"$template": "$identity"},
+    "ranking_info": {
+        "current_rank": 1000,
+        "highest_rank": 1000,
+        "rating": 1200,
+        "tier": "bronze",
+        "division": 3,
+        "league_points": 0
+    },
+    "statistics": {
+        "total_matches": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "win_rate": 0.0,
+        "kill_death_ratio": 1.0,
+        "average_damage": 0,
+        "longest_win_streak": 0,
+        "current_streak": 0
+    },
+    "seasonal_data": {
+        "season": 1,
+        "season_start": 0,
+        "season_end": 0,
+        "season_rank": 1000,
+        "season_rewards": [],
+        "placement_matches": 0,
+        "placement_complete": false
+    },
+    "match_history": [
+        {
+            "match_id": "---",
+            "timestamp": 0,
+            "opponent": {"$template": "$identity"},
+            "result": "win",
+            "rating_change": 25,
+            "duration": 300
+        }
+    ],
+    "rewards": {
+        "daily_rewards": [],
+        "weekly_rewards": [],
+        "seasonal_rewards": [],
+        "milestone_rewards": []
+    }
+}

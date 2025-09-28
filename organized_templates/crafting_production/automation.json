@@ -1,0 +1,90 @@
+{
+    "identity": {"$template": "$identity"},
+    "automation_info": {
+        "system_name": "---",
+        "automation_type": "mechanical",
+        "complexity": "advanced",
+        "automation_level": 0.7,
+        "reliability": 0.9
+    },
+    "automated_processes": {
+        "material_handling": {
+            "automated": true,
+            "efficiency": 1.5,
+            "error_rate": 0.01,
+            "maintenance_interval": 604800
+        },
+        "assembly": {
+            "automated": false,
+            "efficiency": 1.0,
+            "error_rate": 0.05,
+            "human_oversight": true
+        },
+        "quality_inspection": {
+            "automated": true,
+            "efficiency": 2.0,
+            "error_rate": 0.02,
+            "ai_powered": true
+        },
+        "packaging": {
+            "automated": true,
+            "efficiency": 3.0,
+            "error_rate": 0.005,
+            "speed_bonus": 2.0
+        }
+    },
+    "automation_components": {
+        "mechanical_arms": {
+            "count": 4,
+            "precision": 0.95,
+            "speed": 1.8,
+            "load_capacity": 50
+        },
+        "conveyor_systems": {
+            "length": 100,
+            "speed": 2.0,
+            "capacity": 200,
+            "smart_routing": true
+        },
+        "sensors": {
+            "vision_systems": 8,
+            "pressure_sensors": 12,
+            "temperature_monitors": 6,
+            "quality_scanners": 4
+        },
+        "control_systems": {
+            "central_ai": true,
+            "backup_systems": 2,
+            "remote_monitoring": true,
+            "predictive_maintenance": true
+        }
+    },
+    "benefits": {
+        "production_speed": 2.5,
+        "quality_consistency": 1.8,
+        "labor_cost_reduction": 0.6,
+        "waste_reduction": 0.4,
+        "safety_improvement": 0.9
+    },
+    "maintenance": {
+        "scheduled_maintenance": 86400,
+        "predictive_maintenance": true,
+        "self_diagnostic": true,
+        "maintenance_cost": 1000,
+        "downtime_per_maintenance": 3600
+    },
+    "upgrade_paths": {
+        "ai_enhancement": {
+            "cost": 50000,
+            "benefits": ["learning_algorithms", "adaptive_optimization"]
+        },
+        "precision_improvement": {
+            "cost": 30000,
+            "benefits": ["higher_accuracy", "reduced_waste"]
+        },
+        "speed_optimization": {
+            "cost": 40000,
+            "benefits": ["faster_production", "increased_throughput"]
+        }
+    }
+}

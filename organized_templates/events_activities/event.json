@@ -1,0 +1,49 @@
+{
+    "identity": {"$template": "$identity"},
+    "event_info": {
+        "name": "---",
+        "type": "seasonal",
+        "category": "festival",
+        "importance": "major",
+        "recurring": true
+    },
+    "schedule": {
+        "start_time": 0,
+        "end_time": 0,
+        "duration": 86400,
+        "frequency": "yearly",
+        "next_occurrence": 0
+    },
+    "location": {"$template": "$loc"},
+    "participation": {
+        "participants": [],
+        "max_participants": 100,
+        "level_requirement": 1,
+        "faction_requirement": null,
+        "registration_required": false
+    },
+    "activities": {
+        "main_activities": ["parade", "contests", "performances"],
+        "side_activities": ["games", "trading", "socializing"],
+        "special_activities": ["boss_fight", "treasure_hunt"],
+        "rewards": ["experience", "items", "titles", "currency"]
+    },
+    "effects": {
+        "global_effects": ["experience_boost", "drop_rate_increase"],
+        "local_effects": ["decoration_spawns", "npc_behavior_change"],
+        "player_effects": ["mood_boost", "social_bonus"],
+        "economic_effects": ["price_changes", "special_vendors"]
+    },
+    "requirements": {
+        "preparation_time": 3600,
+        "resources_needed": ["decorations", "food", "entertainment"],
+        "staff_required": 10,
+        "budget": 1000
+    },
+    "progression": {
+        "phases": ["preparation", "opening", "main_event", "closing"],
+        "milestones": ["attendance_goals", "activity_completion"],
+        "achievements": ["event_organizer", "perfect_attendance"],
+        "legacy_effects": ["reputation_boost", "unlock_content"]
+    }
+}

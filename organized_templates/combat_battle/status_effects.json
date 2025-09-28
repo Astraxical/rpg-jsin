@@ -1,0 +1,88 @@
+{
+    "buffs": {
+        "strength_boost": {
+            "duration": 300,
+            "intensity": 1.5,
+            "stacks": false,
+            "dispellable": true
+        },
+        "speed_boost": {
+            "duration": 180,
+            "intensity": 1.3,
+            "stacks": false,
+            "dispellable": true
+        },
+        "magic_shield": {
+            "duration": 600,
+            "intensity": 0.5,
+            "stacks": false,
+            "dispellable": true
+        },
+        "regeneration": {
+            "duration": 120,
+            "intensity": 5,
+            "stacks": true,
+            "dispellable": true
+        }
+    },
+    "debuffs": {
+        "poison": {
+            "duration": 60,
+            "intensity": 2,
+            "stacks": true,
+            "dispellable": true,
+            "damage_per_tick": 5
+        },
+        "paralysis": {
+            "duration": 30,
+            "intensity": 1.0,
+            "stacks": false,
+            "dispellable": true,
+            "movement_disabled": true
+        },
+        "silence": {
+            "duration": 45,
+            "intensity": 1.0,
+            "stacks": false,
+            "dispellable": true,
+            "magic_disabled": true
+        },
+        "weakness": {
+            "duration": 180,
+            "intensity": 0.7,
+            "stacks": false,
+            "dispellable": true
+        }
+    },
+    "conditions": {
+        "burning": {
+            "duration": 15,
+            "intensity": 3,
+            "stacks": true,
+            "dispellable": false,
+            "spread_chance": 0.2
+        },
+        "frozen": {
+            "duration": 10,
+            "intensity": 1.0,
+            "stacks": false,
+            "dispellable": true,
+            "movement_disabled": true,
+            "shatter_vulnerable": true
+        },
+        "stunned": {
+            "duration": 5,
+            "intensity": 1.0,
+            "stacks": false,
+            "dispellable": false,
+            "action_disabled": true
+        },
+        "charmed": {
+            "duration": 30,
+            "intensity": 1.0,
+            "stacks": false,
+            "dispellable": true,
+            "control_reversed": true
+        }
+    }
+}

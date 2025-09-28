@@ -1,0 +1,49 @@
+{
+    "market_info": {
+        "name": "---",
+        "location": {"$template": "$loc"},
+        "type": "general",
+        "size": "medium",
+        "operating_hours": {
+            "open": 6,
+            "close": 22,
+            "days_open": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday"]
+        }
+    },
+    "supply_demand": {
+        "high_demand": [],
+        "low_demand": [],
+        "oversupply": [],
+        "shortage": [],
+        "trending_up": [],
+        "trending_down": []
+    },
+    "pricing": {
+        "base_markup": 1.2,
+        "demand_multiplier": 1.0,
+        "supply_multiplier": 1.0,
+        "quality_multiplier": 1.0,
+        "reputation_discount": 0.0,
+        "bulk_discount": 0.05
+    },
+    "vendors": {
+        "weapon_smith": {"$template": "$identity"},
+        "armor_smith": {"$template": "$identity"},
+        "general_goods": {"$template": "$identity"},
+        "magic_items": {"$template": "$identity"},
+        "food_vendor": {"$template": "$identity"}
+    },
+    "services": {
+        "repair": true,
+        "enchanting": false,
+        "banking": true,
+        "storage": true,
+        "auction": false
+    },
+    "taxes": {
+        "sales_tax": 0.05,
+        "vendor_fee": 0.02,
+        "import_duty": 0.1,
+        "luxury_tax": 0.15
+    }
+}

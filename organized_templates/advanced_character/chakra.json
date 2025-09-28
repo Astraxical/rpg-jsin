@@ -1,0 +1,80 @@
+{
+    "identity": {"$template": "$identity"},
+    "energy_centers": {
+        "root_chakra": {
+            "name": "Muladhara",
+            "color": "red",
+            "element": "earth",
+            "activation_level": 0,
+            "blockage_level": 0,
+            "associated_attributes": ["survival", "grounding", "stability"]
+        },
+        "sacral_chakra": {
+            "name": "Svadhisthana",
+            "color": "orange",
+            "element": "water",
+            "activation_level": 0,
+            "blockage_level": 0,
+            "associated_attributes": ["creativity", "sexuality", "emotion"]
+        },
+        "solar_plexus_chakra": {
+            "name": "Manipura",
+            "color": "yellow",
+            "element": "fire",
+            "activation_level": 0,
+            "blockage_level": 0,
+            "associated_attributes": ["power", "confidence", "control"]
+        },
+        "heart_chakra": {
+            "name": "Anahata",
+            "color": "green",
+            "element": "air",
+            "activation_level": 0,
+            "blockage_level": 0,
+            "associated_attributes": ["love", "compassion", "connection"]
+        },
+        "throat_chakra": {
+            "name": "Vishuddha",
+            "color": "blue",
+            "element": "space",
+            "activation_level": 0,
+            "blockage_level": 0,
+            "associated_attributes": ["communication", "truth", "expression"]
+        },
+        "third_eye_chakra": {
+            "name": "Ajna",
+            "color": "indigo",
+            "element": "light",
+            "activation_level": 0,
+            "blockage_level": 0,
+            "associated_attributes": ["intuition", "wisdom", "perception"]
+        },
+        "crown_chakra": {
+            "name": "Sahasrara",
+            "color": "violet",
+            "element": "thought",
+            "activation_level": 0,
+            "blockage_level": 0,
+            "associated_attributes": ["spirituality", "enlightenment", "connection_to_divine"]
+        }
+    },
+    "chakra_alignment": {
+        "overall_alignment": 0,
+        "alignment_techniques": ["meditation", "yoga", "crystal_healing", "sound_therapy"],
+        "alignment_progress": 0,
+        "misalignment_effects": []
+    },
+    "power_flow": {
+        "energy_flow_rate": 1.0,
+        "flow_direction": "upward",
+        "flow_blockages": [],
+        "flow_enhancement": [],
+        "kundalini_awakening": false
+    },
+    "chakra_abilities": {
+        "unlocked_abilities": [],
+        "ability_strength": {},
+        "ability_mastery": {},
+        "forbidden_abilities": []
+    }
+}

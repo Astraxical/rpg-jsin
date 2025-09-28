@@ -1,0 +1,80 @@
+{
+    "identity": {"$template": "$identity"},
+    "armor_components": {
+        "plates": {
+            "material": "steel",
+            "thickness": 5,
+            "coverage": 80,
+            "flexibility": 50,
+            "weight": 10,
+            "protection_value": 15
+        },
+        "padding": {
+            "material": "cloth",
+            "thickness": 2,
+            "comfort": 80,
+            "moisture_wicking": 50,
+            "insulation": 30,
+            "cushioning": 70
+        },
+        "joints": {
+            "material": "leather",
+            "flexibility": 90,
+            "durability": 60,
+            "protection": 5,
+            "range_of_motion": 85,
+            "wear_resistance": 70
+        },
+        "straps": {
+            "material": "leather",
+            "adjustability": 80,
+            "strength": 70,
+            "comfort": 60,
+            "quick_release": false,
+            "security": 80
+        }
+    },
+    "armor_properties": {
+        "total_protection": 0,
+        "weight_distribution": "balanced",
+        "mobility_impact": 0,
+        "stealth_penalty": 0,
+        "magical_conductivity": 1.0,
+        "environmental_protection": {}
+    },
+    "component_interactions": {
+        "plate_joint_interface": "articulated",
+        "padding_plate_bonding": "secured",
+        "strap_adjustment_system": "buckle",
+        "component_replacement": true,
+        "modular_design": false
+    },
+    "armor_customization": {
+        "size_adjustments": [],
+        "color_options": [],
+        "decorative_elements": [],
+        "functional_additions": [],
+        "personal_modifications": []
+    },
+    "maintenance_requirements": {
+        "cleaning_frequency": 7,
+        "oiling_schedule": 30,
+        "inspection_intervals": 14,
+        "repair_complexity": "moderate",
+        "replacement_indicators": []
+    },
+    "armor_history": {
+        "crafting_origin": "unknown",
+        "previous_wearers": [],
+        "battle_damage": [],
+        "repair_history": [],
+        "modification_log": []
+    },
+    "specialized_features": {
+        "climate_adaptation": {},
+        "magical_enhancements": [],
+        "technological_integration": [],
+        "ceremonial_aspects": [],
+        "combat_specialization": []
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "identity": {"$template":"$identity"},
+    "rank": "---",
+    "placement": "---",
+    "promotion": {
+        "max": 0,
+        "cur": 0,
+        "min": 0
+    },
+    "core": {"$template":"$core"},
+    "quest": {
+        "complete": ["---"],
+        "active": ["---"],
+        "failed": ["---"]
+    },
+    "updated_on": 0
+}

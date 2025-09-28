@@ -1,0 +1,53 @@
+{
+    "identity": {"$template": "$identity"},
+    "spiritual_power": {
+        "current": 100,
+        "maximum": 100,
+        "power_level": 1,
+        "spiritual_rank": "novice",
+        "power_source": "inner_cultivation"
+    },
+    "meditation": {
+        "meditation_level": 1,
+        "meditation_time": 0,
+        "meditation_techniques": ["basic_breathing", "mindfulness"],
+        "meditation_benefits": {
+            "focus_bonus": 0,
+            "mana_regeneration": 0,
+            "stress_reduction": 0
+        },
+        "meditation_locations": ["temple", "nature", "home"]
+    },
+    "enlightenment": {
+        "enlightenment_level": 0,
+        "enlightenment_progress": 0,
+        "insights_gained": [],
+        "wisdom_points": 0,
+        "spiritual_breakthroughs": []
+    },
+    "spiritual_guides": {
+        "spirit_guides": [],
+        "guide_relationships": {},
+        "guide_communication": false,
+        "guide_manifestation": false
+    },
+    "spiritual_practices": {
+        "daily_practices": [],
+        "ritual_knowledge": [],
+        "prayer_effectiveness": 1.0,
+        "offering_history": [],
+        "pilgrimage_completed": []
+    },
+    "spiritual_alignment": {
+        "alignment_type": "neutral",
+        "alignment_strength": 0,
+        "conflicting_energies": [],
+        "harmony_level": 100
+    },
+    "astral_projection": {
+        "projection_ability": false,
+        "projection_range": 0,
+        "projection_duration": 0,
+        "astral_encounters": []
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "identity": {"$template": "$identity"},
+    "political_systems": {
+        "government_type": "monarchy",
+        "power_structure": "centralized",
+        "succession_method": "hereditary",
+        "term_limits": false,
+        "election_system": "none"
+    },
+    "governance": {
+        "executive_branch": {
+            "head_of_state": "king",
+            "advisors": [],
+            "cabinet_positions": [],
+            "executive_powers": [],
+            "term_length": "lifetime"
+        },
+        "legislative_branch": {
+            "legislature_type": "none",
+            "representatives": 0,
+            "voting_system": "none",
+            "law_making_process": "royal_decree",
+            "veto_power": true
+        },
+        "judicial_branch": {
+            "court_system": "royal_courts",
+            "judges": [],
+            "legal_code": "common_law",
+            "appeal_process": "limited",
+            "enforcement": "royal_guard"
+        }
+    },
+    "administrative_divisions": {
+        "provinces": [],
+        "cities": [],
+        "towns": [],
+        "villages": [],
+        "special_territories": []
+    },
+    "political_parties": {
+        "ruling_party": null,
+        "opposition_parties": [],
+        "party_system": "none",
+        "political_spectrum": "traditional",
+        "coalition_government": false
+    },
+    "citizenship": {
+        "citizenship_requirements": [],
+        "rights": [],
+        "responsibilities": [],
+        "voting_eligibility": [],
+        "military_service": "voluntary"
+    },
+    "foreign_relations": {
+        "diplomatic_status": {},
+        "trade_agreements": [],
+        "military_alliances": [],
+        "territorial_disputes": [],
+        "embassy_locations": []
+    },
+    "government_services": {
+        "public_services": [],
+        "infrastructure": [],
+        "education_system": "basic",
+        "healthcare_system": "limited",
+        "social_welfare": "minimal"
+    },
+    "taxation": {
+        "tax_types": ["land_tax", "trade_tax"],
+        "tax_rates": {},
+        "collection_methods": [],
+        "tax_exemptions": [],
+        "revenue_allocation": {}
+    },
+    "military": {
+        "standing_army": true,
+        "military_structure": "feudal",
+        "conscription": false,
+        "military_budget": 0,
+        "defense_strategy": "defensive"
+    }
+}

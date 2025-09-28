@@ -1,0 +1,62 @@
+{
+    "identity": {"$template": "$identity"},
+    "territory_info": {
+        "name": "---",
+        "type": "settlement",
+        "size": "small",
+        "population": 0,
+        "max_population": 100
+    },
+    "location": {"$template": "$loc"},
+    "boundaries": {
+        "north": 0,
+        "south": 0,
+        "east": 0,
+        "west": 0,
+        "area": 0,
+        "shape": "square"
+    },
+    "ownership": {
+        "owner": {"$template": "$identity"},
+        "owner_type": "player",
+        "guild": null,
+        "faction": null,
+        "government": null
+    },
+    "control": {
+        "control_level": 100,
+        "influence_radius": 50,
+        "contested": false,
+        "siege_status": "peaceful",
+        "last_conflict": 0
+    },
+    "resources": {
+        "natural_resources": ["wood", "stone", "water"],
+        "resource_nodes": [],
+        "production_rate": 1.0,
+        "storage_capacity": 1000,
+        "current_storage": 0
+    },
+    "buildings": {
+        "residential": 0,
+        "commercial": 0,
+        "military": 0,
+        "industrial": 0,
+        "special": 0,
+        "total": 0
+    },
+    "defenses": {
+        "walls": false,
+        "gates": 0,
+        "towers": 0,
+        "guards": 0,
+        "defense_rating": 1
+    },
+    "economy": {
+        "tax_rate": 0.1,
+        "income": 0,
+        "expenses": 0,
+        "treasury": 0,
+        "trade_routes": []
+    }
+}

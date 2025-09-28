@@ -1,0 +1,89 @@
+{
+    "identity": {"$template": "$identity"},
+    "diplomatic_info": {
+        "entity_a": {"$template": "$identity"},
+        "entity_b": {"$template": "$identity"},
+        "relationship_type": "neutral",
+        "diplomatic_status": "normal",
+        "established_date": 0
+    },
+    "relationship_levels": {
+        "hostile": {
+            "value": -100,
+            "effects": ["trade_embargo", "military_aggression", "propaganda"],
+            "actions_available": ["declare_war", "sabotage", "espionage"]
+        },
+        "unfriendly": {
+            "value": -50,
+            "effects": ["trade_penalties", "border_tensions", "distrust"],
+            "actions_available": ["economic_pressure", "diplomatic_protests"]
+        },
+        "neutral": {
+            "value": 0,
+            "effects": ["standard_relations", "basic_trade"],
+            "actions_available": ["negotiate", "establish_embassy"]
+        },
+        "friendly": {
+            "value": 50,
+            "effects": ["trade_bonuses", "cooperation", "mutual_support"],
+            "actions_available": ["alliance_proposal", "joint_ventures"]
+        },
+        "allied": {
+            "value": 100,
+            "effects": ["military_alliance", "free_trade", "shared_intelligence"],
+            "actions_available": ["joint_operations", "resource_sharing"]
+        }
+    },
+    "diplomatic_actions": {
+        "negotiations": {
+            "active_negotiations": [],
+            "completed_negotiations": [],
+            "failed_negotiations": [],
+            "negotiation_cooldown": 86400
+        },
+        "treaties": {
+            "trade_agreements": [],
+            "non_aggression_pacts": [],
+            "military_alliances": [],
+            "cultural_exchanges": []
+        },
+        "diplomatic_missions": {
+            "embassies": [],
+            "ambassadors": [],
+            "diplomatic_immunity": true,
+            "consulates": []
+        }
+    },
+    "influence_factors": {
+        "economic": {
+            "trade_volume": 0,
+            "economic_dependence": 0,
+            "trade_disputes": 0,
+            "economic_cooperation": 0
+        },
+        "military": {
+            "military_balance": 0,
+            "border_incidents": 0,
+            "joint_exercises": 0,
+            "arms_trade": 0
+        },
+        "cultural": {
+            "cultural_similarity": 0,
+            "language_barriers": 0,
+            "religious_differences": 0,
+            "cultural_exchanges": 0
+        },
+        "historical": {
+            "past_conflicts": 0,
+            "historical_grievances": 0,
+            "shared_history": 0,
+            "legacy_issues": 0
+        }
+    },
+    "diplomatic_events": {
+        "recent_events": [],
+        "scheduled_meetings": [],
+        "diplomatic_crises": [],
+        "breakthrough_moments": []
+    }
+}

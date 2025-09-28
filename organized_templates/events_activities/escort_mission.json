@@ -1,0 +1,132 @@
+{
+    "identity": {"$template": "$identity"},
+    "mission_info": {
+        "name": "---",
+        "type": "escort",
+        "difficulty": "normal",
+        "estimated_duration": 7200,
+        "danger_level": "moderate"
+    },
+    "escort_target": {
+        "target_identity": {"$template": "$identity"},
+        "target_type": "merchant",
+        "importance": "high",
+        "vulnerability": 0.7,
+        "cooperation_level": 0.8
+    },
+    "route": {
+        "start_location": {"$template": "$loc"},
+        "destination": {"$template": "$loc"},
+        "waypoints": [],
+        "total_distance": 5000,
+        "terrain_difficulty": "moderate",
+        "known_hazards": ["bandits", "wild_animals"]
+    },
+    "escort_objectives": {
+        "primary": [
+            {
+                "description": "Safely deliver target to destination",
+                "type": "protection",
+                "success_condition": "target_survival",
+                "critical": true
+            }
+        ],
+        "secondary": [
+            {
+                "description": "Protect cargo",
+                "type": "cargo_protection",
+                "success_condition": "cargo_intact",
+                "bonus_reward": true
+            },
+            {
+                "description": "Complete within time limit",
+                "type": "time_challenge",
+                "time_limit": 7200,
+                "bonus_reward": true
+            }
+        ]
+    },
+    "threats": {
+        "environmental": {
+            "weather_hazards": ["storms", "extreme_temperature"],
+            "terrain_hazards": ["cliffs", "rivers", "unstable_ground"],
+            "natural_disasters": ["landslides", "floods"]
+        },
+        "hostile_encounters": {
+            "bandits": {
+                "encounter_chance": 0.3,
+                "group_size": "3-6",
+                "threat_level": "medium",
+                "tactics": ["ambush", "ransom_demand"]
+            },
+            "monsters": {
+                "encounter_chance": 0.2,
+                "variety": ["wolves", "bears", "goblins"],
+                "threat_level": "low-medium",
+                "behavior": ["territorial", "hungry"]
+            },
+            "rival_factions": {
+                "encounter_chance": 0.1,
+                "motivation": ["political", "economic"],
+                "threat_level": "high",
+                "resources": ["professional_soldiers"]
+            }
+        }
+    },
+    "escort_mechanics": {
+        "formation": {
+            "recommended_formation": "diamond",
+            "escort_positioning": "center",
+            "scout_positions": ["front", "rear"],
+            "guard_positions": ["left", "right"]
+        },
+        "movement": {
+            "travel_speed": "escort_pace",
+            "rest_requirements": 3600,
+            "stealth_options": true,
+            "alternate_routes": true
+        },
+        "protection": {
+            "threat_detection": "automatic",
+            "defensive_bonuses": 1.2,
+            "healing_priority": "escort_first",
+            "retreat_conditions": "escort_safety"
+        }
+    },
+    "rewards": {
+        "base_payment": 5000,
+        "performance_bonuses": {
+            "no_damage": 1000,
+            "ahead_of_schedule": 500,
+            "cargo_intact": 1500,
+            "zero_casualties": 2000
+        },
+        "reputation_gains": {
+            "merchant_guild": 100,
+            "local_authorities": 50,
+            "escort_services": 75
+        },
+        "special_rewards": {
+            "trade_discounts": 0.1,
+            "future_contracts": true,
+            "recommendation_letters": true
+        }
+    },
+    "failure_consequences": {
+        "target_death": {
+            "payment_loss": 1.0,
+            "reputation_loss": 500,
+            "legal_consequences": true
+        },
+        "cargo_loss": {
+            "payment_reduction": 0.5,
+            "reputation_loss": 200,
+            "compensation_required": true
+        },
+        "mission_abandonment": {
+            "payment_loss": 0.8,
+            "reputation_loss": 300,
+            "blacklist_risk": true
+        }
+    }
+}

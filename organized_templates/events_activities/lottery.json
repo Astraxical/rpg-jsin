@@ -1,0 +1,77 @@
+{
+    "identity": {"$template": "$identity"},
+    "lottery_info": {
+        "name": "---",
+        "type": "weekly_draw",
+        "ticket_price": 10,
+        "max_tickets": 10000,
+        "draw_frequency": "weekly"
+    },
+    "current_draw": {
+        "draw_number": 1,
+        "draw_date": 0,
+        "tickets_sold": 0,
+        "prize_pool": 0,
+        "winning_numbers": [],
+        "winners": []
+    },
+    "ticket_system": {
+        "ticket_format": "6_numbers",
+        "number_range": {"min": 1, "max": 49},
+        "special_numbers": false,
+        "quick_pick": true,
+        "bulk_purchase": true
+    },
+    "prize_structure": {
+        "jackpot": {
+            "base_amount": 10000,
+            "rollover": true,
+            "max_rollover": 1000000,
+            "winner_share": 0.6
+        },
+        "secondary_prizes": {
+            "5_matches": {"amount": 1000, "share": 0.15},
+            "4_matches": {"amount": 100, "share": 0.1},
+            "3_matches": {"amount": 10, "share": 0.1}
+        },
+        "consolation": {
+            "2_matches": {"amount": 5, "share": 0.05}
+        }
+    },
+    "odds": {
+        "jackpot_odds": 0.0000072,
+        "any_prize_odds": 0.18,
+        "expected_return": 0.5,
+        "house_edge": 0.5
+    },
+    "regulations": {
+        "age_restriction": 18,
+        "purchase_limits": {"daily": 100, "weekly": 500},
+        "payout_method": "immediate",
+        "tax_withholding": 0.2,
+        "claim_period": 2592000
+    },
+    "statistics": {
+        "total_tickets_sold": 0,
+        "total_prizes_paid": 0,
+        "biggest_jackpot": 0,
+        "most_frequent_numbers": [],
+        "least_frequent_numbers": []
+    },
+    "special_features": {
+        "bonus_draws": {
+            "frequency": "monthly",
+            "special_prizes": ["rare_items", "exclusive_titles"]
+        },
+        "syndicate_play": {
+            "allowed": true,
+            "max_members": 20,
+            "profit_sharing": "equal"
+        },
+        "subscription": {
+            "available": true,
+            "auto_purchase": true,
+            "discount": 0.05
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "current": {
+    "magic": {
+        "AGI": {"$template":"$amount"},
+        "ATK": {"$template":"$amount"},
+        "DEX": {"$template":"$amount"},
+        "HP": {"$template":"$amount"},
+        "VIT": {"$template":"$amount"}
+    },
+    "physical": {
+        "AGI": {"$template":"$amount"},
+        "ATK": {"$template":"$amount"},
+        "DEX": {"$template":"$amount"},
+        "HP": {"$template":"$amount"},
+        "VIT": {"$template":"$amount"}
+    },
+    
+    "INT": {"$template":"$amount"},
+    "LUK": {"$template":"$amount"}
+    },
+    
+    "previous": {
+        "magic": {
+        "AGI": {"$template":"$amount"},
+        "ATK": {"$template":"$amount"},
+        "DEX": {"$template":"$amount"},
+        "HP": {"$template":"$amount"},
+        "VIT": {"$template":"$amount"}
+    },
+    "physical": {
+        "AGI": {"$template":"$amount"},
+        "ATK": {"$template":"$amount"},
+        "DEX": {"$template":"$amount"},
+        "HP": {"$template":"$amount"},
+        "VIT": {"$template":"$amount"}
+    },
+    
+    "INT": {"$template":"$amount"},
+    "LUK": {"$template":"$amount"}
+    }
+}

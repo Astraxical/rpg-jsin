@@ -1,0 +1,55 @@
+{
+    "identity": {"$template": "$identity"},
+    "soul_energy": {
+        "current": 100,
+        "maximum": 100,
+        "regeneration_rate": 1.0,
+        "purity": 100,
+        "corruption": 0,
+        "essence_type": "pure"
+    },
+    "soul_damage": {
+        "current_damage": 0,
+        "maximum_damage": 100,
+        "damage_types": ["corruption", "fragmentation", "drain", "burn"],
+        "resistance": 0,
+        "vulnerability": []
+    },
+    "soul_healing": {
+        "natural_healing": 0.1,
+        "healing_methods": ["meditation", "prayer", "ritual", "divine_intervention"],
+        "healing_efficiency": 1.0,
+        "healing_time": 0
+    },
+    "soul_bonds": {
+        "bonded_entities": [],
+        "bond_strength": {},
+        "bond_types": ["familiar", "soulmate", "contract", "curse"],
+        "max_bonds": 3
+    },
+    "soul_fragments": {
+        "total_fragments": 1,
+        "missing_fragments": 0,
+        "fragment_locations": [],
+        "fragment_power": 100
+    },
+    "soul_evolution": {
+        "evolution_stage": 1,
+        "evolution_progress": 0,
+        "evolution_requirements": [],
+        "max_evolution": 10
+    },
+    "soul_abilities": {
+        "soul_sight": false,
+        "soul_communication": false,
+        "soul_manipulation": false,
+        "soul_projection": false,
+        "soul_binding": false
+    },
+    "afterlife_preparation": {
+        "karma_balance": 0,
+        "unfinished_business": [],
+        "soul_weight": 0,
+        "reincarnation_ready": false
+    }
+}

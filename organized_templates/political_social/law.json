@@ -1,0 +1,116 @@
+{
+    "identity": {"$template": "$identity"},
+    "legal_systems": {
+        "legal_tradition": "common_law",
+        "court_hierarchy": ["local_court", "regional_court", "royal_court"],
+        "jurisdiction": "territorial",
+        "legal_precedent": true,
+        "written_code": false
+    },
+    "crime_punishment": {
+        "criminal_law": {
+            "violent_crimes": {
+                "murder": {"punishment": "death", "severity": 10, "investigation_priority": "highest"},
+                "assault": {"punishment": "imprisonment", "severity": 5, "investigation_priority": "high"},
+                "robbery": {"punishment": "imprisonment", "severity": 6, "investigation_priority": "high"},
+                "kidnapping": {"punishment": "death", "severity": 9, "investigation_priority": "highest"}
+            },
+            "property_crimes": {
+                "theft": {"punishment": "fine", "severity": 3, "investigation_priority": "medium"},
+                "burglary": {"punishment": "imprisonment", "severity": 5, "investigation_priority": "medium"},
+                "vandalism": {"punishment": "fine", "severity": 2, "investigation_priority": "low"},
+                "fraud": {"punishment": "fine", "severity": 4, "investigation_priority": "medium"}
+            },
+            "public_order": {
+                "disturbing_peace": {"punishment": "fine", "severity": 1, "investigation_priority": "low"},
+                "public_intoxication": {"punishment": "fine", "severity": 1, "investigation_priority": "low"},
+                "illegal_assembly": {"punishment": "imprisonment", "severity": 3, "investigation_priority": "medium"},
+                "sedition": {"punishment": "death", "severity": 8, "investigation_priority": "highest"}
+            }
+        },
+        "civil_law": {
+            "contracts": {"enforcement": "strong", "dispute_resolution": "court", "breach_penalties": "compensation"},
+            "property_rights": {"protection": "strong", "inheritance": "hereditary", "transfer_methods": ["sale", "gift", "inheritance"]},
+            "family_law": {"marriage_laws": [], "divorce_laws": [], "child_custody": "paternal", "inheritance_rights": []},
+            "tort_law": {"negligence": "recognized", "damages": "compensatory", "liability": "fault_based", "defenses": []}
+        }
+    },
+    "law_enforcement": {
+        "police_force": {
+            "organization": "royal_guard",
+            "jurisdiction": "kingdom_wide",
+            "authority_level": "high",
+            "corruption_level": "low",
+            "training_standard": "basic"
+        },
+        "investigation": {
+            "detective_force": false,
+            "forensic_capabilities": "basic",
+            "evidence_standards": "witness_testimony",
+            "investigation_methods": ["interrogation", "witness_statements"],
+            "case_solving_rate": 0.6
+        },
+        "arrest_procedures": {
+            "warrant_required": false,
+            "rights_of_accused": ["trial", "representation"],
+            "detention_limits": "indefinite",
+            "bail_system": false,
+            "search_powers": "broad"
+        }
+    },
+    "judicial_process": {
+        "trial_system": {
+            "trial_by_jury": false,
+            "judge_decision": true,
+            "public_trials": true,
+            "legal_representation": "optional",
+            "burden_of_proof": "accusation"
+        },
+        "sentencing": {
+            "sentencing_guidelines": "judge_discretion",
+            "alternative_sentences": ["community_service", "exile"],
+            "rehabilitation": false,
+            "deterrence": true,
+            "retribution": true
+        },
+        "appeals": {
+            "appeal_rights": "limited",
+            "appeal_courts": ["royal_court"],
+            "appeal_grounds": ["procedural_error"],
+            "appeal_success_rate": 0.2,
+            "final_appeal": "royal_pardon"
+        }
+    },
+    "legal_profession": {
+        "lawyers": {
+            "licensing": false,
+            "education_requirements": "none",
+            "professional_standards": "none",
+            "availability": "wealthy_only",
+            "specializations": []
+        },
+        "judges": {
+            "appointment_method": "royal_appointment",
+            "qualifications": "royal_favor",
+            "tenure": "lifetime",
+            "independence": "limited",
+            "training": "none"
+        }
+    },
+    "special_laws": {
+        "magical_law": {
+            "magic_regulation": "minimal",
+            "forbidden_magic": ["necromancy", "mind_control"],
+            "magical_crimes": [],
+            "magical_evidence": "accepted",
+            "magical_punishment": []
+        },
+        "religious_law": {
+            "religious_influence": "moderate",
+            "blasphemy_laws": true,
+            "religious_courts": false,
+            "religious_exemptions": [],
+            "holy_law_integration": "partial"
+        }
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "identity": {"$template": "$identity"},
+    "formation_info": {
+        "name": "---",
+        "type": "combat",
+        "size": "squad",
+        "max_members": 5,
+        "formation_shape": "line"
+    },
+    "positions": {
+        "front_line": [
+            {
+                "position": 1,
+                "role": "tank",
+                "member": {"$template": "$identity"},
+                "coordinates": {"x": 0, "y": 0}
+            }
+        ],
+        "middle_line": [
+            {
+                "position": 2,
+                "role": "dps",
+                "member": {"$template": "$identity"},
+                "coordinates": {"x": -1, "y": -1}
+            }
+        ],
+        "back_line": [
+            {
+                "position": 3,
+                "role": "healer",
+                "member": {"$template": "$identity"},
+                "coordinates": {"x": 0, "y": -2}
+            }
+        ]
+    },
+    "bonuses": {
+        "formation_bonus": {
+            "defense": 1.1,
+            "coordination": 1.2,
+            "morale": 1.15
+        },
+        "role_synergy": {
+            "tank_dps": 1.05,
+            "dps_healer": 1.03,
+            "tank_healer": 1.08
+        }
+    },
+    "tactics": {
+        "advance": "maintain_formation",
+        "retreat": "fighting_withdrawal",
+        "flank": "split_formation",
+        "defend": "defensive_circle"
+    },
+    "communication": {
+        "leader": {"$template": "$identity"},
+        "signals": ["advance", "retreat", "hold", "scatter"],
+        "voice_commands": true,
+        "formation_discipline": 0.8
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "identity": {"$template": "$identity"},
+    "arena_info": {
+        "name": "---",
+        "type": "1v1",
+        "size": "medium",
+        "capacity": 2,
+        "environment": "colosseum",
+        "hazards": []
+    },
+    "location": {"$template": "$loc"},
+    "rules": {
+        "time_limit": 600,
+        "death_match": false,
+        "respawn_allowed": false,
+        "items_allowed": true,
+        "magic_allowed": true,
+        "healing_allowed": true,
+        "surrender_allowed": true
+    },
+    "match_types": {
+        "ranked": {
+            "enabled": true,
+            "rating_required": 1000,
+            "rewards_multiplier": 1.5
+        },
+        "casual": {
+            "enabled": true,
+            "rating_required": 0,
+            "rewards_multiplier": 1.0
+        },
+        "tournament": {
+            "enabled": false,
+            "entry_fee": 100,
+            "rewards_multiplier": 3.0
+        }
+    },
+    "current_match": {
+        "active": false,
+        "participants": [],
+        "start_time": 0,
+        "spectators": [],
+        "betting_pool": 0
+    },
+    "statistics": {
+        "total_matches": 0,
+        "average_duration": 0,
+        "most_popular_time": "---",
+        "record_holders": {
+            "fastest_win": {"$template": "$identity"},
+            "longest_match": {"$template": "$identity"},
+            "most_wins": {"$template": "$identity"}
+        }
+    }
+}

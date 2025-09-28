@@ -1,0 +1,106 @@
+{
+    "identity": {"$template": "$identity"},
+    "terrain_types": {
+        "mountains": {
+            "elevation_range": [1000, 5000],
+            "slope_steepness": "steep",
+            "rock_composition": ["granite", "limestone", "slate"],
+            "erosion_rate": "slow",
+            "accessibility": "difficult"
+        },
+        "plains": {
+            "elevation_range": [0, 500],
+            "soil_type": "fertile",
+            "drainage": "good",
+            "vegetation_support": "excellent",
+            "accessibility": "easy"
+        },
+        "valleys": {
+            "elevation_range": [100, 800],
+            "water_features": ["rivers", "streams"],
+            "soil_fertility": "high",
+            "shelter_factor": "good",
+            "accessibility": "moderate"
+        },
+        "plateaus": {
+            "elevation_range": [500, 2000],
+            "surface_flatness": "high",
+            "edge_steepness": "very_steep",
+            "water_retention": "poor",
+            "accessibility": "moderate"
+        }
+    },
+    "mineral_deposits": {
+        "common_metals": {
+            "iron": {"abundance": "common", "quality": "medium", "depth": 50, "extraction_difficulty": "easy"},
+            "copper": {"abundance": "common", "quality": "medium", "depth": 30, "extraction_difficulty": "easy"},
+            "tin": {"abundance": "uncommon", "quality": "medium", "depth": 40, "extraction_difficulty": "moderate"}
+        },
+        "precious_metals": {
+            "gold": {"abundance": "rare", "quality": "high", "depth": 100, "extraction_difficulty": "hard"},
+            "silver": {"abundance": "uncommon", "quality": "high", "depth": 80, "extraction_difficulty": "moderate"},
+            "platinum": {"abundance": "very_rare", "quality": "very_high", "depth": 150, "extraction_difficulty": "very_hard"}
+        },
+        "gemstones": {
+            "quartz": {"abundance": "common", "quality": "low", "depth": 20, "magical_properties": false},
+            "amethyst": {"abundance": "uncommon", "quality": "medium", "depth": 60, "magical_properties": true},
+            "diamond": {"abundance": "rare", "quality": "very_high", "depth": 200, "magical_properties": false},
+            "ruby": {"abundance": "rare", "quality": "high", "depth": 120, "magical_properties": true}
+        },
+        "magical_crystals": {
+            "mana_crystals": {"abundance": "rare", "quality": "high", "depth": 80, "mana_capacity": 100},
+            "elemental_stones": {"abundance": "uncommon", "quality": "medium", "depth": 70, "elemental_affinity": "varies"},
+            "void_shards": {"abundance": "very_rare", "quality": "unknown", "depth": 300, "danger_level": "extreme"}
+        }
+    },
+    "geological_processes": {
+        "tectonic_activity": {
+            "earthquake_frequency": "low",
+            "fault_lines": [],
+            "mountain_formation": "slow",
+            "volcanic_activity": "dormant"
+        },
+        "erosion_patterns": {
+            "water_erosion": "moderate",
+            "wind_erosion": "low",
+            "chemical_weathering": "slow",
+            "glacial_activity": "none"
+        },
+        "sedimentation": {
+            "deposition_rate": "slow",
+            "sediment_types": ["sand", "clay", "silt"],
+            "layering_patterns": "horizontal",
+            "fossil_formation": "rare"
+        }
+    },
+    "soil_composition": {
+        "topsoil_depth": 30,
+        "fertility_level": "medium",
+        "ph_level": 7.0,
+        "organic_content": 15,
+        "mineral_content": {},
+        "drainage_capacity": "good"
+    },
+    "water_features": {
+        "groundwater": {
+            "water_table_depth": 20,
+            "aquifer_capacity": 1000,
+            "water_quality": "good",
+            "recharge_rate": "moderate",
+            "contamination_risk": "low"
+        },
+        "surface_water": {
+            "rivers": [],
+            "lakes": [],
+            "springs": [],
+            "waterfalls": [],
+            "seasonal_variations": "moderate"
+        }
+    },
+    "geological_hazards": {
+        "landslides": {"risk_level": "low", "trigger_conditions": [], "affected_areas": []},
+        "sinkholes": {"risk_level": "very_low", "formation_rate": "rare", "size_range": [1, 10]},
+        "rockfalls": {"risk_level": "low", "frequency": "rare", "danger_zones": []},
+        "ground_subsidence": {"risk_level": "very_low", "rate": "negligible", "causes": []}
+    }
+}

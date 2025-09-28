@@ -1,0 +1,111 @@
+{
+    "identity": {"$template": "$identity"},
+    "quest_info": {
+        "name": "---",
+        "type": "monthly",
+        "difficulty": "extreme",
+        "estimated_time": 86400,
+        "reset_date": 1
+    },
+    "availability": {
+        "available_from": 0,
+        "expires_at": 2592000,
+        "auto_reset": true,
+        "requires_weekly_completion": true,
+        "unlock_level": 50
+    },
+    "objectives": {
+        "primary": [
+            {
+                "description": "Complete legendary dungeon",
+                "type": "dungeon_completion",
+                "target": "legendary_dungeon",
+                "required": 1,
+                "current": 0,
+                "difficulty": "legendary"
+            },
+            {
+                "description": "Defeat world boss",
+                "type": "boss_defeat",
+                "target": "world_boss",
+                "required": 1,
+                "current": 0,
+                "participation_required": true
+            }
+        ],
+        "epic_objectives": [
+            {
+                "description": "Master a new skill tree",
+                "type": "skill_mastery",
+                "target": "any_skill_tree",
+                "required": 1,
+                "current": 0,
+                "mastery_level": "expert"
+            },
+            {
+                "description": "Create legendary item",
+                "type": "crafting_achievement",
+                "target": "legendary_quality",
+                "required": 1,
+                "current": 0,
+                "success_required": true
+            }
+        ]
+    },
+    "rewards": {
+        "base_rewards": {
+            "experience": 100000,
+            "gold": 50000,
+            "reputation": 1000,
+            "monthly_tokens": 20,
+            "prestige_points": 10
+        },
+        "legendary_rewards": {
+            "artifact_fragment": 1,
+            "legendary_material": 5,
+            "exclusive_title": "Monthly Champion",
+            "unique_cosmetic": "monthly_aura"
+        },
+        "progression_rewards": {
+            "skill_points": 10,
+            "attribute_points": 5,
+            "talent_points": 3,
+            "mastery_boost": 1000
+        }
+    },
+    "quest_themes": {
+        "conquest": {
+            "territory_capture": {"count": 3, "type": "strategic_locations"},
+            "siege_victories": {"count": 2, "type": "major_sieges"},
+            "alliance_formation": {"count": 1, "type": "major_alliance"}
+        },
+        "discovery": {
+            "ancient_ruins": {"count": 5, "type": "archaeological_sites"},
+            "lost_artifacts": {"count": 3, "type": "legendary_artifacts"},
+            "secret_knowledge": {"count": 10, "type": "hidden_lore"}
+        },
+        "transcendence": {
+            "spiritual_trials": {"count": 7, "type": "enlightenment_tests"},
+            "divine_favor": {"count": 1, "type": "deity_blessing"},
+            "cosmic_understanding": {"count": 1, "type": "universal_truth"}
+        }
+    },
+    "special_mechanics": {
+        "server_wide_progress": true,
+        "collaborative_objectives": true,
+        "competitive_elements": true,
+        "seasonal_variations": true
+    },
+    "hall_of_fame": {
+        "monthly_champions": [],
+        "record_holders": {},
+        "legendary_achievements": [],
+        "immortal_glory": false
+    },
+    "statistics": {
+        "completion_rate": 0.0,
+        "server_completion_count": 0,
+        "fastest_completion": 0,
+        "most_challenging_objective": "---"
+    }
+}

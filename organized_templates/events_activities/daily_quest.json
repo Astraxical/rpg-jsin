@@ -1,0 +1,81 @@
+{
+    "identity": {"$template": "$identity"},
+    "quest_info": {
+        "name": "---",
+        "type": "daily",
+        "difficulty": "normal",
+        "estimated_time": 1800,
+        "reset_time": "00:00"
+    },
+    "availability": {
+        "available_from": 0,
+        "expires_at": 86400,
+        "auto_reset": true,
+        "streak_tracking": true,
+        "max_streak": 365
+    },
+    "objectives": {
+        "primary": [
+            {
+                "description": "Kill 10 monsters",
+                "type": "kill",
+                "target": "any",
+                "required": 10,
+                "current": 0
+            }
+        ],
+        "bonus": [
+            {
+                "description": "Complete without dying",
+                "type": "survival",
+                "bonus_reward": true
+            }
+        ]
+    },
+    "rewards": {
+        "base_rewards": {
+            "experience": 1000,
+            "gold": 100,
+            "reputation": 10
+        },
+        "streak_bonuses": {
+            "7_days": {"multiplier": 1.5, "bonus_item": "streak_token"},
+            "30_days": {"multiplier": 2.0, "bonus_item": "dedication_badge"},
+            "365_days": {"multiplier": 5.0, "bonus_item": "legendary_title"}
+        },
+        "completion_rewards": {
+            "first_time": {"bonus_experience": 500},
+            "perfect_completion": {"bonus_gold": 200},
+            "speed_completion": {"time_bonus": 300}
+        }
+    },
+    "variations": {
+        "combat_quests": {
+            "kill_specific": {"target": "goblins", "count": 15},
+            "boss_hunting": {"target": "mini_boss", "count": 1},
+            "survival": {"survive_time": 3600}
+        },
+        "gathering_quests": {
+            "resource_collection": {"resource": "iron_ore", "count": 20},
+            "rare_materials": {"resource": "gems", "count": 3},
+            "herb_gathering": {"resource": "healing_herbs", "count": 10}
+        },
+        "social_quests": {
+            "group_activities": {"party_size": 3, "activity": "dungeon"},
+            "trading": {"trades_completed": 5},
+            "helping_others": {"players_helped": 3}
+        }
+    },
+    "progression": {
+        "difficulty_scaling": true,
+        "level_appropriate": true,
+        "seasonal_themes": true,
+        "event_integration": true
+    },
+    "statistics": {
+        "completion_rate": 0.0,
+        "average_completion_time": 0,
+        "streak_record": 0,
+        "total_completions": 0
+    }
+}

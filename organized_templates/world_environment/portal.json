@@ -1,0 +1,49 @@
+{
+    "identity": {"$template": "$identity"},
+    "portal_info": {
+        "name": "---",
+        "type": "teleportation",
+        "stability": "stable",
+        "size": "medium",
+        "visibility": "visible"
+    },
+    "locations": {
+        "origin": {"$template": "$loc"},
+        "destination": {"$template": "$loc"},
+        "network_id": "---",
+        "bidirectional": true
+    },
+    "requirements": {
+        "activation_cost": 10,
+        "level_requirement": 1,
+        "key_item": null,
+        "quest_completion": null,
+        "faction_standing": null
+    },
+    "properties": {
+        "travel_time": 5,
+        "capacity": 10,
+        "cooldown": 30,
+        "range_limit": 1000,
+        "dimensional_travel": false
+    },
+    "restrictions": {
+        "item_restrictions": [],
+        "creature_restrictions": [],
+        "time_restrictions": [],
+        "weather_restrictions": []
+    },
+    "effects": {
+        "entry_effects": ["portal_shimmer", "energy_surge"],
+        "travel_effects": ["dimensional_shift"],
+        "exit_effects": ["materialization"],
+        "side_effects": ["temporary_disorientation"]
+    },
+    "maintenance": {
+        "energy_source": "mana_crystal",
+        "fuel_consumption": 1,
+        "repair_requirements": ["portal_stone", "arcane_essence"],
+        "last_maintenance": 0,
+        "next_maintenance": 86400
+    }
+}

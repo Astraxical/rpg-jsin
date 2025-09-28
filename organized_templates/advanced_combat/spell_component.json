@@ -1,0 +1,63 @@
+{
+    "identity": {"$template": "$identity"},
+    "material_components": {
+        "component_pouch": {
+            "capacity": 50,
+            "current_components": [],
+            "component_quality": {},
+            "component_freshness": {},
+            "component_rarity": {}
+        },
+        "rare_components": {
+            "dragon_scales": 0,
+            "phoenix_feathers": 0,
+            "unicorn_hair": 0,
+            "demon_blood": 0,
+            "angel_tears": 0,
+            "void_crystals": 0,
+            "time_sand": 0,
+            "star_dust": 0
+        },
+        "common_components": {
+            "herbs": {},
+            "minerals": {},
+            "animal_parts": {},
+            "plant_extracts": {},
+            "metal_shavings": {}
+        }
+    },
+    "component_knowledge": {
+        "known_substitutions": [],
+        "component_properties": {},
+        "harvesting_locations": {},
+        "preparation_methods": {},
+        "storage_requirements": {}
+    },
+    "component_gathering": {
+        "gathering_skills": {
+            "herbalism": 0,
+            "mining": 0,
+            "hunting": 0,
+            "alchemy": 0,
+            "enchanting": 0
+        },
+        "gathering_tools": [],
+        "gathering_locations": [],
+        "gathering_permits": [],
+        "gathering_restrictions": []
+    },
+    "component_trading": {
+        "trusted_suppliers": [],
+        "component_prices": {},
+        "bulk_discounts": {},
+        "rare_component_contacts": [],
+        "black_market_access": false
+    },
+    "component_creation": {
+        "synthesis_abilities": [],
+        "creation_recipes": [],
+        "creation_tools": [],
+        "creation_success_rate": {},
+        "creation_time": {}
+    }
+}

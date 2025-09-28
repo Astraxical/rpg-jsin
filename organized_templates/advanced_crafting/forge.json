@@ -1,0 +1,91 @@
+{
+    "identity": {"$template": "$identity"},
+    "forge_specifications": {
+        "forge_type": "basic",
+        "heat_capacity": 1000,
+        "fuel_type": "coal",
+        "temperature_control": "manual",
+        "size": "medium",
+        "material": "stone"
+    },
+    "blacksmithing_stations": {
+        "anvil": {
+            "material": "steel",
+            "weight": 100,
+            "surface_quality": "good",
+            "specialized_features": [],
+            "condition": 100
+        },
+        "bellows": {
+            "type": "manual",
+            "air_flow_rate": 50,
+            "efficiency": 80,
+            "condition": 100,
+            "automation_level": 0
+        },
+        "quenching_tank": {
+            "capacity": 200,
+            "liquid_type": "water",
+            "temperature_control": false,
+            "additives": [],
+            "circulation": false
+        },
+        "tool_rack": {
+            "capacity": 20,
+            "organization": "basic",
+            "tool_condition": {},
+            "specialized_tools": [],
+            "maintenance_station": false
+        }
+    },
+    "techniques": {
+        "heating_techniques": {
+            "uniform_heating": 1.0,
+            "selective_heating": 0.5,
+            "temperature_precision": 1.0,
+            "heat_treatment": 0.5
+        },
+        "shaping_techniques": {
+            "hammering_precision": 1.0,
+            "drawing_out": 0.8,
+            "upsetting": 0.6,
+            "bending": 0.7,
+            "twisting": 0.5
+        },
+        "finishing_techniques": {
+            "filing": 0.8,
+            "grinding": 0.6,
+            "polishing": 0.7,
+            "etching": 0.3,
+            "decorative_work": 0.4
+        }
+    },
+    "forge_capabilities": {
+        "metal_types": ["iron", "steel", "copper", "bronze"],
+        "maximum_size": "sword",
+        "precision_level": "standard",
+        "production_speed": 1.0,
+        "quality_consistency": 0.8
+    },
+    "fuel_management": {
+        "fuel_efficiency": 1.0,
+        "burn_rate": 10,
+        "heat_output": 100,
+        "fuel_storage": 500,
+        "alternative_fuels": []
+    },
+    "safety_features": {
+        "ventilation": "basic",
+        "fire_suppression": [],
+        "protective_equipment": [],
+        "emergency_procedures": [],
+        "safety_rating": "standard"
+    },
+    "forge_upgrades": {
+        "available_upgrades": [],
+        "upgrade_costs": {},
+        "upgrade_benefits": {},
+        "upgrade_requirements": {},
+        "maintenance_needs": {}
+    }
+}

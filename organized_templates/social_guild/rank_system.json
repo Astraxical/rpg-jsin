@@ -1,0 +1,105 @@
+{
+    "identity": {"$template": "$identity"},
+    "rank_info": {
+        "organization": {"$template": "$identity"},
+        "rank_structure": "hierarchical",
+        "total_ranks": 10,
+        "promotion_system": "merit_based"
+    },
+    "ranks": {
+        "1": {
+            "name": "Initiate",
+            "title": "New Member",
+            "requirements": {
+                "time_in_organization": 0,
+                "contribution_points": 0,
+                "achievements": []
+            },
+            "privileges": {
+                "basic_access": true,
+                "voting_rights": false,
+                "resource_access": 0.1
+            },
+            "responsibilities": {
+                "attendance": "optional",
+                "duties": ["basic_tasks"],
+                "mentorship": "receive_only"
+            }
+        },
+        "5": {
+            "name": "Member",
+            "title": "Full Member",
+            "requirements": {
+                "time_in_organization": 2592000,
+                "contribution_points": 1000,
+                "achievements": ["loyalty_badge"]
+            },
+            "privileges": {
+                "full_access": true,
+                "voting_rights": true,
+                "resource_access": 0.5
+            },
+            "responsibilities": {
+                "attendance": "regular",
+                "duties": ["standard_tasks", "event_participation"],
+                "mentorship": "peer_support"
+            }
+        },
+        "10": {
+            "name": "Leader",
+            "title": "Guild Master",
+            "requirements": {
+                "time_in_organization": 15552000,
+                "contribution_points": 50000,
+                "achievements": ["leadership_excellence", "legendary_service"]
+            },
+            "privileges": {
+                "administrative_access": true,
+                "command_authority": true,
+                "resource_access": 1.0
+            },
+            "responsibilities": {
+                "attendance": "mandatory",
+                "duties": ["leadership", "decision_making", "strategic_planning"],
+                "mentorship": "mentor_others"
+            }
+        }
+    },
+    "promotion_criteria": {
+        "time_based": {
+            "minimum_time": 604800,
+            "time_multiplier": 1.0,
+            "accelerated_promotion": true
+        },
+        "merit_based": {
+            "contribution_weight": 0.4,
+            "achievement_weight": 0.3,
+            "peer_evaluation": 0.2,
+            "leadership_assessment": 0.1
+        },
+        "performance_metrics": {
+            "activity_level": 0.25,
+            "quality_of_work": 0.25,
+            "teamwork": 0.25,
+            "innovation": 0.25
+        }
+    },
+    "rank_benefits": {
+        "salary_multiplier": {
+            "base": 1.0,
+            "per_rank": 0.1,
+            "leadership_bonus": 0.5
+        },
+        "privilege_scaling": {
+            "resource_access": "linear",
+            "authority_level": "exponential",
+            "special_privileges": "milestone_based"
+        }
+    },
+    "demotion_system": {
+        "demotion_possible": true,
+        "causes": ["misconduct", "inactivity", "poor_performance"],
+        "appeal_process": true,
+        "rehabilitation_program": true
+    }
+}

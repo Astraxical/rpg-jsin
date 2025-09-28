@@ -1,0 +1,95 @@
+{
+    "identity": {"$template": "$identity"},
+    "tournament_info": {
+        "name": "---",
+        "type": "combat",
+        "format": "single_elimination",
+        "max_participants": 64,
+        "entry_fee": 1000
+    },
+    "location": {"$template": "$loc"},
+    "schedule": {
+        "registration_start": 0,
+        "registration_end": 604800,
+        "tournament_start": 1209600,
+        "estimated_duration": 86400,
+        "ceremony_time": 3600
+    },
+    "rules": {
+        "combat_rules": {
+            "weapons_allowed": ["sword", "axe", "bow"],
+            "armor_allowed": true,
+            "magic_allowed": true,
+            "healing_allowed": false,
+            "time_limit": 600
+        },
+        "victory_conditions": {
+            "knockout": true,
+            "surrender": true,
+            "time_limit_decision": true,
+            "disqualification": true
+        },
+        "fair_play": {
+            "drug_testing": true,
+            "equipment_inspection": true,
+            "referee_oversight": true,
+            "appeal_process": true
+        }
+    },
+    "brackets": {
+        "preliminary_rounds": {
+            "round_1": {"matches": 32, "duration": 600},
+            "round_2": {"matches": 16, "duration": 900},
+            "round_3": {"matches": 8, "duration": 1200}
+        },
+        "final_rounds": {
+            "quarterfinals": {"matches": 4, "duration": 1800},
+            "semifinals": {"matches": 2, "duration": 2400},
+            "finals": {"matches": 1, "duration": 3600}
+        }
+    },
+    "participants": {
+        "registered": [],
+        "qualified": [],
+        "eliminated": [],
+        "current_round": 1,
+        "seeding_method": "random"
+    },
+    "prizes": {
+        "prize_pool": 50000,
+        "distribution": {
+            "champion": 0.5,
+            "runner_up": 0.25,
+            "third_place": 0.15,
+            "participation": 0.1
+        },
+        "special_rewards": {
+            "champion_title": "Tournament Champion",
+            "unique_items": ["champion_sword"],
+            "achievements": ["tournament_victor"]
+        }
+    },
+    "spectators": {
+        "seating_capacity": 1000,
+        "ticket_prices": {
+            "general": 10,
+            "premium": 25,
+            "vip": 50
+        },
+        "amenities": ["food_vendors", "merchandise", "betting"]
+    },
+    "broadcasting": {
+        "live_coverage": true,
+        "commentary": true,
+        "magical_projection": true,
+        "recording": true,
+        "highlights": true
+    },
+    "statistics": {
+        "match_records": [],
+        "performance_stats": {},
+        "attendance": 0,
+        "revenue": 0,
+        "memorable_moments": []
+    }
+}

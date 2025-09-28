@@ -1,0 +1,70 @@
+{
+    "identity": {"$template": "$identity"},
+    "creation_details": {
+        "creation_date": 0,
+        "creator": "unknown",
+        "creation_location": "unknown",
+        "creation_method": "standard",
+        "creation_materials": [],
+        "creation_time": 0,
+        "creation_cost": 0,
+        "creation_purpose": "general"
+    },
+    "ownership_history": {
+        "previous_owners": [],
+        "ownership_duration": {},
+        "transfer_methods": {},
+        "ownership_reasons": {},
+        "notable_owners": []
+    },
+    "battle_history": {
+        "battles_participated": [],
+        "enemies_defeated": [],
+        "damage_inflicted": 0,
+        "damage_received": 0,
+        "critical_moments": [],
+        "legendary_deeds": []
+    },
+    "modification_history": {
+        "modifications_made": [],
+        "modification_dates": {},
+        "modification_reasons": {},
+        "modifiers": {},
+        "modification_effects": {}
+    },
+    "travel_history": {
+        "locations_visited": [],
+        "distances_traveled": 0,
+        "environments_experienced": [],
+        "cultural_exposures": [],
+        "notable_journeys": []
+    },
+    "magical_history": {
+        "enchantments_applied": [],
+        "curses_received": [],
+        "magical_events": [],
+        "divine_interactions": [],
+        "planar_exposures": []
+    },
+    "reputation": {
+        "fame_level": 0,
+        "notoriety": 0,
+        "legends_associated": [],
+        "stories_told": [],
+        "cultural_significance": 0
+    },
+    "condition_timeline": {
+        "condition_changes": [],
+        "damage_events": [],
+        "repair_events": [],
+        "restoration_attempts": [],
+        "deterioration_factors": []
+    },
+    "authentication": {
+        "authenticity_verified": false,
+        "verification_methods": [],
+        "documentation": [],
+        "expert_opinions": [],
+        "provenance_chain": []
+    }
+}

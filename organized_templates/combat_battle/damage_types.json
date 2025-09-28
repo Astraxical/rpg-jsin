@@ -1,0 +1,93 @@
+{
+    "physical": {
+        "slashing": {
+            "effectiveness": 1.0,
+            "armor_penetration": 0.5,
+            "bleeding_chance": 0.3
+        },
+        "piercing": {
+            "effectiveness": 1.0,
+            "armor_penetration": 0.8,
+            "critical_bonus": 0.2
+        },
+        "bludgeoning": {
+            "effectiveness": 1.0,
+            "armor_penetration": 0.2,
+            "stun_chance": 0.1
+        }
+    },
+    "elemental": {
+        "fire": {
+            "effectiveness": 1.0,
+            "burn_chance": 0.4,
+            "spread_chance": 0.2,
+            "environmental_effect": true
+        },
+        "ice": {
+            "effectiveness": 1.0,
+            "freeze_chance": 0.3,
+            "slow_chance": 0.5,
+            "shatter_bonus": 0.3
+        },
+        "lightning": {
+            "effectiveness": 1.0,
+            "stun_chance": 0.2,
+            "chain_chance": 0.3,
+            "metal_bonus": 0.5
+        },
+        "earth": {
+            "effectiveness": 1.0,
+            "knockdown_chance": 0.2,
+            "armor_bonus": 0.3
+        },
+        "water": {
+            "effectiveness": 1.0,
+            "drown_chance": 0.1,
+            "extinguish_fire": true
+        },
+        "air": {
+            "effectiveness": 1.0,
+            "knockback_chance": 0.4,
+            "flight_bonus": 0.2
+        }
+    },
+    "magical": {
+        "arcane": {
+            "effectiveness": 1.0,
+            "mana_drain": 0.2,
+            "dispel_chance": 0.3
+        },
+        "divine": {
+            "effectiveness": 1.0,
+            "heal_undead": false,
+            "smite_evil": 0.5
+        },
+        "shadow": {
+            "effectiveness": 1.0,
+            "fear_chance": 0.3,
+            "life_drain": 0.2
+        },
+        "nature": {
+            "effectiveness": 1.0,
+            "poison_chance": 0.3,
+            "growth_effect": true
+        }
+    },
+    "exotic": {
+        "psychic": {
+            "effectiveness": 1.0,
+            "confusion_chance": 0.4,
+            "mind_control_chance": 0.1
+        },
+        "temporal": {
+            "effectiveness": 1.0,
+            "slow_time": 0.3,
+            "age_effect": 0.1
+        },
+        "void": {
+            "effectiveness": 1.0,
+            "existence_drain": 0.2,
+            "reality_tear": 0.1
+        }
+    }
+}

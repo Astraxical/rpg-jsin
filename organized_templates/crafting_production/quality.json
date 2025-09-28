@@ -1,0 +1,92 @@
+{
+    "quality_grades": {
+        "trash": {
+            "grade_value": 0,
+            "color": "gray",
+            "multiplier": 0.1,
+            "rarity": 0.0,
+            "description": "Worthless junk"
+        },
+        "poor": {
+            "grade_value": 1,
+            "color": "brown",
+            "multiplier": 0.5,
+            "rarity": 0.4,
+            "description": "Low quality item"
+        },
+        "common": {
+            "grade_value": 2,
+            "color": "white",
+            "multiplier": 1.0,
+            "rarity": 0.5,
+            "description": "Standard quality"
+        },
+        "uncommon": {
+            "grade_value": 3,
+            "color": "green",
+            "multiplier": 1.5,
+            "rarity": 0.08,
+            "description": "Above average quality"
+        },
+        "rare": {
+            "grade_value": 4,
+            "color": "blue",
+            "multiplier": 2.0,
+            "rarity": 0.015,
+            "description": "High quality item"
+        },
+        "epic": {
+            "grade_value": 5,
+            "color": "purple",
+            "multiplier": 3.0,
+            "rarity": 0.004,
+            "description": "Exceptional quality"
+        },
+        "legendary": {
+            "grade_value": 6,
+            "color": "orange",
+            "multiplier": 5.0,
+            "rarity": 0.001,
+            "description": "Legendary craftsmanship"
+        },
+        "mythical": {
+            "grade_value": 7,
+            "color": "red",
+            "multiplier": 10.0,
+            "rarity": 0.0001,
+            "description": "Mythical perfection"
+        },
+        "divine": {
+            "grade_value": 8,
+            "color": "gold",
+            "multiplier": 20.0,
+            "rarity": 0.00001,
+            "description": "Divine creation"
+        }
+    },
+    "quality_factors": {
+        "material_grade": 0.4,
+        "craftsmanship": 0.3,
+        "tools_used": 0.15,
+        "environment": 0.1,
+        "luck": 0.05
+    },
+    "quality_effects": {
+        "durability_modifier": true,
+        "stat_modifier": true,
+        "value_modifier": true,
+        "enchantability_modifier": true,
+        "appearance_modifier": true
+    },
+    "upgrade_potential": {
+        "trash": {"max_upgrade": "poor"},
+        "poor": {"max_upgrade": "common"},
+        "common": {"max_upgrade": "uncommon"},
+        "uncommon": {"max_upgrade": "rare"},
+        "rare": {"max_upgrade": "epic"},
+        "epic": {"max_upgrade": "legendary"},
+        "legendary": {"max_upgrade": "mythical"},
+        "mythical": {"max_upgrade": "divine"},
+        "divine": {"max_upgrade": "divine"}
+    }
+}

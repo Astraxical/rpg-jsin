@@ -1,0 +1,64 @@
+{
+    "identity": {"$template": "$identity"},
+    "verbal_components": {
+        "known_languages": ["common"],
+        "magical_languages": [],
+        "pronunciation_accuracy": 1.0,
+        "voice_power": 1.0,
+        "vocal_range": "normal"
+    },
+    "incantation_types": {
+        "power_words": {
+            "known_words": [],
+            "word_mastery": {},
+            "combination_knowledge": [],
+            "forbidden_words": []
+        },
+        "chants": {
+            "known_chants": [],
+            "chant_duration": {},
+            "chant_effects": {},
+            "group_chanting": false
+        },
+        "invocations": {
+            "deity_invocations": [],
+            "elemental_invocations": [],
+            "spirit_invocations": [],
+            "invocation_success_rate": {}
+        },
+        "mantras": {
+            "meditation_mantras": [],
+            "power_mantras": [],
+            "protection_mantras": [],
+            "mantra_repetitions": {}
+        }
+    },
+    "vocal_techniques": {
+        "breath_control": 1.0,
+        "tonal_variation": 1.0,
+        "rhythm_mastery": 1.0,
+        "harmonic_resonance": 1.0,
+        "silent_casting": false
+    },
+    "language_mastery": {
+        "ancient_languages": {},
+        "dead_languages": {},
+        "planar_languages": {},
+        "draconic_fluency": 0,
+        "celestial_fluency": 0,
+        "infernal_fluency": 0
+    },
+    "incantation_effects": {
+        "power_amplification": 1.0,
+        "casting_speed_modifier": 1.0,
+        "spell_stability": 1.0,
+        "mana_efficiency": 1.0,
+        "range_extension": 1.0
+    },
+    "vocal_limitations": {
+        "silence_vulnerability": true,
+        "throat_damage_effects": {},
+        "fatigue_accumulation": 0,
+        "voice_strain_threshold": 100
+    }
+}

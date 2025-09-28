@@ -1,0 +1,55 @@
+{
+    "base_chance": 0.05,
+    "base_multiplier": 2.0,
+    "modifiers": {
+        "weapon_type": {
+            "dagger": 0.02,
+            "sword": 0.01,
+            "axe": 0.005,
+            "mace": 0.003,
+            "bow": 0.015,
+            "staff": 0.008
+        },
+        "attack_type": {
+            "backstab": 0.3,
+            "headshot": 0.25,
+            "precision_strike": 0.15,
+            "power_attack": 0.1,
+            "basic_attack": 0.0
+        },
+        "target_state": {
+            "unaware": 0.2,
+            "stunned": 0.15,
+            "prone": 0.1,
+            "defending": -0.05,
+            "dodging": -0.1
+        }
+    },
+    "critical_types": {
+        "normal_critical": {
+            "multiplier": 2.0,
+            "effects": ["extra_damage"]
+        },
+        "devastating_critical": {
+            "multiplier": 3.0,
+            "chance_modifier": 0.01,
+            "effects": ["extra_damage", "knockdown"]
+        },
+        "perfect_critical": {
+            "multiplier": 4.0,
+            "chance_modifier": 0.005,
+            "effects": ["extra_damage", "armor_pierce", "status_effect"]
+        }
+    },
+    "resistance": {
+        "critical_resistance": 0.0,
+        "critical_immunity": false,
+        "damage_reduction": 0.0
+    },
+    "visual_effects": {
+        "screen_shake": true,
+        "damage_numbers": "enlarged",
+        "particle_effects": "blood_splatter",
+        "sound_effects": "critical_hit_sound"
+    }
+}

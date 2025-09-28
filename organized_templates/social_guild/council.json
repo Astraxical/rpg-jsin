@@ -1,0 +1,83 @@
+{
+    "identity": {"$template": "$identity"},
+    "council_info": {
+        "name": "---",
+        "type": "guild_council",
+        "authority_level": "high",
+        "jurisdiction": "guild_territory",
+        "established_date": 0
+    },
+    "members": {
+        "chairperson": {"$template": "$identity"},
+        "council_members": [
+            {
+                "member_id": {"$template": "$identity"},
+                "position": "treasurer",
+                "voting_power": 1,
+                "term_start": 0,
+                "term_end": 0
+            }
+        ],
+        "total_seats": 7,
+        "occupied_seats": 0,
+        "quorum_requirement": 4
+    },
+    "governance": {
+        "voting_system": "majority",
+        "decision_threshold": 0.5,
+        "veto_power": false,
+        "emergency_powers": true,
+        "term_limits": 2592000
+    },
+    "responsibilities": {
+        "legislative": {
+            "law_making": true,
+            "policy_creation": true,
+            "regulation_oversight": true,
+            "constitutional_amendments": false
+        },
+        "executive": {
+            "resource_allocation": true,
+            "project_approval": true,
+            "personnel_decisions": true,
+            "emergency_response": true
+        },
+        "judicial": {
+            "dispute_resolution": true,
+            "disciplinary_actions": true,
+            "appeals_process": true,
+            "punishment_authority": true
+        }
+    },
+    "meetings": {
+        "regular_meetings": {
+            "frequency": "weekly",
+            "duration": 7200,
+            "location": "council_chamber",
+            "public_access": false
+        },
+        "emergency_meetings": {
+            "call_threshold": 3,
+            "response_time": 3600,
+            "authority_level": "high"
+        },
+        "meeting_records": {
+            "minutes_kept": true,
+            "public_records": false,
+            "archive_duration": 31536000
+        }
+    },
+    "decisions": {
+        "pending_decisions": [],
+        "recent_decisions": [],
+        "major_decisions": [],
+        "controversial_decisions": []
+    },
+    "powers": {
+        "budget_control": true,
+        "military_command": false,
+        "diplomatic_authority": true,
+        "taxation_power": true,
+        "emergency_powers": true
+    }
+}

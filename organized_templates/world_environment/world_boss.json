@@ -1,0 +1,107 @@
+{
+    "identity": {"$template": "$identity"},
+    "boss_info": {
+        "name": "---",
+        "title": "---",
+        "boss_type": "ancient_dragon",
+        "threat_level": "world_ending",
+        "size": "colossal",
+        "estimated_players": 50
+    },
+    "location": {"$template": "$loc"},
+    "spawn_conditions": {
+        "spawn_triggers": ["lunar_eclipse", "player_action", "time_based"],
+        "spawn_probability": 0.1,
+        "cooldown_period": 604800,
+        "weather_requirements": ["storm"],
+        "prerequisite_events": ["seal_breaking"]
+    },
+    "stats": {
+        "level": 100,
+        "health": 10000000,
+        "mana": 5000000,
+        "attack": 5000,
+        "defense": 3000,
+        "magic_resistance": 0.8,
+        "physical_resistance": 0.6
+    },
+    "abilities": {
+        "passive_abilities": [
+            {
+                "name": "ancient_presence",
+                "description": "Reduces all damage by 50%",
+                "effect": "damage_reduction:0.5"
+            },
+            {
+                "name": "world_shaker",
+                "description": "Attacks cause earthquakes",
+                "effect": "area_damage:1000"
+            }
+        ],
+        "active_abilities": [
+            {
+                "name": "apocalypse_breath",
+                "cooldown": 60,
+                "range": 100,
+                "damage": 8000,
+                "effect": "devastation"
+            },
+            {
+                "name": "reality_tear",
+                "cooldown": 120,
+                "range": 50,
+                "damage": 12000,
+                "effect": "dimensional_damage"
+            }
+        ],
+        "ultimate_ability": {
+            "name": "world_ending_roar",
+            "trigger": "health_below_10%",
+            "effect": "server_wide_damage",
+            "damage": 15000
+        }
+    },
+    "phases": {
+        "phase_1": {
+            "health_range": "100%-75%",
+            "behavior": "aggressive",
+            "abilities": ["basic_attacks", "breath_weapon"],
+            "adds": []
+        },
+        "phase_2": {
+            "health_range": "75%-50%",
+            "behavior": "tactical",
+            "abilities": ["advanced_spells", "summon_minions"],
+            "adds": ["dragon_spawn"]
+        },
+        "phase_3": {
+            "health_range": "50%-25%",
+            "behavior": "desperate",
+            "abilities": ["reality_manipulation", "time_distortion"],
+            "adds": ["temporal_echoes"]
+        },
+        "final_phase": {
+            "health_range": "25%-0%",
+            "behavior": "berserk",
+            "abilities": ["apocalypse_mode", "world_ending_attacks"],
+            "adds": []
+        }
+    },
+    "rewards": {
+        "guaranteed_drops": {
+            "experience": 1000000,
+            "gold": 100000,
+            "world_boss_token": 1
+        },
+        "rare_drops": {
+            "legendary_equipment": 0.1,
+            "artifact_fragments": 0.05,
+            "world_boss_materials": 0.2
+        },
+        "unique_rewards": {
+            "world_savior_title": true,
+            "dragon_slayer_achievement": true,
+            "server_wide_buff": "dragon_blessing"
+        }
+    }
+}

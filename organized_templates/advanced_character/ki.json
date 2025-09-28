@@ -1,0 +1,64 @@
+{
+    "identity": {"$template": "$identity"},
+    "life_force_energy": {
+        "current_ki": 100,
+        "maximum_ki": 100,
+        "ki_quality": "pure",
+        "ki_density": 1.0,
+        "ki_flow_rate": 1.0
+    },
+    "ki_manipulation": {
+        "manipulation_level": 1,
+        "manipulation_techniques": ["basic_flow", "energy_gathering"],
+        "manipulation_range": 1.0,
+        "manipulation_precision": 1.0,
+        "manipulation_power": 1.0
+    },
+    "ki_techniques": {
+        "known_techniques": [],
+        "technique_mastery": {},
+        "technique_combinations": [],
+        "forbidden_techniques": [],
+        "signature_techniques": []
+    },
+    "ki_cultivation": {
+        "cultivation_method": "natural",
+        "cultivation_level": 1,
+        "cultivation_progress": 0,
+        "cultivation_bottlenecks": [],
+        "breakthrough_requirements": []
+    },
+    "ki_applications": {
+        "physical_enhancement": {
+            "strength_multiplier": 1.0,
+            "speed_multiplier": 1.0,
+            "endurance_multiplier": 1.0,
+            "healing_multiplier": 1.0
+        },
+        "energy_projection": {
+            "projectile_power": 0,
+            "projectile_range": 0,
+            "projectile_accuracy": 0,
+            "projectile_types": []
+        },
+        "defensive_applications": {
+            "ki_barrier": false,
+            "ki_armor": false,
+            "damage_absorption": 0,
+            "deflection_ability": false
+        }
+    },
+    "ki_sensing": {
+        "sensing_range": 10.0,
+        "sensing_accuracy": 1.0,
+        "can_sense_emotions": false,
+        "can_sense_intentions": false,
+        "can_sense_power_level": false
+    },
+    "ki_meridians": {
+        "meridian_count": 12,
+        "open_meridians": 0,
+        "blocked_meridians": [],
+        "meridian_flow_efficiency": 1.0
+    }
+}

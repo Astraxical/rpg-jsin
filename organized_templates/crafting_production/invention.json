@@ -1,0 +1,75 @@
+{
+    "identity": {"$template": "$identity"},
+    "invention_info": {
+        "name": "---",
+        "type": "mechanical",
+        "category": "utility",
+        "complexity": "advanced",
+        "invention_stage": "concept"
+    },
+    "inventor": {
+        "primary_inventor": {"$template": "$identity"},
+        "collaborators": [],
+        "inspiration_source": "---",
+        "invention_date": 0
+    },
+    "design": {
+        "blueprints": {"$template": "$blueprint"},
+        "materials": [],
+        "components": [],
+        "assembly_instructions": [],
+        "operating_principles": "---"
+    },
+    "development_stages": {
+        "concept": {
+            "description": "Initial idea formation",
+            "duration": 86400,
+            "requirements": ["creativity", "knowledge"],
+            "outputs": ["concept_sketch"]
+        },
+        "design": {
+            "description": "Detailed design creation",
+            "duration": 604800,
+            "requirements": ["engineering", "mathematics"],
+            "outputs": ["blueprints", "calculations"]
+        },
+        "prototype": {
+            "description": "First working model",
+            "duration": 1209600,
+            "requirements": ["materials", "tools", "workshop"],
+            "outputs": ["prototype", "test_results"]
+        },
+        "testing": {
+            "description": "Prototype evaluation",
+            "duration": 432000,
+            "requirements": ["test_environment", "subjects"],
+            "outputs": ["performance_data", "improvements"]
+        },
+        "refinement": {
+            "description": "Design improvements",
+            "duration": 864000,
+            "requirements": ["feedback", "resources"],
+            "outputs": ["improved_design", "efficiency_gains"]
+        },
+        "production": {
+            "description": "Mass production ready",
+            "duration": 1728000,
+            "requirements": ["manufacturing", "quality_control"],
+            "outputs": ["production_line", "final_product"]
+        }
+    },
+    "functionality": {
+        "primary_function": "---",
+        "secondary_functions": [],
+        "efficiency": 1.0,
+        "reliability": 0.8,
+        "maintenance_required": true
+    },
+    "patent": {
+        "patent_pending": false,
+        "patent_granted": false,
+        "patent_number": "---",
+        "patent_duration": 630720000,
+        "licensing_available": false
+    }
+}

@@ -1,0 +1,119 @@
+{
+    "identity": {"$template": "$identity"},
+    "quest_info": {
+        "name": "---",
+        "type": "emergency",
+        "urgency": "critical",
+        "spawn_trigger": "random_event",
+        "time_limit": 3600
+    },
+    "spawn_conditions": {
+        "trigger_events": ["monster_invasion", "natural_disaster", "magical_anomaly"],
+        "spawn_probability": 0.05,
+        "cooldown_period": 86400,
+        "location_requirements": "populated_area",
+        "threat_level": "high"
+    },
+    "emergency_types": {
+        "monster_invasion": {
+            "description": "Monsters are attacking the city!",
+            "objectives": ["defend_civilians", "eliminate_threats", "restore_order"],
+            "time_pressure": "extreme",
+            "failure_consequences": ["civilian_casualties", "property_damage"]
+        },
+        "natural_disaster": {
+            "description": "Earthquake threatens the town!",
+            "objectives": ["rescue_trapped", "provide_aid", "prevent_collapse"],
+            "time_pressure": "high",
+            "failure_consequences": ["structural_damage", "economic_loss"]
+        },
+        "magical_anomaly": {
+            "description": "Reality is tearing apart!",
+            "objectives": ["stabilize_magic", "contain_anomaly", "prevent_spread"],
+            "time_pressure": "critical",
+            "failure_consequences": ["dimensional_breach", "magical_corruption"]
+        }
+    },
+    "objectives": {
+        "primary": [
+            {
+                "description": "Respond to emergency",
+                "type": "immediate_response",
+                "time_limit": 300,
+                "critical": true
+            }
+        ],
+        "secondary": [
+            {
+                "description": "Minimize casualties",
+                "type": "protection",
+                "success_metric": "lives_saved",
+                "bonus_reward": true
+            }
+        ],
+        "heroic": [
+            {
+                "description": "Single-handedly resolve crisis",
+                "type": "solo_heroics",
+                "difficulty": "extreme",
+                "legendary_reward": true
+            }
+        ]
+    },
+    "response_mechanics": {
+        "notification_system": {
+            "alert_radius": 1000,
+            "priority_level": "maximum",
+            "alert_methods": ["visual", "audio", "magical"],
+            "response_time_tracking": true
+        },
+        "coordination": {
+            "auto_party_formation": true,
+            "role_assignment": "automatic",
+            "communication_channel": "emergency_chat",
+            "leadership_selection": "first_responder"
+        }
+    },
+    "rewards": {
+        "response_time_bonuses": {
+            "immediate": {"multiplier": 3.0, "title": "First Responder"},
+            "fast": {"multiplier": 2.0, "title": "Quick Response"},
+            "standard": {"multiplier": 1.5, "title": "Emergency Helper"},
+            "late": {"multiplier": 1.0, "title": "Better Late Than Never"}
+        },
+        "performance_rewards": {
+            "perfect_execution": {"legendary_item": true, "hero_status": true},
+            "excellent": {"epic_item": true, "reputation_boost": 500},
+            "good": {"rare_item": true, "reputation_boost": 200},
+            "adequate": {"common_reward": true, "reputation_boost": 50}
+        },
+        "special_recognition": {
+            "civilian_testimonials": true,
+            "media_coverage": true,
+            "government_commendation": true,
+            "statue_erected": false
+        }
+    },
+    "consequences": {
+        "success_outcomes": {
+            "crisis_averted": true,
+            "minimal_damage": true,
+            "public_gratitude": true,
+            "area_improvement": true
+        },
+        "failure_outcomes": {
+            "widespread_damage": true,
+            "civilian_casualties": true,
+            "economic_impact": true,
+            "reputation_loss": true,
+            "long_term_consequences": true
+        }
+    },
+    "statistics": {
+        "response_rate": 0.0,
+        "success_rate": 0.0,
+        "average_response_time": 0,
+        "lives_saved": 0,
+        "property_protected": 0
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "identity": {"$template": "$identity"},
+    "production_info": {
+        "product_name": "---",
+        "batch_size": 100,
+        "production_rate": 10,
+        "quality_target": "common",
+        "efficiency_rating": 0.8
+    },
+    "production_line": {
+        "stations": [
+            {
+                "station_name": "material_prep",
+                "workers": 2,
+                "throughput": 20,
+                "bottleneck": false
+            },
+            {
+                "station_name": "assembly",
+                "workers": 5,
+                "throughput": 15,
+                "bottleneck": true
+            },
+            {
+                "station_name": "quality_control",
+                "workers": 1,
+                "throughput": 25,
+                "bottleneck": false
+            }
+        ],
+        "total_workers": 8,
+        "shift_duration": 28800,
+        "shifts_per_day": 3
+    },
+    "resources": {
+        "raw_materials": {
+            "daily_consumption": 1000,
+            "current_stock": 5000,
+            "reorder_point": 2000,
+            "supplier": {"$template": "$identity"}
+        },
+        "energy": {
+            "daily_consumption": 500,
+            "energy_type": "steam",
+            "efficiency": 0.85
+        },
+        "labor": {
+            "skilled_workers": 3,
+            "unskilled_workers": 5,
+            "supervisors": 1,
+            "total_cost_per_day": 800
+        }
+    },
+    "quality_control": {
+        "inspection_rate": 0.1,
+        "defect_rate": 0.05,
+        "rework_rate": 0.03,
+        "scrap_rate": 0.02,
+        "quality_standards": ["durability", "appearance", "functionality"]
+    },
+    "optimization": {
+        "bottleneck_analysis": true,
+        "efficiency_improvements": ["workflow_optimization", "tool_upgrades"],
+        "cost_reduction_targets": 0.1,
+        "quality_improvement_targets": 0.05
+    },
+    "economics": {
+        "production_cost_per_unit": 10,
+        "material_cost_percentage": 0.6,
+        "labor_cost_percentage": 0.3,
+        "overhead_cost_percentage": 0.1,
+        "profit_margin": 0.2
+    }
+}

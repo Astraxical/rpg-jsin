@@ -1,0 +1,62 @@
+{
+    "identity": {"$template": "$identity"},
+    "energy_pathways": {
+        "primary_meridians": {
+            "lung_meridian": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "large_intestine_meridian": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "stomach_meridian": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "spleen_meridian": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "heart_meridian": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "small_intestine_meridian": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "bladder_meridian": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "kidney_meridian": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "pericardium_meridian": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "triple_heater_meridian": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "gallbladder_meridian": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "liver_meridian": {"open": false, "flow_rate": 0, "blockage_level": 0}
+        },
+        "extraordinary_meridians": {
+            "governing_vessel": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "conception_vessel": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "penetrating_vessel": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "girdle_vessel": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "yin_heel_vessel": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "yang_heel_vessel": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "yin_linking_vessel": {"open": false, "flow_rate": 0, "blockage_level": 0},
+            "yang_linking_vessel": {"open": false, "flow_rate": 0, "blockage_level": 0}
+        }
+    },
+    "meridian_blockages": {
+        "blockage_locations": [],
+        "blockage_causes": [],
+        "blockage_severity": {},
+        "blockage_effects": [],
+        "blockage_treatments": []
+    },
+    "energy_flow": {
+        "overall_flow_rate": 1.0,
+        "flow_direction": "normal",
+        "flow_interruptions": [],
+        "flow_enhancements": [],
+        "flow_patterns": []
+    },
+    "acupuncture_points": {
+        "total_points": 365,
+        "activated_points": 0,
+        "blocked_points": [],
+        "sensitive_points": [],
+        "power_points": []
+    },
+    "meridian_cultivation": {
+        "cultivation_method": "natural",
+        "cultivation_progress": {},
+        "cultivation_techniques": [],
+        "cultivation_benefits": []
+    },
+    "meridian_abilities": {
+        "energy_redirection": false,
+        "meridian_sight": false,
+        "meridian_healing": false,
+        "meridian_combat": false
+    }
+}

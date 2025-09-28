@@ -1,0 +1,62 @@
+{
+    "identity": {"$template": "$identity"},
+    "physical_constitution": {
+        "constitution_type": "normal",
+        "constitution_rank": "mortal",
+        "constitution_stability": 100,
+        "constitution_adaptability": 1.0,
+        "constitution_limits": {}
+    },
+    "body_tempering": {
+        "tempering_level": 0,
+        "tempering_methods": [],
+        "tempering_progress": 0,
+        "tempering_materials": [],
+        "tempering_effects": []
+    },
+    "resilience": {
+        "physical_resilience": 1.0,
+        "mental_resilience": 1.0,
+        "spiritual_resilience": 1.0,
+        "environmental_resilience": 1.0,
+        "magical_resilience": 1.0
+    },
+    "constitution_abilities": {
+        "regeneration": {
+            "regeneration_rate": 1.0,
+            "regeneration_types": ["health", "stamina"],
+            "regeneration_conditions": [],
+            "regeneration_limitations": []
+        },
+        "adaptation": {
+            "adaptation_speed": 1.0,
+            "adaptation_types": ["environmental", "combat", "magical"],
+            "adaptation_memory": [],
+            "adaptation_limits": []
+        },
+        "resistance": {
+            "damage_resistance": {},
+            "status_resistance": {},
+            "environmental_resistance": {},
+            "magical_resistance": {}
+        }
+    },
+    "constitution_weaknesses": {
+        "inherent_weaknesses": [],
+        "acquired_weaknesses": [],
+        "temporary_weaknesses": [],
+        "weakness_triggers": []
+    },
+    "constitution_evolution": {
+        "evolution_potential": 0,
+        "evolution_requirements": [],
+        "evolution_stages": [],
+        "evolution_benefits": []
+    },
+    "body_harmony": {
+        "internal_balance": 100,
+        "energy_circulation": 1.0,
+        "organ_synchronization": 100,
+        "system_efficiency": 1.0
+    }
+}

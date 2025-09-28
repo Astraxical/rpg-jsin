@@ -1,0 +1,77 @@
+{
+    "identity": {"$template": "$identity"},
+    "wear_states": {
+        "pristine": {
+            "condition_percentage": 100,
+            "performance_modifier": 1.0,
+            "appearance_quality": "perfect",
+            "market_value_modifier": 1.0
+        },
+        "excellent": {
+            "condition_percentage": 90,
+            "performance_modifier": 0.98,
+            "appearance_quality": "near_perfect",
+            "market_value_modifier": 0.95
+        },
+        "good": {
+            "condition_percentage": 75,
+            "performance_modifier": 0.95,
+            "appearance_quality": "well_maintained",
+            "market_value_modifier": 0.85
+        },
+        "fair": {
+            "condition_percentage": 50,
+            "performance_modifier": 0.90,
+            "appearance_quality": "showing_wear",
+            "market_value_modifier": 0.70
+        },
+        "poor": {
+            "condition_percentage": 25,
+            "performance_modifier": 0.80,
+            "appearance_quality": "heavily_worn",
+            "market_value_modifier": 0.50
+        },
+        "broken": {
+            "condition_percentage": 0,
+            "performance_modifier": 0.50,
+            "appearance_quality": "damaged",
+            "market_value_modifier": 0.20
+        }
+    },
+    "maintenance": {
+        "last_maintenance": 0,
+        "maintenance_frequency": 30,
+        "maintenance_cost": 10,
+        "maintenance_materials": [],
+        "maintenance_tools": [],
+        "maintenance_skill_required": 1
+    },
+    "aging": {
+        "age": 0,
+        "aging_rate": 1.0,
+        "aging_effects": [],
+        "aging_resistance": 0,
+        "vintage_value": false
+    },
+    "damage_tracking": {
+        "total_damage_taken": 0,
+        "damage_sources": {},
+        "critical_damage_events": [],
+        "repair_history": [],
+        "replacement_parts": []
+    },
+    "environmental_effects": {
+        "weather_damage": 0,
+        "corrosion_level": 0,
+        "magical_degradation": 0,
+        "temperature_stress": 0,
+        "humidity_damage": 0
+    },
+    "restoration": {
+        "restoration_potential": 100,
+        "restoration_cost": 0,
+        "restoration_time": 0,
+        "restoration_materials": [],
+        "restoration_difficulty": 1
+    }
+}

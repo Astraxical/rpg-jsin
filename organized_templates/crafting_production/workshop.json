@@ -1,0 +1,68 @@
+{
+    "identity": {"$template": "$identity"},
+    "workshop_info": {
+        "name": "---",
+        "type": "blacksmith",
+        "size": "medium",
+        "capacity": 5,
+        "specialization": "weapons"
+    },
+    "location": {"$template": "$loc"},
+    "equipment": {
+        "forge": {
+            "type": "coal_forge",
+            "temperature_max": 1500,
+            "fuel_efficiency": 1.2,
+            "condition": "good"
+        },
+        "anvil": {
+            "type": "steel_anvil",
+            "size": "large",
+            "condition": "excellent",
+            "bonus": 0.1
+        },
+        "tools": [
+            {"tool": "master_hammer", "condition": "excellent"},
+            {"tool": "precision_tongs", "condition": "good"},
+            {"tool": "quenching_tank", "condition": "fair"}
+        ]
+    },
+    "facilities": {
+        "storage": {
+            "raw_materials": 1000,
+            "finished_goods": 500,
+            "tools": 50,
+            "fuel": 200
+        },
+        "workspace": {
+            "crafting_stations": 3,
+            "assembly_area": 1,
+            "quality_control": 1,
+            "packaging_area": 1
+        },
+        "utilities": {
+            "water_supply": true,
+            "ventilation": "excellent",
+            "lighting": "magical",
+            "safety_equipment": true
+        }
+    },
+    "staff": {
+        "master_craftsman": {"$template": "$identity"},
+        "apprentices": [],
+        "assistants": [],
+        "max_workers": 8
+    },
+    "production": {
+        "daily_capacity": 10,
+        "current_orders": [],
+        "queue_length": 0,
+        "efficiency_rating": 1.0,
+        "quality_rating": 0.85
+    },
+    "upgrades": {
+        "available_upgrades": ["magical_forge", "precision_tools", "automation"],
+        "upgrade_costs": {"magical_forge": 10000},
+        "upgrade_benefits": {"magical_forge": "temperature_increase:500"}
+    }
+}

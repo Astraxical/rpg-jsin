@@ -1,0 +1,30 @@
+{
+    "primary_colors": {
+        "red": "#FF0000",
+        "green": "#00FF00",
+        "blue": "#0000FF"
+    },
+    "secondary_colors": {
+        "yellow": "#FFFF00",
+        "cyan": "#00FFFF",
+        "magenta": "#FF00FF"
+    },
+    "neutral_colors": {
+        "white": "#FFFFFF",
+        "black": "#000000",
+        "gray": "#808080",
+        "silver": "#C0C0C0"
+    },
+    "natural_colors": {
+        "brown": "#8B4513",
+        "tan": "#D2B48C",
+        "beige": "#F5F5DC",
+        "ivory": "#FFFFF0"
+    },
+    "special_colors": {
+        "gold": "#FFD700",
+        "bronze": "#CD7F32",
+        "platinum": "#E5E4E2",
+        "rainbow": "#MULTICOLOR"
+    }
+}

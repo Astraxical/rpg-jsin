@@ -1,0 +1,35 @@
+{
+    "identity": {"$template": "$identity"},
+    "material_type": "metal",
+    "grade": "common",
+    "purity": 100,
+    "hardness": 5,
+    "conductivity": 3,
+    "magical_affinity": 1,
+    "properties": {
+        "durability_modifier": 1.0,
+        "weight_modifier": 1.0,
+        "value_modifier": 1.0,
+        "enchantability": 1.0
+    },
+    "processing": {
+        "raw_form": "iron_ore",
+        "refined_form": "iron_ingot",
+        "processing_method": "smelting",
+        "processing_time": 300,
+        "fuel_required": "coal",
+        "yield_rate": 0.8
+    },
+    "compatibility": {
+        "weapon_types": ["sword", "axe", "mace", "spear"],
+        "armor_types": ["plate", "chain", "scale"],
+        "tool_types": ["hammer", "pickaxe", "shovel"],
+        "incompatible_with": ["wood", "bone"]
+    },
+    "sources": {
+        "mining_locations": ["iron_mine", "mountain_cave"],
+        "monster_drops": ["iron_golem"],
+        "vendor_availability": true,
+        "rarity": "common"
+    }
+}

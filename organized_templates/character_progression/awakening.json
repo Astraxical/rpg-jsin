@@ -1,0 +1,66 @@
+{
+    "identity": {"$template": "$identity"},
+    "awakening_info": {
+        "awakening_stage": "dormant",
+        "awakening_level": 0,
+        "awakening_progress": 0,
+        "awakening_type": "---",
+        "awakening_trigger": "---"
+    },
+    "awakening_stages": {
+        "dormant": {
+            "description": "Potential lies sleeping",
+            "abilities": [],
+            "requirements": []
+        },
+        "stirring": {
+            "description": "Power begins to manifest",
+            "abilities": ["basic_awakening"],
+            "requirements": ["meditation:100", "level:25"]
+        },
+        "awakened": {
+            "description": "True power emerges",
+            "abilities": ["enhanced_abilities", "awakening_aura"],
+            "requirements": ["spiritual_trial", "master_teacher"]
+        },
+        "transcendent": {
+            "description": "Beyond mortal limitations",
+            "abilities": ["reality_manipulation", "divine_powers"],
+            "requirements": ["perfect_harmony", "cosmic_understanding"]
+        }
+    },
+    "awakening_types": {
+        "elemental": {
+            "elements": ["fire", "water", "earth", "air"],
+            "abilities": ["elemental_mastery", "elemental_form"],
+            "weaknesses": ["opposing_elements"]
+        },
+        "spiritual": {
+            "aspects": ["light", "shadow", "balance", "void"],
+            "abilities": ["spirit_sight", "astral_projection"],
+            "weaknesses": ["material_binding"]
+        },
+        "temporal": {
+            "aspects": ["past", "present", "future", "eternity"],
+            "abilities": ["time_sight", "temporal_manipulation"],
+            "weaknesses": ["paradox_vulnerability"]
+        }
+    },
+    "awakening_trials": {
+        "trial_of_self": {
+            "completed": false,
+            "description": "Face your inner demons",
+            "rewards": ["self_mastery"]
+        },
+        "trial_of_others": {
+            "completed": false,
+            "description": "Understand all beings",
+            "rewards": ["empathy_awakening"]
+        },
+        "trial_of_cosmos": {
+            "completed": false,
+            "description": "Comprehend universal truth",
+            "rewards": ["cosmic_awareness"]
+        }
+    }
+}

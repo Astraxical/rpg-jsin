@@ -1,0 +1,75 @@
+{
+    "identity": {"$template": "$identity"},
+    "durability_info": {
+        "current_durability": 100,
+        "max_durability": 100,
+        "durability_type": "standard",
+        "wear_rate": 1.0,
+        "repair_difficulty": "normal"
+    },
+    "wear_factors": {
+        "combat_usage": 2.0,
+        "environmental_damage": 1.5,
+        "magical_stress": 1.8,
+        "overuse_penalty": 2.5,
+        "quality_protection": 0.8
+    },
+    "condition_states": {
+        "pristine": {
+            "range": "95-100",
+            "efficiency": 1.0,
+            "appearance": "perfect",
+            "value_modifier": 1.0
+        },
+        "excellent": {
+            "range": "80-94",
+            "efficiency": 0.98,
+            "appearance": "minor_wear",
+            "value_modifier": 0.95
+        },
+        "good": {
+            "range": "60-79",
+            "efficiency": 0.95,
+            "appearance": "visible_wear",
+            "value_modifier": 0.85
+        },
+        "fair": {
+            "range": "40-59",
+            "efficiency": 0.9,
+            "appearance": "worn",
+            "value_modifier": 0.7
+        },
+        "poor": {
+            "range": "20-39",
+            "efficiency": 0.8,
+            "appearance": "damaged",
+            "value_modifier": 0.5
+        },
+        "broken": {
+            "range": "0-19",
+            "efficiency": 0.5,
+            "appearance": "severely_damaged",
+            "value_modifier": 0.2
+        }
+    },
+    "repair_options": {
+        "field_repair": {
+            "max_restoration": 0.7,
+            "materials": ["repair_kit"],
+            "skill_required": "repair:1",
+            "time": 300
+        },
+        "professional_repair": {
+            "max_restoration": 1.0,
+            "materials": ["original_materials"],
+            "skill_required": "crafting:5",
+            "time": 1800
+        },
+        "magical_restoration": {
+            "max_restoration": 1.2,
+            "materials": ["restoration_crystal"],
+            "skill_required": "enchanting:10",
+            "time": 600
+        }
+    }
+}

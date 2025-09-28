@@ -1,0 +1,76 @@
+{
+    "current_season": {
+        "name": "spring",
+        "day_of_season": 1,
+        "total_days": 90,
+        "progress": 0.01,
+        "transition_date": 0
+    },
+    "seasonal_cycle": {
+        "spring": {
+            "duration": 90,
+            "temperature_modifier": 1.0,
+            "weather_patterns": ["rain", "mild", "clear"],
+            "daylight_hours": 12,
+            "growth_rate": 1.5
+        },
+        "summer": {
+            "duration": 90,
+            "temperature_modifier": 1.3,
+            "weather_patterns": ["hot", "clear", "thunderstorm"],
+            "daylight_hours": 16,
+            "growth_rate": 2.0
+        },
+        "autumn": {
+            "duration": 90,
+            "temperature_modifier": 0.8,
+            "weather_patterns": ["cool", "windy", "rain"],
+            "daylight_hours": 12,
+            "growth_rate": 0.8
+        },
+        "winter": {
+            "duration": 90,
+            "temperature_modifier": 0.5,
+            "weather_patterns": ["snow", "cold", "blizzard"],
+            "daylight_hours": 8,
+            "growth_rate": 0.3
+        }
+    },
+    "seasonal_effects": {
+        "agriculture": {
+            "crop_growth": "seasonal_modifier",
+            "harvest_yields": "seasonal_bonus",
+            "planting_seasons": {"spring": 1.5, "summer": 1.0, "autumn": 0.5, "winter": 0.1}
+        },
+        "wildlife": {
+            "animal_behavior": "seasonal_patterns",
+            "migration_patterns": true,
+            "breeding_seasons": {"spring": 2.0, "summer": 1.5, "autumn": 0.8, "winter": 0.3},
+            "hibernation": ["winter"]
+        },
+        "economy": {
+            "trade_routes": "weather_dependent",
+            "resource_availability": "seasonal_variation",
+            "price_fluctuations": true,
+            "seasonal_goods": true
+        },
+        "magic": {
+            "elemental_strength": {"spring": "nature", "summer": "fire", "autumn": "earth", "winter": "ice"},
+            "mana_regeneration": "seasonal_modifier",
+            "spell_effectiveness": "elemental_alignment"
+        }
+    },
+    "festivals_events": {
+        "spring": ["spring_festival", "planting_ceremony", "renewal_celebration"],
+        "summer": ["summer_solstice", "harvest_preparation", "fire_festival"],
+        "autumn": ["harvest_festival", "ancestor_remembrance", "preparation_rituals"],
+        "winter": ["winter_solstice", "year_end_celebration", "survival_trials"]
+    },
+    "transition_mechanics": {
+        "gradual_change": true,
+        "transition_duration": 7,
+        "weather_shift": "progressive",
+        "temperature_change": "gradual",
+        "special_events": ["equinox", "solstice"]
+    }
+}

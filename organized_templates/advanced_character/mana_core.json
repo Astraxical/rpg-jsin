@@ -1,0 +1,60 @@
+{
+    "identity": {"$template": "$identity"},
+    "mana_storage": {
+        "core_capacity": 100,
+        "current_stored": 100,
+        "storage_efficiency": 1.0,
+        "overflow_capacity": 10,
+        "compression_ratio": 1.0
+    },
+    "mana_purity": {
+        "purity_level": 100,
+        "contamination_sources": [],
+        "purification_methods": ["meditation", "crystal_filtering", "ritual_cleansing"],
+        "purity_effects": {
+            "spell_power_bonus": 0,
+            "casting_efficiency": 1.0,
+            "mana_regeneration_bonus": 0
+        }
+    },
+    "mana_regeneration": {
+        "base_regeneration": 1.0,
+        "regeneration_modifiers": [],
+        "regeneration_sources": ["natural", "environmental", "artificial"],
+        "regeneration_conditions": [],
+        "regeneration_interruptions": []
+    },
+    "core_structure": {
+        "core_type": "basic",
+        "core_density": 1.0,
+        "core_stability": 100,
+        "core_resonance": 1.0,
+        "core_evolution_stage": 1
+    },
+    "mana_channels": {
+        "input_channels": 3,
+        "output_channels": 3,
+        "channel_efficiency": 1.0,
+        "channel_blockages": [],
+        "channel_enhancements": []
+    },
+    "core_abilities": {
+        "mana_sight": false,
+        "mana_manipulation": false,
+        "mana_sharing": false,
+        "mana_absorption": false,
+        "mana_conversion": false
+    },
+    "core_protection": {
+        "protective_barriers": [],
+        "vulnerability_types": ["corruption", "overload", "drain"],
+        "protection_strength": 1.0,
+        "emergency_protocols": []
+    },
+    "core_evolution": {
+        "evolution_requirements": [],
+        "evolution_progress": 0,
+        "evolution_benefits": [],
+        "evolution_risks": []
+    }
+}

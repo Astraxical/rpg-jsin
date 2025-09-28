@@ -1,0 +1,91 @@
+{
+    "identity": {"$template": "$identity"},
+    "quest_info": {
+        "name": "---",
+        "type": "weekly",
+        "difficulty": "hard",
+        "estimated_time": 14400,
+        "reset_day": "monday"
+    },
+    "availability": {
+        "available_from": 0,
+        "expires_at": 604800,
+        "auto_reset": true,
+        "requires_daily_completion": false,
+        "unlock_level": 20
+    },
+    "objectives": {
+        "primary": [
+            {
+                "description": "Complete 5 dungeons",
+                "type": "dungeon_completion",
+                "target": "any_dungeon",
+                "required": 5,
+                "current": 0
+            },
+            {
+                "description": "Craft 20 items",
+                "type": "crafting",
+                "target": "any_item",
+                "required": 20,
+                "current": 0
+            }
+        ],
+        "optional": [
+            {
+                "description": "Win 3 PvP matches",
+                "type": "pvp_victory",
+                "required": 3,
+                "current": 0,
+                "bonus_reward": true
+            }
+        ]
+    },
+    "rewards": {
+        "base_rewards": {
+            "experience": 10000,
+            "gold": 2000,
+            "reputation": 100,
+            "weekly_tokens": 5
+        },
+        "milestone_rewards": {
+            "50%_completion": {"bonus_experience": 2000},
+            "75%_completion": {"rare_item": "weekly_chest"},
+            "100%_completion": {"epic_item": "weekly_reward_box"}
+        },
+        "streak_rewards": {
+            "4_weeks": {"title": "Dedicated", "multiplier": 1.2},
+            "12_weeks": {"title": "Committed", "multiplier": 1.5},
+            "52_weeks": {"title": "Legendary", "multiplier": 2.0}
+        }
+    },
+    "quest_categories": {
+        "exploration": {
+            "discover_areas": {"count": 3, "type": "new_locations"},
+            "travel_distance": {"distance": 10000, "measurement": "meters"},
+            "landmark_visits": {"count": 5, "type": "major_landmarks"}
+        },
+        "combat": {
+            "elite_kills": {"count": 10, "type": "elite_monsters"},
+            "boss_defeats": {"count": 2, "type": "dungeon_bosses"},
+            "damage_dealt": {"amount": 100000, "type": "total_damage"}
+        },
+        "progression": {
+            "skill_improvements": {"count": 5, "type": "any_skill"},
+            "equipment_upgrades": {"count": 3, "type": "successful_upgrades"},
+            "mastery_gains": {"count": 2, "type": "mastery_levels"}
+        }
+    },
+    "scaling": {
+        "level_scaling": true,
+        "group_scaling": true,
+        "seasonal_modifiers": true,
+        "event_bonuses": true
+    },
+    "statistics": {
+        "completion_rate": 0.0,
+        "average_completion_time": 0,
+        "most_popular_category": "---",
+        "streak_record": 0
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "identity": {"$template": "$identity"},
+    "deity_involvement": {
+        "patron_deity": null,
+        "divine_favor": 0,
+        "divine_disfavor": 0,
+        "divine_attention": 0,
+        "divine_tests": []
+    },
+    "intervention_types": {
+        "miraculous_healing": {
+            "trigger_conditions": [],
+            "healing_power": 0,
+            "divine_cost": 0,
+            "cooldown_period": 0
+        },
+        "divine_protection": {
+            "protection_duration": 0,
+            "protection_strength": 0,
+            "protection_types": [],
+            "activation_triggers": []
+        },
+        "divine_guidance": {
+            "guidance_clarity": 0,
+            "guidance_frequency": 0,
+            "guidance_accuracy": 0,
+            "guidance_methods": []
+        },
+        "divine_punishment": {
+            "punishment_severity": 0,
+            "punishment_duration": 0,
+            "punishment_types": [],
+            "redemption_requirements": []
+        }
+    },
+    "divine_communication": {
+        "communication_methods": [],
+        "message_clarity": 0,
+        "communication_frequency": 0,
+        "divine_languages": [],
+        "prophetic_visions": []
+    },
+    "divine_quests": {
+        "active_divine_quests": [],
+        "completed_divine_quests": [],
+        "failed_divine_quests": [],
+        "divine_quest_rewards": {},
+        "divine_quest_penalties": {}
+    },
+    "divine_artifacts": {
+        "blessed_items": [],
+        "cursed_items": [],
+        "divine_weapons": [],
+        "holy_relics": [],
+        "divine_gifts": []
+    },
+    "divine_powers": {
+        "granted_abilities": [],
+        "divine_spells": [],
+        "miracle_working": false,
+        "divine_channeling": false,
+        "avatar_manifestation": false
+    },
+    "divine_relationships": {
+        "allied_deities": [],
+        "enemy_deities": [],
+        "neutral_deities": [],
+        "divine_politics": {},
+        "pantheon_standing": 0
+    }
+}

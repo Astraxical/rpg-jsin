@@ -1,0 +1,52 @@
+{
+    "identity": {"$template": "$identity"},
+    "session_info": {
+        "session_id": "---",
+        "start_time": 0,
+        "end_time": 0,
+        "duration": 0,
+        "location": {"$template": "$loc"}
+    },
+    "participants": [
+        {
+            "entity_id": {"$template": "$identity"},
+            "role": "attacker",
+            "level": 1,
+            "class": "warrior",
+            "faction": "---"
+        }
+    ],
+    "events": [
+        {
+            "timestamp": 0,
+            "event_type": "attack",
+            "source": {"$template": "$identity"},
+            "target": {"$template": "$identity"},
+            "action": "sword_slash",
+            "damage": 25,
+            "damage_type": "slashing",
+            "critical": false,
+            "blocked": false,
+            "dodged": false
+        }
+    ],
+    "statistics": {
+        "total_damage_dealt": 0,
+        "total_damage_taken": 0,
+        "total_healing": 0,
+        "attacks_made": 0,
+        "attacks_received": 0,
+        "critical_hits": 0,
+        "blocks": 0,
+        "dodges": 0,
+        "kills": 0,
+        "deaths": 0
+    },
+    "outcome": {
+        "result": "victory",
+        "experience_gained": 0,
+        "loot_obtained": [],
+        "reputation_change": 0,
+        "penalties": []
+    }
+}

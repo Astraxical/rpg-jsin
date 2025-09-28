@@ -1,0 +1,66 @@
+{
+    "identity": {"$template": "$identity"},
+    "market_dynamics": {
+        "supply_levels": {},
+        "demand_levels": {},
+        "price_trends": {},
+        "market_volatility": 1.0,
+        "seasonal_fluctuations": {}
+    },
+    "pricing": {
+        "base_prices": {},
+        "current_prices": {},
+        "price_history": {},
+        "price_modifiers": {},
+        "bulk_pricing": {}
+    },
+    "market_participants": {
+        "merchants": [],
+        "traders": [],
+        "customers": [],
+        "regulators": [],
+        "competitors": []
+    },
+    "trading_hours": {
+        "opening_time": 8,
+        "closing_time": 18,
+        "market_days": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday"],
+        "holiday_schedule": [],
+        "special_events": []
+    },
+    "market_infrastructure": {
+        "stalls": {
+            "total_stalls": 50,
+            "occupied_stalls": 0,
+            "stall_rent": 10,
+            "stall_sizes": {},
+            "premium_locations": []
+        },
+        "storage": {
+            "warehouse_capacity": 1000,
+            "current_storage": 0,
+            "storage_fees": {},
+            "security_level": "medium"
+        },
+        "transportation": {
+            "loading_docks": 5,
+            "cart_access": true,
+            "caravan_facilities": true,
+            "teleportation_circle": false
+        }
+    },
+    "market_regulations": {
+        "trading_licenses": [],
+        "quality_standards": {},
+        "banned_items": [],
+        "tax_rates": {},
+        "dispute_resolution": []
+    },
+    "market_events": {
+        "market_festivals": [],
+        "auction_days": [],
+        "clearance_sales": [],
+        "new_product_launches": [],
+        "merchant_gatherings": []
+    }
+}

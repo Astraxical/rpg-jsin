@@ -1,0 +1,69 @@
+{
+    "identity": {"$template": "$identity"},
+    "tree_type": "combat",
+    "total_points_available": 0,
+    "points_spent": 0,
+    "branches": {
+        "offensive": {
+            "unlocked": true,
+            "points_invested": 0,
+            "talents": {
+                "power_strike": {
+                    "current_rank": 0,
+                    "max_rank": 5,
+                    "points_per_rank": 1,
+                    "prerequisites": [],
+                    "effects": {
+                        "damage_bonus": 0.1
+                    }
+                },
+                "critical_mastery": {
+                    "current_rank": 0,
+                    "max_rank": 3,
+                    "points_per_rank": 2,
+                    "prerequisites": ["power_strike:3"],
+                    "effects": {
+                        "critical_chance": 0.05,
+                        "critical_damage": 0.2
+                    }
+                }
+            }
+        },
+        "defensive": {
+            "unlocked": false,
+            "unlock_requirement": "level:10",
+            "points_invested": 0,
+            "talents": {
+                "armor_mastery": {
+                    "current_rank": 0,
+                    "max_rank": 5,
+                    "points_per_rank": 1,
+                    "prerequisites": [],
+                    "effects": {
+                        "armor_bonus": 0.1
+                    }
+                },
+                "damage_reduction": {
+                    "current_rank": 0,
+                    "max_rank": 3,
+                    "points_per_rank": 2,
+                    "prerequisites": ["armor_mastery:3"],
+                    "effects": {
+                        "damage_reduction": 0.05
+                    }
+                }
+            }
+        },
+        "utility": {
+            "unlocked": false,
+            "unlock_requirement": "level:20",
+            "points_invested": 0,
+            "talents": {}
+        }
+    },
+    "specializations": {
+        "available": ["berserker", "guardian", "weapon_master"],
+        "chosen": null,
+        "specialization_points": 0
+    }
+}

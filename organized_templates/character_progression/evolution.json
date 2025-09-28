@@ -1,0 +1,55 @@
+{
+    "identity": {"$template": "$identity"},
+    "evolution_info": {
+        "current_stage": "base",
+        "evolution_level": 0,
+        "evolution_points": 0,
+        "next_evolution_cost": 1000,
+        "evolution_tree": "humanoid"
+    },
+    "evolution_paths": {
+        "physical": {
+            "stages": ["enhanced", "superior", "perfect", "transcendent"],
+            "requirements": ["strength_mastery", "endurance_training"],
+            "benefits": ["increased_stats", "physical_abilities"]
+        },
+        "magical": {
+            "stages": ["awakened", "enlightened", "arcane", "divine"],
+            "requirements": ["mana_mastery", "spell_knowledge"],
+            "benefits": ["magical_power", "spell_efficiency"]
+        },
+        "hybrid": {
+            "stages": ["balanced", "versatile", "adaptive", "ultimate"],
+            "requirements": ["dual_mastery", "harmony_achievement"],
+            "benefits": ["balanced_growth", "unique_abilities"]
+        }
+    },
+    "current_mutations": {
+        "physical_mutations": [],
+        "mental_mutations": [],
+        "magical_mutations": [],
+        "spiritual_mutations": []
+    },
+    "evolution_triggers": {
+        "level_threshold": 50,
+        "stat_requirements": {
+            "strength": 100,
+            "intelligence": 100,
+            "constitution": 100
+        },
+        "achievement_requirements": [],
+        "item_requirements": [],
+        "environmental_triggers": []
+    },
+    "evolution_effects": {
+        "stat_multipliers": {
+            "strength": 1.0,
+            "agility": 1.0,
+            "intelligence": 1.0,
+            "constitution": 1.0
+        },
+        "new_abilities": [],
+        "appearance_changes": [],
+        "racial_bonuses": []
+    }
+}

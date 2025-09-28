@@ -1,0 +1,11 @@
+
+For Agents Eyes Only
+Do not put any code or .md files here without permission
+this whole Git is for data structure for a game
+the game is about mmorpg having a infinity posibility
+so this needs to be planned out first
+everything must be organized, when using tree everything should be balanced
+dont add,remove or change stuff if not told
+read this file once in a while for changes
+by infinite possibility everything should be already future proofed > robots.txt
+

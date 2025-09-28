@@ -1,0 +1,173 @@
+{
+    "identity": {"$template":"$identity"},
+    "core": {"$template":"$core"},
+    "loc": {"$template":"$loc"},
+    "size": 0,
+    "profession": [],
+    "reputation": {"$template":"$reputation"},
+    "weaponlocked": {
+        "weapon": {"$template":"$wardrobe"},
+        "start": 0,
+        "end": 0
+    },
+    "equipment": {"$template":"$wardrobe"},
+    "affinity": [],
+    "currency": [],
+    "items": {
+        "inventory": {
+            "slots": [],
+            "max_slots": 30,
+            "weight": 0,
+            "max_weight": 100,
+            "auto_sort": false,
+            "quick_slots": [],
+            "favorites": [],
+            "trash": [],
+            "locked_items": [],
+            "organization_tabs": ["weapons", "armor", "consumables", "materials"]
+        },
+        "wardrobe": [],
+        "accessories": [],
+        "quiver": [],
+        "itembox": []
+    },
+    "attributes": {"$template":"$attributes"},
+    "job_skills":{"$template":"$skills"},
+    "skills": {
+        "basic": [],
+        "unique": [],
+        "curse": []
+    },
+    "pets": {
+        "limit": 0,
+        "storage": []
+    },
+    "quest": {"$template":"$quest_system"},
+    "body": {
+        "vulnerabilities": [],
+        "resistances": [],
+        "immunities": []
+    },
+    "statistic": {"$template":"$statistic"},
+    "alignment": {
+        "karma": 0,
+        "fame": 0,
+        "notoriety": 0,
+        "bounty": 0
+    },
+    "relationships": {
+        "mentor": null,
+        "students": [],
+        "rivals": [],
+        "nemesis": null
+    },
+    "mental_attributes": {
+        "inspiration": 0,
+        "willpower": 100,
+        "intelligence_type": "logical",
+        "memory_capacity": 100,
+        "learning_speed": 1.0,
+        "focus_duration": 60,
+        "stress_tolerance": 50,
+        "creativity_level": 50,
+        "analytical_skill": 50,
+        "intuition": 50,
+        "wisdom": 50,
+        "mental_stability": 100
+    },
+    "physical_details": {
+        "height": 170,
+        "weight": 70,
+        "body_type": "mesomorph",
+        "muscle_mass": 50,
+        "body_fat": 15,
+        "bone_density": 100,
+        "flexibility": 50,
+        "endurance": 50,
+        "reflexes": 50,
+        "coordination": 50
+    },
+    "social_traits": {
+        "charisma": 50,
+        "empathy": 50,
+        "leadership": 50,
+        "trustworthiness": 50,
+        "humor": 50,
+        "patience": 50,
+        "loyalty": 50,
+        "ambition": 50,
+        "compassion": 50,
+        "pride": 50
+    },
+    "flags": [],
+    "combat_tracking": {
+        "combo_counter": 0,
+        "last_attacker": null,
+        "damage_dealt": 0,
+        "damage_taken": 0,
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0,
+        "revenge_target": null,
+        "battle_stance": "neutral"
+    },
+    "stats": {"$template":"$stats"},
+    "loot": [],
+    "behavior": {"$template":"$behavior"},
+    "social_systems": {
+        "voice_chat": {
+            "enabled": false,
+            "quality": "standard",
+            "push_to_talk": true
+        },
+        "emote_system": {
+            "available_emotes": ["wave", "bow", "dance", "laugh"],
+            "custom_emotes": [],
+            "emote_wheel": true
+        },
+        "gesture_system": {
+            "hand_gestures": ["point", "thumbs_up", "peace_sign"],
+            "body_language": ["confident", "nervous", "relaxed"],
+            "facial_expressions": ["smile", "frown", "surprise"]
+        },
+        "mood": {
+            "current_mood": "neutral",
+            "mood_factors": ["weather", "social_interaction", "achievements"],
+            "mood_effects": {"happy": 1.1, "sad": 0.9, "angry": 1.05}
+        },
+        "personality": {
+            "traits": ["friendly", "curious", "brave", "cautious", "ambitious"],
+            "dominant_trait": "friendly",
+            "trait_strength": 0.7
+        },
+        "relationship_status": {
+            "marital_status": "single",
+            "partner": null,
+            "relationship_type": "none",
+            "anniversary_date": 0
+        },
+        "family_tree": {
+            "parents": [],
+            "siblings": [],
+            "children": [],
+            "extended_family": []
+        },
+        "adoption": {
+            "can_adopt": true,
+            "adoption_applications": [],
+            "adopted_children": []
+        },
+        "inheritance": {
+            "will_created": false,
+            "beneficiaries": [],
+            "inherited_items": [],
+            "inheritance_value": 0
+        },
+        "legacy": {
+            "achievements_remembered": [],
+            "monuments_erected": [],
+            "stories_told": [],
+            "influence_remaining": 0
+        }
+    }
+}

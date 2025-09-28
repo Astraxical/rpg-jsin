@@ -1,0 +1,22 @@
+{
+    \"archetype\": \"unknown\",
+    \"category\": \"entity\",
+    \"type\": \"creature\",
+    \"subtype\": \"\",
+    \"rarity\": \"common\",
+    \"threat_level\": 0,
+    \"power_level\": 1,
+    \"classification_tags\": [],
+    \"behavioral_type\": \"neutral\",
+    \"intelligence_level\": \"sentient\",
+    \"social_structure\": \"individual\",
+    \"habitat_preference\": \"terrestrial\",
+    \"activity_pattern\": \"diurnal\",
+    \"diet_type\": \"omnivore\",
+    \"reproduction_type\": \"sexual\",
+    \"magical_nature\": false,
+    \"divine_nature\": false,
+    \"undead_nature\": false,
+    \"elemental_nature\": false,
+    \"artificial_nature\": false
+}"

@@ -1,0 +1,60 @@
+{
+    "identity": {"$template": "$identity"},
+    "trading_system": {
+        "trade_offers": [],
+        "active_trades": [],
+        "completed_trades": [],
+        "trade_history": [],
+        "trade_reputation": 100
+    },
+    "player_to_player": {
+        "direct_trading": true,
+        "trade_windows": true,
+        "item_verification": true,
+        "trade_confirmation": true,
+        "trade_cancellation": true
+    },
+    "trading_post_features": {
+        "item_listing": {
+            "max_listings": 10,
+            "listing_duration": 168,
+            "listing_fees": {},
+            "featured_listings": [],
+            "category_filters": []
+        },
+        "search_system": {
+            "item_search": true,
+            "price_filters": true,
+            "quality_filters": true,
+            "seller_filters": true,
+            "advanced_search": true
+        },
+        "notification_system": {
+            "trade_alerts": true,
+            "price_alerts": true,
+            "item_availability": true,
+            "outbid_notifications": true
+        }
+    },
+    "security_measures": {
+        "trade_verification": true,
+        "fraud_protection": true,
+        "dispute_resolution": [],
+        "trade_insurance": false,
+        "blacklist_system": []
+    },
+    "economic_features": {
+        "price_history": {},
+        "market_trends": {},
+        "supply_demand": {},
+        "recommended_prices": {},
+        "bulk_trading": true
+    },
+    "trading_restrictions": {
+        "level_requirements": {},
+        "item_restrictions": [],
+        "trade_cooldowns": {},
+        "daily_limits": {},
+        "reputation_requirements": {}
+    }
+}

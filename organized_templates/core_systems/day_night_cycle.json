@@ -1,0 +1,32 @@
+{
+    "current_time": {
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "time_of_day": "noon",
+        "phase": "day"
+    },
+    "cycle_settings": {
+        "day_duration": 1440,
+        "dawn_start": 6,
+        "dawn_end": 7,
+        "dusk_start": 18,
+        "dusk_end": 19,
+        "midnight_hour": 0,
+        "noon_hour": 12
+    },
+    "lighting": {
+        "ambient_light": 100,
+        "shadow_intensity": 50,
+        "color_temperature": 5500,
+        "moon_phase": "full",
+        "star_visibility": 0
+    },
+    "effects": {
+        "npc_behavior_modifier": 1.0,
+        "monster_spawn_modifier": 1.0,
+        "magic_power_modifier": 1.0,
+        "stealth_modifier": 1.0,
+        "vision_range": 100
+    }
+}

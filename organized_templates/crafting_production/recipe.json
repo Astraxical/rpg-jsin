@@ -1,0 +1,44 @@
+{
+    "identity": {"$template": "$identity"},
+    "recipe_type": "crafting",
+    "difficulty": 1,
+    "skill_required": "blacksmithing",
+    "minimum_level": 1,
+    "ingredients": [
+        {
+            "item": "iron_ore",
+            "quantity": 3,
+            "quality_required": "common"
+        },
+        {
+            "item": "coal",
+            "quantity": 1,
+            "quality_required": "any"
+        }
+    ],
+    "tools_required": [
+        {
+            "tool": "hammer",
+            "durability_cost": 5
+        },
+        {
+            "tool": "anvil",
+            "durability_cost": 2
+        }
+    ],
+    "workstation": "forge",
+    "output": {
+        "item": "iron_sword",
+        "quantity": 1,
+        "quality_range": {
+            "minimum": "common",
+            "maximum": "rare"
+        }
+    },
+    "crafting_time": 1800,
+    "success_chance": 0.8,
+    "critical_success_chance": 0.1,
+    "experience_gained": 50,
+    "unlocked_by": "tutorial_complete",
+    "teaches_techniques": ["basic_forging"]
+}

@@ -1,0 +1,77 @@
+{
+    "identity": {"$template": "$identity"},
+    "node_info": {
+        "name": "---",
+        "resource_type": "mineral",
+        "node_size": "medium",
+        "quality": "common",
+        "accessibility": "surface"
+    },
+    "location": {"$template": "$loc"},
+    "resources": {
+        "primary_resource": {
+            "type": "iron_ore",
+            "quantity": 1000,
+            "quality": "good",
+            "extraction_rate": 10
+        },
+        "secondary_resources": [
+            {
+                "type": "coal",
+                "quantity": 200,
+                "quality": "common",
+                "extraction_rate": 5
+            }
+        ],
+        "rare_resources": [
+            {
+                "type": "gems",
+                "quantity": 10,
+                "quality": "rare",
+                "extraction_rate": 0.1
+            }
+        ]
+    },
+    "extraction": {
+        "tools_required": ["pickaxe", "shovel"],
+        "skill_required": "mining:5",
+        "time_per_extraction": 60,
+        "stamina_cost": 10,
+        "danger_level": "low"
+    },
+    "regeneration": {
+        "regenerates": true,
+        "regeneration_rate": 1,
+        "regeneration_time": 3600,
+        "max_capacity": 1000,
+        "depletion_possible": true
+    },
+    "environmental": {
+        "terrain_type": "mountain",
+        "weather_effects": {
+            "rain": {"extraction_speed": 0.8},
+            "snow": {"extraction_speed": 0.6},
+            "clear": {"extraction_speed": 1.0}
+        },
+        "seasonal_effects": {
+            "winter": {"accessibility": 0.7},
+            "spring": {"regeneration_bonus": 1.2},
+            "summer": {"extraction_bonus": 1.1},
+            "autumn": {"quality_bonus": 1.1}
+        }
+    },
+    "ownership": {
+        "owner": null,
+        "claimable": true,
+        "claim_cost": 1000,
+        "taxation": 0.1,
+        "protection_level": "none"
+    },
+    "hazards": {
+        "cave_ins": 0.01,
+        "gas_pockets": 0.005,
+        "monster_encounters": 0.02,
+        "equipment_damage": 0.03,
+        "safety_equipment": ["helmet", "lamp", "rope"]
+    }
+}

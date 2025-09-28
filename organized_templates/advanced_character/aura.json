@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "visible_energy_field": {
+        "visibility": false,
+        "visibility_range": 0,
+        "aura_size": 1.0,
+        "aura_intensity": 1.0,
+        "aura_stability": 100
+    },
+    "aura_colors": {
+        "primary_color": "white",
+        "secondary_colors": [],
+        "color_meanings": {
+            "red": "passion_anger",
+            "orange": "creativity_enthusiasm",
+            "yellow": "intellect_optimism",
+            "green": "healing_growth",
+            "blue": "calm_communication",
+            "indigo": "intuition_spirituality",
+            "violet": "wisdom_transformation",
+            "white": "purity_protection",
+            "black": "mystery_absorption",
+            "gold": "divine_enlightenment"
+        },
+        "color_intensity": {},
+        "color_fluctuation": 0
+    },
+    "aura_effects": {
+        "passive_effects": [],
+        "active_effects": [],
+        "environmental_effects": [],
+        "social_effects": [],
+        "combat_effects": []
+    },
+    "aura_reading": {
+        "readable_by_others": true,
+        "reading_difficulty": 1,
+        "hidden_information": [],
+        "false_information": []
+    },
+    "aura_manipulation": {
+        "can_manipulate": false,
+        "manipulation_techniques": [],
+        "manipulation_range": 0,
+        "manipulation_duration": 0
+    },
+    "aura_protection": {
+        "protective_strength": 1.0,
+        "protection_types": ["psychic", "spiritual", "emotional"],
+        "vulnerability_types": [],
+        "shield_durability": 100
+    },
+    "aura_resonance": {
+        "compatible_auras": [],
+        "incompatible_auras": [],
+        "resonance_effects": {},
+        "harmonic_frequency": 1.0
+    }
+}

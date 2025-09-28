@@ -1,0 +1,58 @@
+{
+    "identity": {"$template": "$identity"},
+    "upgrade_info": {
+        "item_id": {"$template": "$identity"},
+        "current_level": 0,
+        "max_level": 10,
+        "upgrade_type": "enhancement",
+        "success_rate": 1.0
+    },
+    "upgrade_materials": {
+        "primary_material": {
+            "item": "enhancement_stone",
+            "quantity": 1,
+            "quality": "common"
+        },
+        "secondary_materials": [
+            {
+                "item": "metal_ore",
+                "quantity": 3,
+                "quality": "any"
+            }
+        ],
+        "catalyst": {
+            "item": "upgrade_catalyst",
+            "quantity": 1,
+            "optional": true
+        }
+    },
+    "upgrade_costs": {
+        "gold_cost": 100,
+        "time_required": 300,
+        "energy_cost": 10,
+        "skill_requirement": "smithing:5"
+    },
+    "upgrade_effects": {
+        "stat_bonuses": {
+            "attack": 5,
+            "defense": 3,
+            "durability": 10
+        },
+        "special_effects": [],
+        "visual_changes": ["glow_effect", "particle_trail"],
+        "sound_effects": ["enhancement_hum"]
+    },
+    "failure_consequences": {
+        "item_destruction": false,
+        "level_reduction": false,
+        "material_loss": true,
+        "gold_loss": 0.5,
+        "cooldown_penalty": 3600
+    },
+    "upgrade_bonuses": {
+        "master_craftsman": 0.1,
+        "blessed_tools": 0.05,
+        "lucky_day": 0.02,
+        "guild_bonus": 0.03
+    }
+}

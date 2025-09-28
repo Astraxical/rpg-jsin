@@ -1,0 +1,45 @@
+{
+    "local": {
+        "name": "---",
+        "display_name": "---",
+        "nickname": "---",
+        "ingame": "---"
+    },
+    "identifier": {
+        "id": "---",
+        "global": "---",
+        "trigger": "---",
+        "index": "---",
+        "grade":"---",
+        "exclusive": "---",
+        "legacy": "---",
+        "control": "---",
+        "lock": "---",
+        "creature": "---",
+        "auth":"---",
+        "error": "---",
+        "ledger": "---"
+    },
+    "creature": {
+        "race": "---",
+        "gender": "---"
+    },
+    "separation": {
+        "archetype": "---",
+        "category": "---",
+        "type": "---",
+        "rarity": "---",
+        "tier": "---",
+        "rank": "---",
+        "star": "---",
+        "class": "---",
+        "material": "---",
+        "limited": "---",
+        "set": "---",
+        "placement": "---"
+    },
+    "auth": {
+        "platform": "---",
+        "OAuth": "---"
+    }
+}

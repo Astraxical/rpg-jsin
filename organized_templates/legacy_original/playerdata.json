@@ -1,0 +1,61 @@
+{
+    "identity": {"$template":"$identity"},
+    "gamedata": {"$template":"$entity"},
+    "gifts": {
+        "unclaimed": ["---"],
+        "claimed": ["---"]
+    },
+    "bank": ["---"],
+    "event": {
+        "list": ["---"]
+    },
+    "dungeon": {"$template":"$quest_system"},
+    "honor":{
+        "count": 0,
+        "achievement": [],
+        "title": []
+    },
+    "pvp": {
+        "enable": false,
+        "inpvp": false,
+        "inpvpsite": false,
+        "lastpvp": 0,
+        "tagged": ["---"]
+    },
+    "group": {
+        "party": {
+            "identity": {"$template":"$identity"},
+            "by": "---",
+            "name": "---",
+            "last_update": 0,
+            "date": 0
+        },
+        "guild": {
+            "identity": {"$template":"$identity"},
+            "last_update": 0
+        }
+    },
+    "social": {
+        "list": ["---"]
+    },
+    "moderation": {
+        "anticheat": "---",
+        "notes": ["---"],
+        "history": ["---"],
+        "punishment": ["---"],
+        "flags": ["---"],
+        "penalty": 0
+    },
+    "ips": {
+        "list": ["---"]
+    },
+    "metadata": {
+        "maple": false,
+        "admin": false,
+        "tester": false,
+        "bugger": false,
+        "bug": false,
+        "npc": false
+    },
+    "developer": []
+}

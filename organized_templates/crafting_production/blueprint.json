@@ -1,0 +1,86 @@
+{
+    "identity": {"$template": "$identity"},
+    "blueprint_info": {
+        "name": "---",
+        "type": "building",
+        "category": "residential",
+        "complexity": "medium",
+        "estimated_build_time": 86400
+    },
+    "design": {
+        "dimensions": {
+            "length": 10,
+            "width": 8,
+            "height": 3,
+            "floors": 1
+        },
+        "rooms": [
+            {
+                "name": "main_hall",
+                "size": "large",
+                "function": "gathering",
+                "required": true
+            },
+            {
+                "name": "storage",
+                "size": "medium",
+                "function": "storage",
+                "required": false
+            }
+        ],
+        "features": ["fireplace", "windows", "reinforced_door"]
+    },
+    "materials": [
+        {
+            "material": "wood",
+            "quantity": 100,
+            "quality": "good",
+            "source": "forest"
+        },
+        {
+            "material": "stone",
+            "quantity": 50,
+            "quality": "common",
+            "source": "quarry"
+        },
+        {
+            "material": "iron",
+            "quantity": 20,
+            "quality": "refined",
+            "source": "mine"
+        }
+    ],
+    "construction_phases": {
+        "foundation": {
+            "duration": 14400,
+            "materials": ["stone", "mortar"],
+            "workers": 3,
+            "skills": ["masonry"]
+        },
+        "framework": {
+            "duration": 28800,
+            "materials": ["wood", "iron"],
+            "workers": 5,
+            "skills": ["carpentry", "engineering"]
+        },
+        "finishing": {
+            "duration": 21600,
+            "materials": ["wood", "glass", "paint"],
+            "workers": 4,
+            "skills": ["carpentry", "decoration"]
+        }
+    },
+    "requirements": {
+        "land_size": 80,
+        "terrain_type": "flat",
+        "zoning": "residential",
+        "permits": ["building_permit"],
+        "utilities": ["water", "sewage"]
+    },
+    "costs": {
+        "material_cost": 5000,
+        "labor_cost": 3000,
+        "permit_cost": 500,
+        "total_cost": 8500
+    }
+}

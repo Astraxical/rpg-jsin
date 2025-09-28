@@ -1,0 +1,44 @@
+{
+    "identity": {"$template": "$identity"},
+    "message_info": {
+        "subject": "---",
+        "body": "---",
+        "sender": {"$template": "$identity"},
+        "recipients": [],
+        "sent_time": 0,
+        "read_time": 0
+    },
+    "status": {
+        "read": false,
+        "replied": false,
+        "forwarded": false,
+        "archived": false,
+        "deleted": false,
+        "important": false
+    },
+    "attachments": {
+        "items": [],
+        "currency": 0,
+        "max_attachments": 5,
+        "total_value": 0
+    },
+    "delivery": {
+        "delivery_time": 0,
+        "delivery_cost": 1,
+        "express_delivery": false,
+        "confirmation_required": false,
+        "delivery_status": "pending"
+    },
+    "restrictions": {
+        "max_recipients": 10,
+        "character_limit": 1000,
+        "attachment_limit": 5,
+        "cooldown": 60
+    },
+    "system_flags": {
+        "system_message": false,
+        "automated": false,
+        "notification": false,
+        "advertisement": false
+    }
+}

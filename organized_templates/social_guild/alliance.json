@@ -1,0 +1,82 @@
+{
+    "identity": {"$template": "$identity"},
+    "alliance_info": {
+        "name": "---",
+        "type": "military",
+        "purpose": "mutual_defense",
+        "founded_date": 0,
+        "status": "active"
+    },
+    "members": {
+        "founding_guilds": [],
+        "member_guilds": [],
+        "total_members": 0,
+        "max_guilds": 10,
+        "member_requirements": {
+            "minimum_guild_level": 5,
+            "minimum_members": 20,
+            "reputation_requirement": 1000
+        }
+    },
+    "leadership": {
+        "alliance_leader": {"$template": "$identity"},
+        "council_members": [],
+        "voting_system": "democratic",
+        "term_length": 2592000,
+        "succession_rules": "election"
+    },
+    "agreements": {
+        "mutual_defense": {
+            "active": true,
+            "response_time": 3600,
+            "minimum_support": 0.5,
+            "defense_obligations": ["territory_defense", "member_protection"]
+        },
+        "trade_agreements": {
+            "active": true,
+            "trade_bonuses": 0.1,
+            "resource_sharing": true,
+            "exclusive_deals": true
+        },
+        "non_aggression": {
+            "active": true,
+            "duration": 7776000,
+            "violation_penalties": ["reputation_loss", "expulsion"],
+            "neutral_territories": []
+        }
+    },
+    "resources": {
+        "alliance_treasury": 0,
+        "shared_resources": {},
+        "contribution_requirements": 0.05,
+        "resource_allocation": "council_vote",
+        "emergency_fund": 10000
+    },
+    "activities": {
+        "joint_operations": [],
+        "alliance_wars": [],
+        "diplomatic_missions": [],
+        "trade_expeditions": [],
+        "cultural_exchanges": []
+    },
+    "benefits": {
+        "member_benefits": {
+            "trade_discounts": 0.1,
+            "military_support": true,
+            "shared_intelligence": true,
+            "diplomatic_immunity": true
+        },
+        "alliance_bonuses": {
+            "reputation_bonus": 1.2,
+            "experience_bonus": 1.1,
+            "resource_bonus": 1.15
+        }
+    },
+    "diplomacy": {
+        "allied_alliances": [],
+        "neutral_alliances": [],
+        "hostile_alliances": [],
+        "diplomatic_status": {},
+        "peace_treaties": []
+    }
+}

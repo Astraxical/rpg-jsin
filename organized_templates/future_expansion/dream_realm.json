@@ -1,0 +1,65 @@
+{
+    "identity": {"$template": "$identity"},
+    "dream_world_interaction": {
+        "dream_access": false,
+        "lucid_dreaming": false,
+        "dream_control": 0,
+        "dream_memory": 0,
+        "dream_sharing": false
+    },
+    "dream_landscapes": {
+        "personal_dreamscape": {
+            "landscape_type": "undefined",
+            "stability": 0,
+            "size": 0,
+            "inhabitants": [],
+            "landmarks": []
+        },
+        "shared_dreamscapes": [],
+        "nightmare_realms": [],
+        "prophetic_dreams": [],
+        "memory_dreams": []
+    },
+    "dream_entities": {
+        "dream_guides": [],
+        "nightmare_creatures": [],
+        "dream_echoes": [],
+        "subconscious_manifestations": [],
+        "dream_visitors": []
+    },
+    "dream_abilities": {
+        "dream_walking": false,
+        "dream_manipulation": false,
+        "nightmare_resistance": 0,
+        "dream_healing": false,
+        "dream_prophecy": false
+    },
+    "dream_artifacts": {
+        "dream_items": [],
+        "nightmare_weapons": [],
+        "dream_totems": [],
+        "memory_fragments": [],
+        "dream_keys": []
+    },
+    "dream_effects": {
+        "real_world_influence": 0,
+        "physical_manifestations": [],
+        "psychological_effects": [],
+        "skill_learning": false,
+        "memory_recovery": false
+    },
+    "dream_dangers": {
+        "nightmare_traps": [],
+        "dream_parasites": [],
+        "memory_loss_risks": [],
+        "consciousness_fragmentation": 0,
+        "dream_addiction": 0
+    },
+    "dream_navigation": {
+        "navigation_skill": 0,
+        "known_pathways": [],
+        "dream_maps": [],
+        "portal_locations": [],
+        "safe_havens": []
+    }
+}

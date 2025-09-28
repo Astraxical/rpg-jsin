@@ -1,0 +1,92 @@
+{
+    "identity": {"$template": "$identity"},
+    "unarmed_combat_styles": {
+        "boxing": {
+            "style_level": 0,
+            "techniques_mastered": [],
+            "style_bonuses": {},
+            "training_time": 0
+        },
+        "karate": {
+            "style_level": 0,
+            "techniques_mastered": [],
+            "style_bonuses": {},
+            "training_time": 0
+        },
+        "kung_fu": {
+            "style_level": 0,
+            "techniques_mastered": [],
+            "style_bonuses": {},
+            "training_time": 0
+        },
+        "taekwondo": {
+            "style_level": 0,
+            "techniques_mastered": [],
+            "style_bonuses": {},
+            "training_time": 0
+        },
+        "jujitsu": {
+            "style_level": 0,
+            "techniques_mastered": [],
+            "style_bonuses": {},
+            "training_time": 0
+        },
+        "muay_thai": {
+            "style_level": 0,
+            "techniques_mastered": [],
+            "style_bonuses": {},
+            "training_time": 0
+        }
+    },
+    "martial_techniques": {
+        "striking_techniques": {
+            "punches": [],
+            "kicks": [],
+            "elbow_strikes": [],
+            "knee_strikes": [],
+            "palm_strikes": []
+        },
+        "grappling_techniques": {
+            "throws": [],
+            "takedowns": [],
+            "submissions": [],
+            "escapes": [],
+            "counters": []
+        },
+        "defensive_techniques": {
+            "blocks": [],
+            "parries": [],
+            "dodges": [],
+            "redirections": [],
+            "counters": []
+        }
+    },
+    "martial_philosophy": {
+        "fighting_philosophy": "balanced",
+        "preferred_range": "medium",
+        "aggression_level": "moderate",
+        "defensive_priority": "medium",
+        "honor_code": []
+    },
+    "training_regimen": {
+        "daily_training": [],
+        "training_intensity": "moderate",
+        "training_focus": [],
+        "training_partners": [],
+        "training_locations": []
+    },
+    "martial_achievements": {
+        "tournaments_won": 0,
+        "masters_defeated": [],
+        "techniques_created": [],
+        "students_trained": [],
+        "martial_rank": "novice"
+    },
+    "internal_energy": {
+        "chi_cultivation": 0,
+        "energy_techniques": [],
+        "meditation_practice": 0,
+        "breathing_techniques": [],
+        "energy_projection": false
+    }
+}

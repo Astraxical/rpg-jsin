@@ -1,0 +1,60 @@
+{
+    "identity": {"$template": "$identity"},
+    "route_information": {
+        "route_name": "unnamed_route",
+        "start_location": "unknown",
+        "end_location": "unknown",
+        "intermediate_stops": [],
+        "total_distance": 0,
+        "estimated_travel_time": 0
+    },
+    "route_conditions": {
+        "terrain_difficulty": "moderate",
+        "weather_hazards": [],
+        "bandit_activity": "low",
+        "monster_encounters": "rare",
+        "road_quality": "fair"
+    },
+    "trade_goods": {
+        "common_exports": [],
+        "common_imports": [],
+        "luxury_goods": [],
+        "contraband_items": [],
+        "seasonal_goods": {}
+    },
+    "transportation": {
+        "preferred_methods": [],
+        "caravan_size_limits": {},
+        "escort_requirements": {},
+        "transportation_costs": {},
+        "loading_facilities": []
+    },
+    "economic_data": {
+        "trade_volume": 0,
+        "profit_margins": {},
+        "competition_level": "moderate",
+        "market_saturation": 0,
+        "growth_potential": "medium"
+    },
+    "route_services": {
+        "inns": [],
+        "supply_stations": [],
+        "repair_shops": [],
+        "guard_posts": [],
+        "customs_checkpoints": []
+    },
+    "political_factors": {
+        "governing_authorities": [],
+        "trade_agreements": [],
+        "tariffs": {},
+        "diplomatic_relations": {},
+        "border_restrictions": []
+    },
+    "route_history": {
+        "establishment_date": 0,
+        "major_events": [],
+        "route_changes": [],
+        "famous_traders": [],
+        "historical_incidents": []
+    }
+}

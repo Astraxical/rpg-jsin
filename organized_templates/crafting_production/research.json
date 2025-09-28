@@ -1,0 +1,77 @@
+{
+    "identity": {"$template": "$identity"},
+    "research_info": {
+        "project_name": "---",
+        "field": "magical_theory",
+        "complexity": "advanced",
+        "progress": 0,
+        "total_required": 10000
+    },
+    "research_team": {
+        "lead_researcher": {"$template": "$identity"},
+        "researchers": [],
+        "assistants": [],
+        "max_team_size": 10
+    },
+    "requirements": {
+        "knowledge_prerequisites": ["basic_magic", "elemental_theory"],
+        "skill_requirements": {
+            "research": 15,
+            "magical_theory": 20,
+            "mathematics": 10
+        },
+        "equipment_needed": ["laboratory", "research_materials", "reference_books"],
+        "funding": 50000
+    },
+    "research_phases": {
+        "literature_review": {
+            "duration": 2592000,
+            "progress_contribution": 0.2,
+            "resources": ["books", "scrolls", "time"]
+        },
+        "hypothesis_formation": {
+            "duration": 1296000,
+            "progress_contribution": 0.15,
+            "resources": ["analysis", "creativity", "discussion"]
+        },
+        "experimentation": {
+            "duration": 5184000,
+            "progress_contribution": 0.5,
+            "resources": ["materials", "equipment", "test_subjects"]
+        },
+        "analysis": {
+            "duration": 1296000,
+            "progress_contribution": 0.1,
+            "resources": ["data", "computation", "interpretation"]
+        },
+        "documentation": {
+            "duration": 432000,
+            "progress_contribution": 0.05,
+            "resources": ["writing", "illustration", "peer_review"]
+        }
+    },
+    "potential_outcomes": {
+        "breakthrough": {
+            "chance": 0.1,
+            "benefits": ["new_technology", "major_advancement", "fame"]
+        },
+        "success": {
+            "chance": 0.6,
+            "benefits": ["knowledge_gain", "skill_improvement", "publication"]
+        },
+        "partial_success": {
+            "chance": 0.25,
+            "benefits": ["minor_insight", "experience", "foundation"]
+        },
+        "failure": {
+            "chance": 0.05,
+            "benefits": ["experience", "lessons_learned"]
+        }
+    },
+    "research_fields": {
+        "magical_theory": ["spell_creation", "mana_manipulation", "elemental_fusion"],
+        "alchemy": ["transmutation", "potion_brewing", "material_science"],
+        "engineering": ["mechanical_devices", "architecture", "automation"],
+        "medicine": ["healing_arts", "anatomy", "disease_research"]
+    }
+}

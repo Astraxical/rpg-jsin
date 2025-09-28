@@ -1,0 +1,57 @@
+{
+    "identity": {"$template": "$identity"},
+    "hereditary_powers": {
+        "bloodline_name": "unknown",
+        "bloodline_origin": "unknown",
+        "bloodline_purity": 100,
+        "inherited_abilities": [],
+        "dormant_abilities": [],
+        "awakened_abilities": []
+    },
+    "bloodline_awakening": {
+        "awakening_stage": 0,
+        "awakening_progress": 0,
+        "awakening_triggers": [],
+        "awakening_requirements": [],
+        "awakening_risks": []
+    },
+    "ancestry": {
+        "known_ancestors": [],
+        "ancestor_powers": {},
+        "ancestral_memories": [],
+        "ancestral_guidance": false,
+        "family_tree_depth": 0
+    },
+    "bloodline_traits": {
+        "physical_traits": [],
+        "mental_traits": [],
+        "magical_traits": [],
+        "social_traits": [],
+        "curse_traits": []
+    },
+    "bloodline_conflicts": {
+        "conflicting_bloodlines": [],
+        "bloodline_wars": [],
+        "bloodline_alliances": [],
+        "bloodline_enemies": []
+    },
+    "bloodline_evolution": {
+        "evolution_potential": 0,
+        "evolution_methods": [],
+        "evolution_stages": [],
+        "evolution_benefits": [],
+        "evolution_costs": []
+    },
+    "bloodline_inheritance": {
+        "inheritance_pattern": "dominant",
+        "inheritance_strength": 1.0,
+        "can_pass_to_offspring": true,
+        "inheritance_modifications": []
+    },
+    "bloodline_recognition": {
+        "recognizable_by_others": false,
+        "bloodline_markers": [],
+        "bloodline_aura": false,
+        "bloodline_scent": false
+    }
+}

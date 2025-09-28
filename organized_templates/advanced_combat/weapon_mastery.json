@@ -1,0 +1,88 @@
+{
+    "identity": {"$template": "$identity"},
+    "weapon_proficiencies": {
+        "swords": {
+            "mastery_level": 0,
+            "experience_points": 0,
+            "techniques_known": [],
+            "specializations": [],
+            "mastery_bonuses": {}
+        },
+        "axes": {
+            "mastery_level": 0,
+            "experience_points": 0,
+            "techniques_known": [],
+            "specializations": [],
+            "mastery_bonuses": {}
+        },
+        "maces": {
+            "mastery_level": 0,
+            "experience_points": 0,
+            "techniques_known": [],
+            "specializations": [],
+            "mastery_bonuses": {}
+        },
+        "spears": {
+            "mastery_level": 0,
+            "experience_points": 0,
+            "techniques_known": [],
+            "specializations": [],
+            "mastery_bonuses": {}
+        },
+        "bows": {
+            "mastery_level": 0,
+            "experience_points": 0,
+            "techniques_known": [],
+            "specializations": [],
+            "mastery_bonuses": {}
+        },
+        "crossbows": {
+            "mastery_level": 0,
+            "experience_points": 0,
+            "techniques_known": [],
+            "specializations": [],
+            "mastery_bonuses": {}
+        },
+        "daggers": {
+            "mastery_level": 0,
+            "experience_points": 0,
+            "techniques_known": [],
+            "specializations": [],
+            "mastery_bonuses": {}
+        },
+        "staves": {
+            "mastery_level": 0,
+            "experience_points": 0,
+            "techniques_known": [],
+            "specializations": [],
+            "mastery_bonuses": {}
+        }
+    },
+    "mastery_progression": {
+        "total_weapon_experience": 0,
+        "mastery_points": 0,
+        "mastery_talents": [],
+        "mastery_achievements": [],
+        "legendary_techniques": []
+    },
+    "weapon_preferences": {
+        "preferred_weapon_type": "none",
+        "fighting_style": "balanced",
+        "dominant_hand": "right",
+        "dual_wielding_ability": false,
+        "weapon_switching_speed": 1.0
+    },
+    "combat_techniques": {
+        "basic_techniques": [],
+        "advanced_techniques": [],
+        "master_techniques": [],
+        "secret_techniques": [],
+        "forbidden_techniques": []
+    },
+    "weapon_bonding": {
+        "bonded_weapons": [],
+        "bond_strength": {},
+        "bond_benefits": {},
+        "bond_requirements": []
+    }
+}

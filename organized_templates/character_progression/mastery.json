@@ -1,0 +1,65 @@
+{
+    "identity": {"$template": "$identity"},
+    "mastery_type": "weapon",
+    "weapon_category": "sword",
+    "current_level": 1,
+    "experience": 0,
+    "experience_to_next": 100,
+    "mastery_stages": {
+        "novice": {
+            "level_range": "1-10",
+            "bonuses": {
+                "accuracy": 0.05,
+                "damage": 0.02
+            },
+            "unlocked_techniques": ["basic_slash", "thrust"]
+        },
+        "apprentice": {
+            "level_range": "11-25",
+            "bonuses": {
+                "accuracy": 0.1,
+                "damage": 0.05,
+                "critical_chance": 0.02
+            },
+            "unlocked_techniques": ["power_attack", "parry"]
+        },
+        "journeyman": {
+            "level_range": "26-50",
+            "bonuses": {
+                "accuracy": 0.15,
+                "damage": 0.1,
+                "critical_chance": 0.05,
+                "attack_speed": 0.05
+            },
+            "unlocked_techniques": ["combo_strike", "riposte"]
+        },
+        "expert": {
+            "level_range": "51-75",
+            "bonuses": {
+                "accuracy": 0.2,
+                "damage": 0.15,
+                "critical_chance": 0.1,
+                "attack_speed": 0.1
+            },
+            "unlocked_techniques": ["whirlwind", "perfect_strike"]
+        },
+        "master": {
+            "level_range": "76-100",
+            "bonuses": {
+                "accuracy": 0.3,
+                "damage": 0.25,
+                "critical_chance": 0.15,
+                "attack_speed": 0.15,
+                "special_abilities": true
+            },
+            "unlocked_techniques": ["sword_mastery", "legendary_technique"]
+        }
+    },
+    "techniques_learned": [],
+    "training_progress": {
+        "daily_practice": 0,
+        "sparring_sessions": 0,
+        "combat_experience": 0,
+        "instructor_sessions": 0
+    }
+}

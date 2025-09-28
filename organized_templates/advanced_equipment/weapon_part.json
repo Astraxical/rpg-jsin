@@ -1,0 +1,71 @@
+{
+    "identity": {"$template": "$identity"},
+    "weapon_components": {
+        "blade": {
+            "material": "steel",
+            "quality": "common",
+            "sharpness": 100,
+            "durability": 100,
+            "enchantments": [],
+            "special_properties": []
+        },
+        "hilt": {
+            "material": "wood",
+            "quality": "common",
+            "grip_comfort": 100,
+            "durability": 100,
+            "enchantments": [],
+            "special_properties": []
+        },
+        "guard": {
+            "material": "steel",
+            "quality": "common",
+            "protection_value": 10,
+            "durability": 100,
+            "enchantments": [],
+            "special_properties": []
+        },
+        "pommel": {
+            "material": "steel",
+            "quality": "common",
+            "weight": 1.0,
+            "balance_effect": 0,
+            "enchantments": [],
+            "special_properties": []
+        }
+    },
+    "component_compatibility": {
+        "compatible_materials": [],
+        "incompatible_combinations": [],
+        "synergy_bonuses": {},
+        "conflict_penalties": {}
+    },
+    "component_modification": {
+        "modification_slots": 2,
+        "available_modifications": [],
+        "modification_costs": {},
+        "modification_requirements": {},
+        "modification_effects": {}
+    },
+    "component_crafting": {
+        "crafting_requirements": {},
+        "crafting_time": {},
+        "crafting_difficulty": {},
+        "crafting_tools": {},
+        "crafting_materials": {}
+    },
+    "component_maintenance": {
+        "maintenance_frequency": {},
+        "maintenance_costs": {},
+        "maintenance_tools": {},
+        "degradation_rate": {},
+        "repair_difficulty": {}
+    },
+    "component_history": {
+        "creation_date": 0,
+        "creator": "unknown",
+        "previous_owners": [],
+        "battle_history": [],
+        "legendary_deeds": []
+    }
+}

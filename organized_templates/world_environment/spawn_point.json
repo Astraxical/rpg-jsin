@@ -1,0 +1,83 @@
+{
+    "identity": {"$template": "$identity"},
+    "spawn_info": {
+        "name": "---",
+        "spawn_type": "monster",
+        "spawn_category": "aggressive",
+        "spawn_rate": 1.0,
+        "max_spawns": 5
+    },
+    "location": {"$template": "$loc"},
+    "spawn_area": {
+        "radius": 20,
+        "shape": "circle",
+        "terrain_requirements": ["forest", "cave"],
+        "elevation_range": {"min": 0, "max": 1000}
+    },
+    "spawned_creatures": {
+        "primary_spawns": [
+            {
+                "creature": "goblin",
+                "spawn_chance": 0.6,
+                "level_range": {"min": 1, "max": 5},
+                "max_count": 3
+            },
+            {
+                "creature": "orc",
+                "spawn_chance": 0.3,
+                "level_range": {"min": 3, "max": 8},
+                "max_count": 2
+            }
+        ],
+        "rare_spawns": [
+            {
+                "creature": "orc_chief",
+                "spawn_chance": 0.05,
+                "level_range": {"min": 10, "max": 15},
+                "max_count": 1
+            }
+        ],
+        "boss_spawns": [
+            {
+                "creature": "goblin_king",
+                "spawn_chance": 0.01,
+                "level_range": {"min": 20, "max": 25},
+                "max_count": 1,
+                "cooldown": 86400
+            }
+        ]
+    },
+    "spawn_conditions": {
+        "time_restrictions": {
+            "day_spawn": true,
+            "night_spawn": true,
+            "dawn_bonus": 1.2,
+            "dusk_bonus": 1.1
+        },
+        "weather_effects": {
+            "rain": {"spawn_rate": 0.8},
+            "storm": {"spawn_rate": 1.5},
+            "fog": {"spawn_rate": 1.3}
+        },
+        "player_presence": {
+            "spawn_when_players_near": true,
+            "detection_radius": 50,
+            "spawn_delay": 30,
+            "despawn_when_empty": true
+        }
+    },
+    "spawn_mechanics": {
+        "respawn_time": 300,
+        "spawn_animation": "emergence",
+        "spawn_sound": "creature_roar",
+        "spawn_effects": ["dust_cloud", "ground_shake"],
+        "group_spawning": true
+    },
+    "modifiers": {
+        "difficulty_scaling": true,
+        "player_level_scaling": 0.5,
+        "group_size_scaling": 0.3,
+        "time_of_day_modifier": 1.0,
+        "seasonal_modifier": 1.0
+    }
+}

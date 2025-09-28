@@ -1,0 +1,69 @@
+{
+    "identity": {"$template": "$identity"},
+    "energy_storage_centers": {
+        "lower_dantian": {
+            "location": "below_navel",
+            "capacity": 100,
+            "current_energy": 0,
+            "energy_type": "physical",
+            "development_level": 0,
+            "cultivation_focus": "foundation"
+        },
+        "middle_dantian": {
+            "location": "heart_center",
+            "capacity": 100,
+            "current_energy": 0,
+            "energy_type": "emotional_spiritual",
+            "development_level": 0,
+            "cultivation_focus": "refinement"
+        },
+        "upper_dantian": {
+            "location": "forehead_center",
+            "capacity": 100,
+            "current_energy": 0,
+            "energy_type": "mental_spiritual",
+            "development_level": 0,
+            "cultivation_focus": "transcendence"
+        }
+    },
+    "cultivation_levels": {
+        "current_stage": "foundation_establishment",
+        "stage_progress": 0,
+        "breakthrough_requirements": [],
+        "cultivation_bottlenecks": [],
+        "cultivation_insights": []
+    },
+    "dantian_connections": {
+        "inter_dantian_flow": false,
+        "connection_strength": 0,
+        "energy_circulation": "basic",
+        "circulation_efficiency": 1.0
+    },
+    "cultivation_techniques": {
+        "breathing_techniques": [],
+        "meditation_techniques": [],
+        "movement_techniques": [],
+        "visualization_techniques": [],
+        "energy_gathering_techniques": []
+    },
+    "dantian_abilities": {
+        "energy_projection": false,
+        "energy_absorption": false,
+        "energy_conversion": false,
+        "energy_storage_expansion": false,
+        "dantian_fusion": false
+    },
+    "cultivation_resources": {
+        "cultivation_manuals": [],
+        "spiritual_herbs": [],
+        "cultivation_pills": [],
+        "cultivation_artifacts": [],
+        "cultivation_environments": []
+    },
+    "dantian_protection": {
+        "protective_barriers": [],
+        "vulnerability_types": ["energy_drain", "corruption", "forced_breakthrough"],
+        "protection_techniques": [],
+        "emergency_protocols": []
+    }
+}

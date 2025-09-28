@@ -1,0 +1,75 @@
+{
+    "identity": {"$template": "$identity"},
+    "landmark_info": {
+        "name": "---",
+        "type": "monument",
+        "significance": "historical",
+        "size": "large",
+        "age": 1000,
+        "condition": "ancient"
+    },
+    "location": {"$template": "$loc"},
+    "description": {
+        "appearance": "---",
+        "history": "---",
+        "legends": [],
+        "cultural_importance": "high",
+        "architectural_style": "---"
+    },
+    "properties": {
+        "magical_properties": {
+            "mana_concentration": 2.0,
+            "elemental_affinity": "neutral",
+            "magical_phenomena": ["aurora", "floating_stones"],
+            "ley_line_intersection": true
+        },
+        "physical_properties": {
+            "material": "ancient_stone",
+            "height": 100,
+            "base_area": 500,
+            "structural_integrity": 0.8,
+            "accessibility": "difficult"
+        }
+    },
+    "effects": {
+        "area_effects": {
+            "radius": 200,
+            "experience_bonus": 1.5,
+            "mana_regeneration": 2.0,
+            "inspiration_boost": 1.3,
+            "peaceful_zone": true
+        },
+        "visitor_effects": {
+            "first_visit_bonus": {
+                "experience": 5000,
+                "achievement": "landmark_discoverer",
+                "title": "explorer"
+            },
+            "meditation_bonus": {
+                "wisdom_gain": 10,
+                "spiritual_growth": 5,
+                "enlightenment_progress": 1
+            }
+        }
+    },
+    "activities": {
+        "available_activities": ["meditation", "research", "pilgrimage", "photography"],
+        "special_events": ["celestial_alignment", "historical_reenactment"],
+        "quests": ["landmark_restoration", "ancient_mystery"],
+        "services": ["guide_tours", "historical_lectures"]
+    },
+    "preservation": {
+        "protection_status": "protected",
+        "maintenance_required": true,
+        "restoration_projects": [],
+        "funding_needed": 50000,
+        "conservation_efforts": ["structural_repair", "magical_stabilization"]
+    },
+    "visitors": {
+        "daily_visitors": 50,
+        "max_capacity": 100,
+        "visitor_restrictions": ["no_weapons", "respectful_behavior"],
+        "guided_tours": true,
+        "entry_fee": 10
+    }
+}

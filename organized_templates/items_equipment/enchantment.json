@@ -1,0 +1,41 @@
+{
+    "identity": {"$template": "$identity"},
+    "enchantment_type": "weapon",
+    "power_level": 1,
+    "stability": 100,
+    "duration": -1,
+    "effects": {
+        "primary_effect": {
+            "type": "damage_boost",
+            "magnitude": 1.2,
+            "element": "fire"
+        },
+        "secondary_effects": [],
+        "passive_effects": [],
+        "triggered_effects": []
+    },
+    "requirements": {
+        "item_type": ["sword", "axe", "mace"],
+        "material_grade": "iron",
+        "minimum_quality": 50,
+        "enchanter_level": 10
+    },
+    "components": {
+        "primary_reagent": "fire_crystal",
+        "secondary_reagents": ["sulfur", "phoenix_feather"],
+        "catalyst": "mana_dust",
+        "focus_item": "enchanting_rod"
+    },
+    "costs": {
+        "mana_cost": 100,
+        "gold_cost": 500,
+        "time_required": 3600,
+        "failure_chance": 0.1
+    },
+    "restrictions": {
+        "max_enchantments": 3,
+        "conflicting_enchantments": ["ice_damage", "water_damage"],
+        "exclusive_to": [],
+        "forbidden_materials": ["cursed_metal"]
+    }
+}

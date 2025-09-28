@@ -1,0 +1,57 @@
+{
+    "identity": {"$template": "$identity"},
+    "dungeon_info": {
+        "name": "---",
+        "type": "cave",
+        "difficulty": "normal",
+        "recommended_level": 10,
+        "max_party_size": 5,
+        "estimated_duration": 3600
+    },
+    "location": {"$template": "$loc"},
+    "entrance": {
+        "requirements": {
+            "key_item": null,
+            "quest_completion": null,
+            "level_requirement": 5,
+            "party_size": {"min": 1, "max": 5}
+        },
+        "entry_cost": 0,
+        "cooldown": 0
+    },
+    "layout": {
+        "total_floors": 3,
+        "rooms_per_floor": 8,
+        "boss_rooms": 1,
+        "treasure_rooms": 2,
+        "secret_rooms": 1,
+        "trap_rooms": 3
+    },
+    "monsters": {
+        "common_spawns": ["goblin", "orc", "skeleton"],
+        "elite_spawns": ["orc_captain", "skeleton_warrior"],
+        "boss_spawns": ["dungeon_lord"],
+        "spawn_rate": 1.0,
+        "respawn_time": 300
+    },
+    "loot": {
+        "treasure_chests": 5,
+        "rare_drops": ["magic_sword", "enchanted_armor"],
+        "guaranteed_rewards": ["experience", "gold"],
+        "bonus_rewards": ["rare_materials"],
+        "loot_quality_modifier": 1.0
+    },
+    "mechanics": {
+        "environmental_hazards": ["poison_gas", "falling_rocks"],
+        "puzzles": ["lever_puzzle", "riddle_door"],
+        "special_events": ["treasure_goblin", "wandering_merchant"],
+        "time_limit": 7200,
+        "death_penalty": "respawn_at_entrance"
+    },
+    "progression": {
+        "completion_count": 0,
+        "best_time": 0,
+        "difficulty_unlocks": ["hard", "nightmare", "hell"],
+        "achievements": []
+    }
+}

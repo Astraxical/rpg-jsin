@@ -1,0 +1,93 @@
+{
+    "identity": {"$template": "$identity"},
+    "schools_of_magic": {
+        "evocation": {
+            "school_level": 0,
+            "specialization_bonus": 0,
+            "known_spells": [],
+            "mastered_spells": [],
+            "school_techniques": []
+        },
+        "abjuration": {
+            "school_level": 0,
+            "specialization_bonus": 0,
+            "known_spells": [],
+            "mastered_spells": [],
+            "school_techniques": []
+        },
+        "conjuration": {
+            "school_level": 0,
+            "specialization_bonus": 0,
+            "known_spells": [],
+            "mastered_spells": [],
+            "school_techniques": []
+        },
+        "divination": {
+            "school_level": 0,
+            "specialization_bonus": 0,
+            "known_spells": [],
+            "mastered_spells": [],
+            "school_techniques": []
+        },
+        "enchantment": {
+            "school_level": 0,
+            "specialization_bonus": 0,
+            "known_spells": [],
+            "mastered_spells": [],
+            "school_techniques": []
+        },
+        "illusion": {
+            "school_level": 0,
+            "specialization_bonus": 0,
+            "known_spells": [],
+            "mastered_spells": [],
+            "school_techniques": []
+        },
+        "necromancy": {
+            "school_level": 0,
+            "specialization_bonus": 0,
+            "known_spells": [],
+            "mastered_spells": [],
+            "school_techniques": []
+        },
+        "transmutation": {
+            "school_level": 0,
+            "specialization_bonus": 0,
+            "known_spells": [],
+            "mastered_spells": [],
+            "school_techniques": []
+        }
+    },
+    "elemental_affinities": {
+        "fire": {"affinity_level": 0, "resistance": 0, "mastery_bonus": 0},
+        "water": {"affinity_level": 0, "resistance": 0, "mastery_bonus": 0},
+        "earth": {"affinity_level": 0, "resistance": 0, "mastery_bonus": 0},
+        "air": {"affinity_level": 0, "resistance": 0, "mastery_bonus": 0},
+        "lightning": {"affinity_level": 0, "resistance": 0, "mastery_bonus": 0},
+        "ice": {"affinity_level": 0, "resistance": 0, "mastery_bonus": 0},
+        "nature": {"affinity_level": 0, "resistance": 0, "mastery_bonus": 0},
+        "shadow": {"affinity_level": 0, "resistance": 0, "mastery_bonus": 0},
+        "light": {"affinity_level": 0, "resistance": 0, "mastery_bonus": 0}
+    },
+    "magical_education": {
+        "magical_institutions": [],
+        "teachers": [],
+        "academic_achievements": [],
+        "research_projects": [],
+        "thesis_topics": []
+    },
+    "spell_research": {
+        "research_projects": [],
+        "spell_innovations": [],
+        "research_notes": [],
+        "experimental_spells": [],
+        "failed_experiments": []
+    },
+    "magical_philosophy": {
+        "casting_philosophy": "balanced",
+        "ethical_stance": "neutral",
+        "power_source_preference": "natural",
+        "spell_complexity_preference": "moderate",
+        "risk_tolerance": "moderate"
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "identity": {"$template": "$identity"},
+    "reincarnation_info": {
+        "cycle_number": 1,
+        "total_cycles": 1,
+        "current_life": 1,
+        "reincarnation_points": 0,
+        "karma_accumulated": 0
+    },
+    "previous_lives": [
+        {
+            "life_number": 0,
+            "race": "human",
+            "class": "warrior",
+            "achievements": [],
+            "final_level": 0,
+            "death_cause": "---",
+            "karma_gained": 0
+        }
+    ],
+    "reincarnation_options": {
+        "race_choices": ["human", "elf", "dwarf", "orc"],
+        "class_choices": ["warrior", "mage", "rogue", "healer"],
+        "starting_bonuses": {
+            "attribute_points": 0,
+            "skill_points": 0,
+            "starting_equipment": [],
+            "special_abilities": []
+        }
+    },
+    "karma_system": {
+        "good_karma": 0,
+        "evil_karma": 0,
+        "neutral_karma": 0,
+        "karma_effects": {
+            "good": ["better_reincarnation_options", "divine_blessing"],
+            "evil": ["cursed_reincarnation", "demonic_influence"],
+            "neutral": ["balanced_options", "free_choice"]
+        }
+    },
+    "soul_progression": {
+        "soul_level": 1,
+        "soul_experience": 0,
+        "soul_abilities": [],
+        "enlightenment_progress": 0,
+        "transcendence_ready": false
+    },
+    "memory_retention": {
+        "skill_memory": 0.1,
+        "knowledge_memory": 0.05,
+        "relationship_memory": 0.2,
+        "location_memory": 0.15
+    }
+}

@@ -1,0 +1,86 @@
+{
+    "identity": {"$template": "$identity"},
+    "zone_info": {
+        "name": "---",
+        "zone_type": "sanctuary",
+        "protection_level": "absolute",
+        "size": "medium",
+        "capacity": 100
+    },
+    "location": {"$template": "$loc"},
+    "boundaries": {
+        "shape": "circle",
+        "radius": 100,
+        "height_limit": 50,
+        "underground_protection": true,
+        "aerial_protection": true
+    },
+    "protections": {
+        "pvp_disabled": true,
+        "monster_spawning": false,
+        "environmental_damage": false,
+        "theft_protection": true,
+        "griefing_protection": true
+    },
+    "services": {
+        "healing": {
+            "available": true,
+            "auto_heal": true,
+            "heal_rate": 10,
+            "mana_restoration": true
+        },
+        "banking": {
+            "available": true,
+            "vault_access": true,
+            "currency_exchange": true
+        },
+        "trading": {
+            "player_trading": true,
+            "npc_vendors": true,
+            "auction_access": true
+        },
+        "transportation": {
+            "teleportation_hub": true,
+            "mount_services": true,
+            "fast_travel": true
+        }
+    },
+    "facilities": {
+        "inn": {
+            "available": true,
+            "rest_bonus": 1.5,
+            "logout_safety": true
+        },
+        "market": {
+            "available": true,
+            "vendor_stalls": 10,
+            "trade_tax": 0.05
+        },
+        "guild_hall": {
+            "available": false,
+            "meeting_rooms": 0,
+            "guild_services": false
+        }
+    },
+    "entry_requirements": {
+        "level_requirement": 0,
+        "faction_requirement": null,
+        "entry_fee": 0,
+        "criminal_status": "allowed",
+        "equipment_restrictions": []
+    },
+    "rules": {
+        "no_combat": true,
+        "no_magic_damage": true,
+        "no_stealing": true,
+        "no_harassment": true,
+        "language_filter": true,
+        "afk_timeout": 3600
+    },
+    "enforcement": {
+        "automatic_enforcement": true,
+        "guard_npcs": true,
+        "violation_penalties": ["warning", "temporary_ban", "permanent_ban"],
+        "appeal_process": true
+    }
+}
