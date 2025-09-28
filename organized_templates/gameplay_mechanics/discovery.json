@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Discovery System",
+        "description": "Knowledge and exploration discovery system covering geographical, technological, magical, and archaeological findings. Drives exploration and research gameplay.",
+        "category": "gameplay_mechanics",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["discovery", "exploration", "research", "knowledge", "archaeology", "technology"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Archaeological site discoveries with ancient artifacts",
+            "New magical spell research and development",
+            "Geographical exploration revealing new territories",
+            "Technological breakthroughs improving crafting",
+            "Scientific discoveries advancing medical knowledge"
+        ],
+        "related_templates": ["research.json", "archaeology.json", "exploration.json", "technology.json"],
+        "database_collections": ["discoveries", "research_progress", "exploration_sites"],
+        "api_endpoints": ["/api/discovery/new", "/api/research/progress", "/api/exploration/sites"],
+        "balance_considerations": "Discoveries should require effort and investment. Knowledge should provide meaningful advantages. Exploration should be rewarded appropriately."
+    },
     "identity": {"$template": "$identity"},
     "discovery_type": {
         "discovery_category": {

@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Legal System",
+        "description": "Comprehensive legal framework with crime classification, punishment systems, law enforcement, judicial processes, and special laws for magical and religious matters.",
+        "category": "political_social",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["law", "legal", "crime", "punishment", "enforcement", "justice", "courts"],
+        "complexity": "high",
+        "usage_examples": [
+            "Player crime and punishment systems",
+            "Guild law enforcement and justice",
+            "Magical crime investigation and prosecution",
+            "Contract enforcement for player agreements",
+            "Legal profession gameplay with lawyers and judges"
+        ],
+        "related_templates": ["government.json", "diplomacy.json", "military.json", "magic_supernatural/"],
+        "database_collections": ["legal_cases", "crime_records", "law_enforcement"],
+        "api_endpoints": ["/api/law/crimes", "/api/law/enforcement", "/api/legal/cases"],
+        "balance_considerations": "Punishments should fit crimes appropriately. Law enforcement should be fair but effective. Legal processes should be engaging not tedious."
+    },
     "identity": {"$template": "$identity"},
     "legal_systems": {
         "legal_tradition": {

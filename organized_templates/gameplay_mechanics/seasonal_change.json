@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Seasonal Change System",
+        "description": "Dynamic seasonal transition system affecting weather, resources, activities, magic, and cultural practices. Creates cyclical gameplay patterns and environmental storytelling.",
+        "category": "gameplay_mechanics",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["seasons", "weather", "resources", "activities", "magic", "culture", "cycles"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Seasonal resource availability affecting crafting",
+            "Weather-dependent magical power fluctuations",
+            "Cultural festivals and seasonal celebrations",
+            "Agricultural cycles affecting food production",
+            "Seasonal migration patterns for NPCs and creatures"
+        ],
+        "related_templates": ["weather.json", "agriculture.json", "migration.json", "culture.json"],
+        "database_collections": ["seasonal_data", "weather_patterns", "resource_availability"],
+        "api_endpoints": ["/api/seasons/current", "/api/weather/forecast", "/api/resources/seasonal"],
+        "balance_considerations": "Seasonal effects should be meaningful but not punishing. Resource scarcity should encourage planning. Seasonal bonuses should create variety in gameplay."
+    },
     "identity": {"$template": "$identity"},
     "seasonal_transitions": {
         "current_season": {

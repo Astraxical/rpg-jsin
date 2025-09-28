@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Warfare System",
+        "description": "Large-scale conflict system managing war types, military operations, economic impacts, casualties, and diplomatic resolution. Core system for political and military gameplay with realistic warfare mechanics and consequences.",
+        "category": "gameplay_mechanics",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["war", "conflict", "military", "battles", "strategy", "politics", "diplomacy", "casualties"],
+        "complexity": "high",
+        "usage_examples": [
+            "Guild vs guild territorial warfare",
+            "Nation-scale conflicts with multiple factions",
+            "Economic warfare through trade disruption",
+            "Siege warfare with castle and city battles",
+            "Peace negotiations and treaty systems"
+        ],
+        "related_templates": ["government.json", "diplomacy.json", "military.json", "economy.json"],
+        "database_collections": ["active_wars", "battles", "casualties", "war_economy"],
+        "api_endpoints": ["/api/warfare/conflicts", "/api/warfare/battles", "/api/warfare/casualties", "/api/warfare/peace"],
+        "balance_considerations": "Wars should have meaningful consequences. Economic impact should be realistic. Casualties should affect population. Peace should be achievable through diplomacy."
+    },
     "identity": {"$template": "$identity"},
     "conflict_parameters": {
         "war_type": {

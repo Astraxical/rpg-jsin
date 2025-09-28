@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Banking System",
+        "description": "Complete banking infrastructure with account types, lending services, currency exchange, investment products, and regulatory framework. Essential for realistic economic gameplay in MMORPGs with complex financial systems and player-driven economies.",
+        "category": "economy_trade",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["banking", "accounts", "loans", "currency", "finance", "economy", "regulation", "investment"],
+        "complexity": "high",
+        "usage_examples": [
+            "Player banking with savings and checking accounts",
+            "Business loans for guild halls and player shops",
+            "Currency exchange for international trade",
+            "Investment products for wealth management",
+            "Secure storage for valuable items and currency"
+        ],
+        "related_templates": ["currency.json", "market.json", "trade_route.json", "tax.json"],
+        "database_collections": ["bank_accounts", "loans", "transactions", "exchange_rates"],
+        "api_endpoints": ["/api/banking/accounts", "/api/banking/loans", "/api/banking/exchange", "/api/banking/investments"],
+        "balance_considerations": "Interest rates should encourage saving but not break economy. Loan requirements should prevent exploitation. Exchange rates should reflect market conditions."
+    },
     "identity": {"$template": "$identity"},
     "banking_services": {
         "account_types": {

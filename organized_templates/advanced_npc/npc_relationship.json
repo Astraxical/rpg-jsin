@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "NPC Relationship System",
+        "description": "Comprehensive relationship management system for NPCs covering relationship types, social connections, trust systems, and communication patterns. Creates realistic social dynamics and interactions.",
+        "category": "advanced_npc",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["npc", "relationships", "social", "trust", "communication", "dynamics", "interaction"],
+        "complexity": "high",
+        "usage_examples": [
+            "Dynamic NPC relationships affecting quest availability",
+            "Family and romantic relationships influencing NPC behavior",
+            "Trust-based trading and information sharing",
+            "Social network effects on NPC interactions",
+            "Relationship-driven storylines and character development"
+        ],
+        "related_templates": ["npc_goal.json", "npc_memory.json", "npc_personality.json", "social_guild.json"],
+        "database_collections": ["npc_relationships", "social_networks", "trust_levels"],
+        "api_endpoints": ["/api/npc/{id}/relationships", "/api/social/networks", "/api/trust/levels"],
+        "balance_considerations": "Relationships should develop naturally over time. Trust should be earned through consistent actions. Social dynamics should create interesting gameplay opportunities."
+    },
     "identity": {"$template": "$identity"},
     "relationship_dynamics": {
         "relationship_types": {

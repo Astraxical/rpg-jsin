@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Trade Route System",
+        "description": "Commercial trade route management system covering route establishment, security, profitability, and logistics. Essential for regional commerce and economic development.",
+        "category": "economy_trade",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["trade_routes", "commerce", "logistics", "security", "profitability", "transportation"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Merchant caravan routes between cities",
+            "Maritime trading routes with naval protection",
+            "Dangerous routes with higher profit margins",
+            "Trade route disruption during conflicts",
+            "Player-established trading companies and routes"
+        ],
+        "related_templates": ["market.json", "transportation/", "war.json", "government.json"],
+        "database_collections": ["trade_routes", "route_security", "trade_profits"],
+        "api_endpoints": ["/api/trade/routes", "/api/trade/security", "/api/trade/profits"],
+        "balance_considerations": "Route profitability should reflect risk and distance. Security should be manageable but not guaranteed. Route disruption should create dynamic opportunities."
+    },
     "identity": {"$template": "$identity"},
     "route_information": {
         "route_name": "unnamed_route",

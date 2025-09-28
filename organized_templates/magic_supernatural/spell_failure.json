@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Spell Failure System",
+        "description": "Comprehensive spell failure mechanics with different failure types, consequences, prevention methods, and recovery systems. Adds risk and realism to magical systems.",
+        "category": "magic_supernatural",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["spell_failure", "risk", "consequences", "prevention", "recovery", "magical_realism"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Spell fizzling under stress or fatigue",
+            "Wild magic surges from critical failures",
+            "Magical backlash damaging the caster",
+            "Component explosions in dangerous situations",
+            "Failure prevention through careful preparation"
+        ],
+        "related_templates": ["spell_school.json", "spell_metamagic.json", "mana_core.json", "spell_component.json"],
+        "database_collections": ["spell_failures", "failure_recovery", "magical_accidents"],
+        "api_endpoints": ["/api/spells/failure-check", "/api/magic/backlash", "/api/magic/recovery"],
+        "balance_considerations": "Failure rates should be meaningful but not frustrating. Consequences should scale with spell power. Prevention should be achievable through skill."
+    },
     "identity": {"$template": "$identity"},
     "failure_mechanics": {
         "base_failure_rate": 0.05,

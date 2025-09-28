@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Spell School System",
+        "description": "Comprehensive magical school classification system covering eight traditional arcane schools (evocation, abjuration, conjuration, divination, enchantment, illusion, necromancy, transmutation). Manages school mastery, bonuses, relationships, and magical philosophy. Core system for any magic-based MMORPG.",
+        "category": "magic_supernatural",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["magic", "spells", "schools", "arcane", "mastery", "specialization", "philosophy"],
+        "complexity": "high",
+        "usage_examples": [
+            "Wizard specialization systems with school focus",
+            "Spell effectiveness based on school mastery",
+            "Opposing school penalties and synergies",
+            "Magical education and training progression",
+            "School-based magical items and artifacts"
+        ],
+        "related_templates": ["spell_component.json", "spell_metamagic.json", "ritual.json", "summoning.json"],
+        "database_collections": ["character_spell_schools", "spell_mastery", "magical_training"],
+        "api_endpoints": ["/api/character/{id}/magic/schools", "/api/spells/by-school", "/api/magic/training"],
+        "balance_considerations": "School specialization should provide meaningful bonuses but also limitations. Opposing schools should have real penalties. Mastery should require significant time investment."
+    },
     "identity": {"$template": "$identity"},
     "magic_school_classifications": {
         "primary_school": {

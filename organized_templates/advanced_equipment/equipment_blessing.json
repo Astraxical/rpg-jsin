@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Equipment Blessing System",
+        "description": "Divine and spiritual blessing system for equipment covering blessing types, sources, effects, and maintenance. Provides positive enhancements through religious or spiritual means.",
+        "category": "advanced_equipment",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["blessing", "equipment", "divine", "spiritual", "enhancement", "positive_effects"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Priest-blessed weapons effective against undead",
+            "Divine armor providing protection from evil",
+            "Temporary blessings for dangerous quests",
+            "Blessing ceremonies and religious rituals",
+            "Faith-based equipment enhancement systems"
+        ],
+        "related_templates": ["equipment_curse.json", "ritual.json", "religion.json", "divine_magic.json"],
+        "database_collections": ["blessed_equipment", "blessing_effects", "divine_sources"],
+        "api_endpoints": ["/api/equipment/blessings", "/api/blessing/apply", "/api/divine/sources"],
+        "balance_considerations": "Blessings should require appropriate religious standing. Effects should be meaningful but not overpowered. Maintenance should involve continued faith or service."
+    },
     "identity": {"$template": "$identity"},
     "blessing_properties": {
         "is_blessed": false,

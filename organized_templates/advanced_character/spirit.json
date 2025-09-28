@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Spirit System",
+        "description": "Spiritual power and enlightenment system focusing on meditation, spiritual guides, and transcendental abilities. Manages spiritual energy, meditation practices, enlightenment progression, and connections with spiritual entities. Perfect for games with Eastern philosophy influences or spiritual advancement mechanics.",
+        "category": "advanced_character",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["spirit", "meditation", "enlightenment", "guides", "transcendence", "wisdom", "astral"],
+        "complexity": "high",
+        "usage_examples": [
+            "Meditation-based character progression systems",
+            "Spirit guide companions and communication",
+            "Enlightenment levels affecting magical abilities",
+            "Astral projection and out-of-body experiences",
+            "Spiritual alignment affecting spell effectiveness"
+        ],
+        "related_templates": ["soul.json", "chakra.json", "ki.json", "meridian.json"],
+        "database_collections": ["character_spirits", "spirit_guides", "meditation_sessions"],
+        "api_endpoints": ["/api/character/{id}/spirit", "/api/spirit/guides", "/api/meditation"],
+        "balance_considerations": "Spiritual power should grow slowly through consistent practice. Spirit guides provide knowledge but shouldn't solve all problems. Enlightenment stages should unlock meaningful abilities."
+    },
     "identity": {"$template": "$identity"},
     "spiritual_power": {
         "current": 100,

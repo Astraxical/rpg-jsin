@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Physical Constitution System",
+        "description": "Advanced physical resilience and body tempering system managing constitution types, resistances, adaptation abilities, and evolutionary potential. Core system for survival and endurance mechanics.",
+        "category": "advanced_character",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["constitution", "resilience", "resistance", "adaptation", "evolution", "physical", "endurance"],
+        "complexity": "high",
+        "usage_examples": [
+            "Environmental adaptation for extreme climates",
+            "Disease and poison resistance systems",
+            "Physical damage reduction mechanics",
+            "Body tempering through training",
+            "Constitutional evolution through challenges"
+        ],
+        "related_templates": ["ki.json", "bloodline.json", "meridian.json", "dantian.json"],
+        "database_collections": ["character_constitution", "resistances", "adaptations"],
+        "api_endpoints": ["/api/character/{id}/constitution", "/api/constitution/resistances", "/api/constitution/adaptation"],
+        "balance_considerations": "Resistances should be meaningful but not immunity. Adaptation should require exposure and time. Evolution should be rare and significant."
+    },
     "identity": {"$template": "$identity"},
     "physical_constitution": {
         "constitution_type": {

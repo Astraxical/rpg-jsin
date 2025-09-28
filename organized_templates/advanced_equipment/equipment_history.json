@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Equipment History System",
+        "description": "Equipment provenance and historical tracking system recording ownership, events, modifications, and legendary deeds. Creates rich backstories and value for equipment.",
+        "category": "advanced_equipment",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["history", "provenance", "ownership", "events", "legendary", "backstory"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Legendary weapons with famous previous owners",
+            "Equipment gaining power from historical events",
+            "Provenance affecting item value and authenticity",
+            "Historical research quests for ancient artifacts",
+            "Equipment stories influencing NPC reactions"
+        ],
+        "related_templates": ["equipment_evolution.json", "equipment_soul.json", "archaeology.json", "legend.json"],
+        "database_collections": ["equipment_history", "ownership_records", "legendary_events"],
+        "api_endpoints": ["/api/equipment/history", "/api/equipment/provenance", "/api/legendary/events"],
+        "balance_considerations": "Historical significance should affect item power and value. Provenance should be verifiable. Legendary status should be earned through actual deeds."
+    },
     "identity": {"$template": "$identity"},
     "creation_details": {
         "creation_date": 0,

@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Meridian Energy Pathway System",
+        "description": "Traditional acupuncture meridian system with 12 primary and 8 extraordinary meridians. Manages energy flow, blockages, cultivation methods, and acupuncture point activation for healing and martial arts.",
+        "category": "advanced_character",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["meridian", "acupuncture", "energy_pathways", "blockages", "cultivation", "healing"],
+        "complexity": "high",
+        "usage_examples": [
+            "Acupuncture healing and treatment systems",
+            "Martial arts energy flow enhancement",
+            "Meridian blockage causing debuffs",
+            "Cultivation through meridian opening",
+            "Energy redirection combat techniques"
+        ],
+        "related_templates": ["ki.json", "dantian.json", "chakra.json", "constitution.json"],
+        "database_collections": ["character_meridians", "acupuncture_points", "energy_flow"],
+        "api_endpoints": ["/api/character/{id}/meridians", "/api/meridian/cultivation", "/api/acupuncture/points"],
+        "balance_considerations": "Meridian opening should require dedicated training. Blockages should have meaningful impact. Energy flow should affect combat and abilities."
+    },
     "identity": {"$template": "$identity"},
     "energy_pathways": {
         "primary_meridians": {

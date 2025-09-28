@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Supply and Demand System",
+        "description": "Economic supply and demand mechanics managing resource availability, consumption patterns, price fluctuations, and market equilibrium. Foundation for realistic economic simulation.",
+        "category": "economy_trade",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["supply", "demand", "economics", "pricing", "resources", "consumption", "equilibrium"],
+        "complexity": "high",
+        "usage_examples": [
+            "Resource scarcity driving up prices naturally",
+            "Overproduction causing market crashes",
+            "Seasonal demand affecting agricultural prices",
+            "War disrupting supply chains and availability",
+            "Player actions influencing market conditions"
+        ],
+        "related_templates": ["market.json", "commodity.json", "inflation.json", "seasonal_change.json"],
+        "database_collections": ["supply_levels", "demand_patterns", "price_history"],
+        "api_endpoints": ["/api/economy/supply", "/api/economy/demand", "/api/prices/trends"],
+        "balance_considerations": "Supply and demand should create realistic price movements. Extreme fluctuations should be rare. Player influence should be meaningful but not overwhelming."
+    },
     "identity": {"$template": "$identity"},
     "supply_levels": {
         "current_supply": {},

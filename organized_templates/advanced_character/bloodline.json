@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Bloodline Heritage System",
+        "description": "Hereditary power and ancestry system tracking bloodline origins, inherited abilities, awakening stages, and family history. Essential for games with racial abilities, inherited magic, or family-based storylines.",
+        "category": "advanced_character",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["bloodline", "heritage", "ancestry", "inheritance", "awakening", "family", "genetics"],
+        "complexity": "high",
+        "usage_examples": [
+            "Dragon bloodline with fire resistance and breath weapons",
+            "Noble bloodline with political advantages",
+            "Demonic heritage with dark magic abilities",
+            "Ancient bloodline awakening through quests",
+            "Bloodline conflicts and family rivalries"
+        ],
+        "related_templates": ["soul.json", "constitution.json", "aura.json", "government.json"],
+        "database_collections": ["character_bloodlines", "bloodline_abilities", "family_trees"],
+        "api_endpoints": ["/api/character/{id}/bloodline", "/api/bloodline/awakening", "/api/bloodline/ancestry"],
+        "balance_considerations": "Bloodline abilities should be meaningful but not overpowered. Awakening should require effort. Bloodline conflicts should create interesting gameplay dynamics."
+    },
     "identity": {"$template": "$identity"},
     "hereditary_powers": {
         "bloodline_name": {

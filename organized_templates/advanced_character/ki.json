@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Ki Life Force System",
+        "description": "Life force energy manipulation system covering ki cultivation, techniques, applications, and sensing abilities. Perfect for martial arts games with energy-based combat and enhancement mechanics.",
+        "category": "advanced_character",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["ki", "life_force", "cultivation", "techniques", "enhancement", "martial_arts", "energy"],
+        "complexity": "high",
+        "usage_examples": [
+            "Martial arts energy enhancement systems",
+            "Ki-based special attacks and techniques",
+            "Energy sensing and detection abilities",
+            "Physical enhancement through ki manipulation",
+            "Ki cultivation progression paths"
+        ],
+        "related_templates": ["meridian.json", "dantian.json", "chakra.json", "constitution.json"],
+        "database_collections": ["character_ki", "ki_techniques", "ki_cultivation"],
+        "api_endpoints": ["/api/character/{id}/ki", "/api/ki/techniques", "/api/ki/cultivation"],
+        "balance_considerations": "Ki techniques should require training and practice. Energy costs should prevent spam. Cultivation should be time-intensive but rewarding."
+    },
     "identity": {"$template": "$identity"},
     "life_force_energy": {
         "current_ki": 100,

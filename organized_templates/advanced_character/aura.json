@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Aura System",
+        "description": "Visible energy field system managing aura colors, effects, reading abilities, and resonance with other auras. Supports character personality visualization, magical detection, and social interaction mechanics through energy field manifestation.",
+        "category": "advanced_character",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["aura", "energy_field", "colors", "visibility", "resonance", "social", "detection", "personality"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Character mood visualization through aura colors",
+            "Magical detection abilities based on aura reading",
+            "Social interaction bonuses from compatible auras",
+            "Stealth mechanics affected by aura visibility",
+            "Aura-based magical defenses and protections"
+        ],
+        "related_templates": ["soul.json", "spirit.json", "mana_core.json", "chakra.json"],
+        "database_collections": ["character_auras", "aura_effects", "aura_interactions"],
+        "api_endpoints": ["/api/character/{id}/aura", "/api/aura/reading", "/api/aura/resonance"],
+        "balance_considerations": "Aura visibility should have both benefits and drawbacks. Aura reading abilities should require skill investment. Resonance effects should be meaningful but not overpowered."
+    },
     "identity": {"$template": "$identity"},
     "visible_energy_field": {
         "visibility": false,

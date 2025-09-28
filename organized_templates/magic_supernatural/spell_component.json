@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Spell Component System",
+        "description": "Comprehensive spell component management covering verbal, somatic, and material requirements. Includes substitution methods, enhancement options, and acquisition mechanics for realistic spellcasting.",
+        "category": "magic_supernatural",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["spell", "components", "verbal", "somatic", "material", "substitution", "enhancement"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Spell component gathering and preparation",
+            "Silent casting through component substitution",
+            "Enhanced spells using superior components",
+            "Component scarcity affecting spell availability",
+            "Magical focus items replacing material components"
+        ],
+        "related_templates": ["spell_school.json", "spell_metamagic.json", "ritual.json", "crafting.json"],
+        "database_collections": ["spell_components", "component_substitutes", "component_market"],
+        "api_endpoints": ["/api/spells/components", "/api/components/substitution", "/api/components/market"],
+        "balance_considerations": "Component costs should scale with spell power. Substitutions should have trade-offs. Rare components should enable powerful effects."
+    },
     "identity": {"$template": "$identity"},
     "component_requirements": {
         "verbal_components": {

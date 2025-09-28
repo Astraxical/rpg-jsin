@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Equipment Curse System",
+        "description": "Cursed equipment mechanics covering curse types, effects, removal methods, and curse progression. Adds risk and complexity to powerful magical items.",
+        "category": "advanced_equipment",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["curse", "equipment", "negative_effects", "removal", "risk", "magical_items"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Powerful weapons with drawbacks and curses",
+            "Cursed armor that cannot be removed easily",
+            "Progressive curses that worsen over time",
+            "Curse removal quests and cleansing rituals",
+            "Risk vs reward decisions for cursed items"
+        ],
+        "related_templates": ["equipment_blessing.json", "equipment_resonance.json", "ritual.json", "spell_failure.json"],
+        "database_collections": ["cursed_equipment", "curse_effects", "removal_methods"],
+        "api_endpoints": ["/api/equipment/curses", "/api/curse/removal", "/api/curse/effects"],
+        "balance_considerations": "Curses should provide meaningful drawbacks to powerful items. Removal should be challenging but achievable. Progressive curses should create urgency."
+    },
     "identity": {"$template": "$identity"},
     "curse_properties": {
         "is_cursed": false,

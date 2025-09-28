@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Diplomatic Relations System",
+        "description": "International diplomacy system managing relationships, treaties, negotiations, intelligence operations, and crisis management between nations and factions. Essential for political gameplay and complex faction interactions.",
+        "category": "political_social",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["diplomacy", "relations", "treaties", "negotiations", "intelligence", "international", "politics", "factions"],
+        "complexity": "high",
+        "usage_examples": [
+            "Guild alliance negotiations and treaties",
+            "Trade agreement establishment between regions",
+            "Espionage and intelligence gathering operations",
+            "Crisis management during faction conflicts",
+            "International organization membership and leadership"
+        ],
+        "related_templates": ["government.json", "law.json", "war.json", "trade_route.json"],
+        "database_collections": ["diplomatic_relations", "treaties", "negotiations", "intelligence_ops"],
+        "api_endpoints": ["/api/diplomacy/relations", "/api/diplomacy/treaties", "/api/diplomacy/negotiations", "/api/diplomacy/intelligence"],
+        "balance_considerations": "Diplomatic actions should have meaningful consequences. Treaties should provide real benefits and obligations. Intelligence operations should involve risk vs reward."
+    },
     "identity": {"$template": "$identity"},
     "diplomatic_relations": {
         "diplomatic_status": {

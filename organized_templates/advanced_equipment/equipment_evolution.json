@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Equipment Evolution System",
+        "description": "Dynamic equipment growth and transformation system allowing items to evolve through use, enhancement, and special conditions. Creates long-term equipment progression and attachment.",
+        "category": "advanced_equipment",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["equipment", "evolution", "growth", "transformation", "progression", "enhancement"],
+        "complexity": "high",
+        "usage_examples": [
+            "Weapons growing stronger through combat experience",
+            "Armor adapting to environmental challenges",
+            "Magical items evolving based on user's abilities",
+            "Equipment transformation through special materials",
+            "Legendary equipment with multiple evolution paths"
+        ],
+        "related_templates": ["equipment_resonance.json", "crafting.json", "weapon_mastery.json", "enchantment.json"],
+        "database_collections": ["equipment_evolution", "evolution_paths", "transformation_history"],
+        "api_endpoints": ["/api/equipment/evolution", "/api/equipment/transform", "/api/evolution/paths"],
+        "balance_considerations": "Evolution should require meaningful investment. Transformation should have costs and risks. Multiple paths should offer different benefits."
+    },
     "identity": {"$template": "$identity"},
     "equipment_growth": {
         "evolution_stage": 1,

@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Equipment Soul System",
+        "description": "Sentient equipment system with consciousness, personality, communication abilities, and growth potential. Creates deep bonds between players and their equipment.",
+        "category": "advanced_equipment",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["soul", "sentient", "consciousness", "personality", "communication", "growth"],
+        "complexity": "high",
+        "usage_examples": [
+            "Talking weapons with distinct personalities",
+            "Equipment that grows stronger through bonding",
+            "Sentient armor providing advice and warnings",
+            "Soul-bound items that cannot be stolen",
+            "Equipment with memories and experiences"
+        ],
+        "related_templates": ["soul.json", "weapon_mastery.json", "equipment_evolution.json", "spirit.json"],
+        "database_collections": ["sentient_equipment", "equipment_personalities", "soul_bonds"],
+        "api_endpoints": ["/api/equipment/soul", "/api/equipment/communication", "/api/soul/bonding"],
+        "balance_considerations": "Sentient equipment should provide unique benefits. Personality conflicts should create interesting dynamics. Soul bonding should be meaningful and rare."
+    },
     "identity": {"$template": "$identity"},
     "sentient_equipment": {
         "has_soul": false,

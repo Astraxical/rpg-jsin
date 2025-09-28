@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Equipment Resonance System",
+        "description": "Advanced equipment synergy system managing compatibility between items, resonance effects, and harmonic bonuses. Creates meaningful equipment combinations and encourages strategic gear selection through synergy mechanics.",
+        "category": "advanced_equipment",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["equipment", "resonance", "synergy", "compatibility", "harmony", "bonuses", "combinations"],
+        "complexity": "high",
+        "usage_examples": [
+            "Set bonuses for matching equipment pieces",
+            "Elemental resonance between fire-themed items",
+            "Crafted item synergies from same artisan",
+            "Legendary equipment combinations with unique effects",
+            "Material harmony bonuses for similar item types"
+        ],
+        "related_templates": ["equipment_evolution.json", "equipment_curse.json", "equipment_blessing.json", "crafting.json"],
+        "database_collections": ["equipment_resonance", "synergy_bonuses", "compatibility_matrix"],
+        "api_endpoints": ["/api/equipment/resonance", "/api/equipment/synergy", "/api/equipment/compatibility"],
+        "balance_considerations": "Resonance bonuses should encourage diverse builds without making individual items worthless. Synergy effects should be meaningful but not mandatory for viability."
+    },
     "identity": {"$template": "$identity"},
     "equipment_synergy": {
         "resonance_level": 0,

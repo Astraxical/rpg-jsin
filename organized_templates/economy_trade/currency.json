@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Currency System",
+        "description": "Comprehensive monetary system covering currency types, denominations, exchange rates, security measures, and economic indicators. Foundation for all economic interactions.",
+        "category": "economy_trade",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["currency", "money", "exchange", "denominations", "security", "economics", "trade"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Multi-currency trading between regions",
+            "Currency exchange for international commerce",
+            "Anti-counterfeiting measures for game security",
+            "Economic indicators for server health monitoring",
+            "Special currencies for magical or ceremonial use"
+        ],
+        "related_templates": ["banking.json", "market.json", "trade_route.json", "tax.json"],
+        "database_collections": ["currencies", "exchange_rates", "monetary_policy"],
+        "api_endpoints": ["/api/currency/exchange", "/api/currency/rates", "/api/currency/policy"],
+        "balance_considerations": "Exchange rates should reflect economic conditions. Currency security should prevent exploitation. Multiple currencies should have meaningful differences."
+    },
     "identity": {"$template": "$identity"},
     "currency_system": {
         "primary_currency": {

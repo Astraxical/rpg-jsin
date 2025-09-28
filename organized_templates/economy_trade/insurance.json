@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Insurance System",
+        "description": "Risk management and insurance system covering policy types, claims processing, risk assessment, and premium calculations. Provides financial protection for players and businesses.",
+        "category": "economy_trade",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["insurance", "risk_management", "policies", "claims", "premiums", "protection"],
+        "complexity": "high",
+        "usage_examples": [
+            "Caravan insurance for merchant expeditions",
+            "Property insurance for player-owned buildings",
+            "Life insurance for high-risk adventurers",
+            "Equipment insurance for valuable magical items",
+            "Business insurance for player-run enterprises"
+        ],
+        "related_templates": ["banking.json", "caravan.json", "property.json", "risk_assessment.json"],
+        "database_collections": ["insurance_policies", "claims_history", "risk_profiles"],
+        "api_endpoints": ["/api/insurance/policies", "/api/insurance/claims", "/api/risk/assessment"],
+        "balance_considerations": "Premiums should reflect actual risk levels. Claims should be processed fairly. Insurance should provide security without eliminating all risk."
+    },
     "identity": {"$template": "$identity"},
     "insurance_coverage": {
         "coverage_types": {

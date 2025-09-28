@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Dimensional System",
+        "description": "Reality manipulation and dimensional phenomena system covering dimensional travel, barriers, anomalies, and hazards. Manages the stability and interaction of different dimensional layers.",
+        "category": "world_building",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["dimensional", "reality", "barriers", "phenomena", "travel", "stability", "anomalies"],
+        "complexity": "high",
+        "usage_examples": [
+            "Dimensional storms affecting magical abilities",
+            "Reality tears creating dangerous anomalies",
+            "Dimensional anchors stabilizing unstable areas",
+            "Cross-dimensional entity encounters",
+            "Reality warping effects from dimensional instability"
+        ],
+        "related_templates": ["planar.json", "teleportation.json", "spell_failure.json", "magic_supernatural/"],
+        "database_collections": ["dimensional_phenomena", "reality_stability", "dimensional_entities"],
+        "api_endpoints": ["/api/dimensional/stability", "/api/reality/phenomena", "/api/dimensional/entities"],
+        "balance_considerations": "Dimensional effects should be rare but impactful. Reality instability should create interesting challenges. Dimensional travel should have meaningful costs and risks."
+    },
     "identity": {"$template": "$identity"},
     "dimensional_travel": {
         "travel_capability": false,

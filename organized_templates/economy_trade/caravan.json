@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Caravan System",
+        "description": "Mobile trading caravan system managing merchant expeditions, cargo transport, security escorts, and route logistics. Core system for overland commerce and adventure opportunities.",
+        "category": "economy_trade",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["caravan", "merchants", "transport", "security", "logistics", "overland_trade"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Player-led merchant caravans with hired guards",
+            "Caravan escort quests for protection services",
+            "Bandit attacks on valuable cargo shipments",
+            "Seasonal caravan routes following trade patterns",
+            "Caravan master profession with route planning"
+        ],
+        "related_templates": ["trade_route.json", "market.json", "transportation/", "security.json"],
+        "database_collections": ["caravans", "cargo_manifests", "escort_contracts"],
+        "api_endpoints": ["/api/caravans/active", "/api/caravan/cargo", "/api/escort/contracts"],
+        "balance_considerations": "Caravan profits should justify risks. Security costs should be meaningful. Route dangers should create escort opportunities."
+    },
     "identity": {"$template": "$identity"},
     "caravan_composition": {
         "caravan_size": "medium",

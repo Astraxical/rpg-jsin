@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Soul System",
+        "description": "Advanced soul energy and spiritual essence management system for characters. Handles soul purity, corruption, bonds with other entities, soul fragments, evolution stages, and afterlife preparation. Essential for games with deep spiritual mechanics, reincarnation systems, or soul-based magic.",
+        "category": "advanced_character",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["soul", "spiritual", "energy", "bonds", "evolution", "afterlife", "purity", "corruption"],
+        "complexity": "high",
+        "usage_examples": [
+            "Soul-based magic systems where spell power depends on soul purity",
+            "Reincarnation mechanics where soul fragments affect next life",
+            "Spiritual bonding with familiars, weapons, or other entities",
+            "Corruption systems where evil acts damage the soul",
+            "Soul evolution paths for transcendence gameplay"
+        ],
+        "related_templates": ["spirit.json", "chakra.json", "mana_core.json", "bloodline.json"],
+        "database_collections": ["character_souls", "soul_bonds", "soul_fragments"],
+        "api_endpoints": ["/api/character/{id}/soul", "/api/soul/bonds", "/api/soul/evolution"],
+        "balance_considerations": "Soul purity affects magical power but corruption can unlock dark abilities. Soul bonds provide benefits but create vulnerabilities. Evolution stages should require significant effort and time."
+    },
     "identity": {"$template": "$identity"},
     "soul_energy": {
         "$ref": "common_structures/energy_system.json",

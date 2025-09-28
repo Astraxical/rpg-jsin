@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Chakra Energy System",
+        "description": "Traditional seven-chakra energy center system with activation levels, blockages, and special abilities. Each chakra governs different aspects of character power and unlocks unique abilities when properly developed. Based on Hindu and Buddhist energy concepts adapted for gaming.",
+        "category": "advanced_character",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["chakra", "energy_centers", "kundalini", "activation", "blockages", "abilities", "eastern_mysticism"],
+        "complexity": "high",
+        "usage_examples": [
+            "Chakra-based magic systems with different schools per chakra",
+            "Character progression through chakra activation",
+            "Healing systems that clear chakra blockages",
+            "Kundalini awakening as ultimate character evolution",
+            "Chakra-specific abilities and powers"
+        ],
+        "related_templates": ["ki.json", "meridian.json", "spirit.json", "mana_core.json"],
+        "database_collections": ["character_chakras", "chakra_abilities", "energy_flow"],
+        "api_endpoints": ["/api/character/{id}/chakras", "/api/chakra/abilities", "/api/energy/flow"],
+        "balance_considerations": "Chakra activation should require dedicated training. Higher chakras should be harder to activate. Blockages should have meaningful gameplay impact. Kundalini awakening should be rare and powerful."
+    },
     "identity": {"$template": "$identity"},
     "energy_centers": {
         "root_chakra": {

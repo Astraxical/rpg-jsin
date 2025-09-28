@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Equipment Condition System",
+        "description": "Equipment durability and condition management system covering wear, damage, repair, and maintenance. Adds realism and resource management to equipment usage.",
+        "category": "advanced_equipment",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["condition", "durability", "wear", "repair", "maintenance", "degradation"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Weapon degradation from combat usage",
+            "Armor damage affecting protection values",
+            "Repair services and blacksmith professions",
+            "Maintenance costs for high-end equipment",
+            "Equipment failure in critical moments"
+        ],
+        "related_templates": ["crafting.json", "blacksmithing.json", "equipment_evolution.json", "economy.json"],
+        "database_collections": ["equipment_condition", "repair_history", "maintenance_schedules"],
+        "api_endpoints": ["/api/equipment/condition", "/api/equipment/repair", "/api/maintenance/schedule"],
+        "balance_considerations": "Degradation should be noticeable but not punishing. Repair costs should be reasonable. Equipment failure should be rare but impactful."
+    },
     "identity": {"$template": "$identity"},
     "wear_states": {
         "pristine": {

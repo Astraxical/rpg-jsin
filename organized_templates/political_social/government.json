@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Government System",
+        "description": "Political governance framework covering government types, power structures, branches of government, and administrative systems. Foundation for political gameplay and world building.",
+        "category": "political_social",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["government", "politics", "governance", "administration", "power", "structure"],
+        "complexity": "high",
+        "usage_examples": [
+            "Player-run city governments with elections",
+            "Guild-based political systems",
+            "Monarchical kingdoms with royal courts",
+            "Democratic republics with voting systems",
+            "Theocratic governments with religious leadership"
+        ],
+        "related_templates": ["law.json", "diplomacy.json", "military.json", "tax.json"],
+        "database_collections": ["governments", "political_positions", "administrative_divisions"],
+        "api_endpoints": ["/api/government/structure", "/api/politics/positions", "/api/administration"],
+        "balance_considerations": "Government systems should provide meaningful player agency. Power structures should create interesting political dynamics. Administrative efficiency should affect gameplay."
+    },
     "identity": {"$template": "$identity"},
     "political_systems": {
         "government_type": {

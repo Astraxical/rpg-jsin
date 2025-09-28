@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Spell Resistance System",
+        "description": "Comprehensive magical resistance framework covering resistance types, sources, development methods, and special resistances. Essential for balanced magical combat systems.",
+        "category": "advanced_combat",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["spell_resistance", "magic_defense", "resistance", "protection", "magical_combat"],
+        "complexity": "high",
+        "usage_examples": [
+            "Anti-mage builds with high spell resistance",
+            "Elemental resistance specialization",
+            "Adaptive resistance development through exposure",
+            "Magical item-based resistance bonuses",
+            "Planar adaptation affecting resistance types"
+        ],
+        "related_templates": ["spell_school.json", "constitution.json", "equipment_resonance.json", "planar.json"],
+        "database_collections": ["spell_resistance", "resistance_development", "magical_defenses"],
+        "api_endpoints": ["/api/character/{id}/spell-resistance", "/api/resistance/development", "/api/magic/defenses"],
+        "balance_considerations": "Resistance should counter magic without negating it completely. Development should require exposure and training. High resistance should have trade-offs."
+    },
     "identity": {"$template": "$identity"},
     "magical_resistance": {
         "base_resistance": 0,

@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "NPC Goal System",
+        "description": "Advanced goal-driven AI system for NPCs covering personal goals, motivations, goal pursuit strategies, and external influences. Creates dynamic, purposeful NPC behavior.",
+        "category": "advanced_npc",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["npc", "goals", "motivation", "ai", "behavior", "purpose", "planning"],
+        "complexity": "high",
+        "usage_examples": [
+            "NPCs pursuing personal ambitions affecting world events",
+            "Goal-driven quest generation and storylines",
+            "Conflicting NPC goals creating dynamic situations",
+            "Motivation-based NPC decision making",
+            "Long-term NPC character development arcs"
+        ],
+        "related_templates": ["npc_relationship.json", "npc_memory.json", "npc_personality.json", "government.json"],
+        "database_collections": ["npc_goals", "goal_progress", "motivations"],
+        "api_endpoints": ["/api/npc/{id}/goals", "/api/npc/motivations", "/api/goals/progress"],
+        "balance_considerations": "Goals should create interesting conflicts and opportunities. Motivation should drive realistic behavior. Goal achievement should have meaningful consequences."
+    },
     "identity": {"$template": "$identity"},
     "personal_goals": {
         "short_term_goals": [],

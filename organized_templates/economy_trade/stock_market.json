@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Stock Market System",
+        "description": "Advanced financial market system with stock trading, market indices, investment mechanisms, and economic indicators. Creates sophisticated player-driven financial gameplay.",
+        "category": "economy_trade",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["stock_market", "trading", "investment", "finance", "indices", "economics"],
+        "complexity": "high",
+        "usage_examples": [
+            "Player investment in guild and company stocks",
+            "Market speculation affecting virtual economy",
+            "Economic indicators driving investment decisions",
+            "Corporate ownership and dividend systems",
+            "Market manipulation prevention and regulation"
+        ],
+        "related_templates": ["banking.json", "currency.json", "government.json", "corporation.json"],
+        "database_collections": ["stock_listings", "market_data", "trading_history"],
+        "api_endpoints": ["/api/market/stocks", "/api/trading/execute", "/api/market/indices"],
+        "balance_considerations": "Market volatility should be realistic but not extreme. Investment returns should reward skill and research. Market manipulation should be detectable and punishable."
+    },
     "identity": {"$template": "$identity"},
     "market_structure": {
         "market_type": {

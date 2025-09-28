@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Weapon Mastery System",
+        "description": "Comprehensive weapon proficiency and mastery system covering weapon types, progression paths, combat techniques, and weapon bonding mechanics. Core system for combat specialization.",
+        "category": "advanced_combat",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["weapon", "mastery", "combat", "proficiency", "techniques", "bonding", "specialization"],
+        "complexity": "high",
+        "usage_examples": [
+            "Sword mastery progression with special techniques",
+            "Weapon bonding creating soul-bound equipment",
+            "Combat style specialization affecting abilities",
+            "Mastery achievements unlocking legendary techniques",
+            "Weapon-specific skill trees and progression paths"
+        ],
+        "related_templates": ["equipment_resonance.json", "martial_arts.json", "combat_techniques.json", "ki.json"],
+        "database_collections": ["weapon_mastery", "combat_techniques", "weapon_bonds"],
+        "api_endpoints": ["/api/character/{id}/weapon-mastery", "/api/combat/techniques", "/api/weapons/bonding"],
+        "balance_considerations": "Mastery should require significant practice. Weapon bonding should provide meaningful benefits. Specialization should create distinct playstyles."
+    },
     "identity": {"$template": "$identity"},
     "weapon_proficiencies": {
         "swords": {"$ref": "common_structures/mastery_level.json"},

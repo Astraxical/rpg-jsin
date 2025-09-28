@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Auction House System",
+        "description": "Player-driven auction and trading system with bidding mechanics, item categories, market dynamics, and regulatory framework. Central to player economy.",
+        "category": "gameplay_mechanics",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["auction", "trading", "bidding", "market", "economy", "player_driven"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Player-to-player item trading through auctions",
+            "Rare item price discovery through bidding",
+            "Guild fundraising through item auctions",
+            "Market manipulation prevention systems",
+            "Cross-server auction house networks"
+        ],
+        "related_templates": ["market.json", "currency.json", "banking.json", "trade_route.json"],
+        "database_collections": ["auction_listings", "bid_history", "market_analytics"],
+        "api_endpoints": ["/api/auction/listings", "/api/auction/bid", "/api/auction/history"],
+        "balance_considerations": "Auction fees should prevent spam. Bidding should be fair and transparent. Market manipulation should be detectable and preventable."
+    },
     "identity": {"$template": "$identity"},
     "auction_system": {
         "auction_type": {

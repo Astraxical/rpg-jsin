@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Commodity Trading System",
+        "description": "Resource and commodity trading system with market dynamics, seasonal patterns, quality standards, and supply chain management. Core for resource-based economies.",
+        "category": "economy_trade",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["commodity", "trading", "resources", "market", "seasonal", "quality", "supply_chain"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Seasonal crop trading with price fluctuations",
+            "Raw material supply chains for crafting",
+            "Quality grading affecting commodity prices",
+            "Regional specialization in specific commodities",
+            "Commodity futures and contract trading"
+        ],
+        "related_templates": ["market.json", "trade_route.json", "crafting.json", "seasonal_change.json"],
+        "database_collections": ["commodities", "market_prices", "trading_volumes"],
+        "api_endpoints": ["/api/commodity/prices", "/api/commodity/trade", "/api/market/volumes"],
+        "balance_considerations": "Price volatility should be realistic but not extreme. Quality differences should be meaningful. Supply and demand should drive prices naturally."
+    },
     "identity": {"$template": "$identity"},
     "raw_materials": {
         "agricultural_products": {

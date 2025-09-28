@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Economic Inflation System",
+        "description": "Economic inflation tracking and management system covering sector-specific inflation, causes, effects, and control mechanisms. Maintains economic balance over time.",
+        "category": "economy_trade",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["inflation", "economics", "price_changes", "monetary_policy", "economic_balance"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Gradual price increases affecting player purchasing power",
+            "Sector-specific inflation in magical services",
+            "Monetary policy adjustments to control inflation",
+            "Economic crisis management through inflation control",
+            "Long-term economic stability monitoring"
+        ],
+        "related_templates": ["currency.json", "banking.json", "market.json", "government.json"],
+        "database_collections": ["inflation_rates", "price_indices", "economic_indicators"],
+        "api_endpoints": ["/api/economy/inflation", "/api/prices/index", "/api/economy/indicators"],
+        "balance_considerations": "Inflation should be gradual and predictable. Sector variations should reflect game mechanics. Control mechanisms should be effective but not instant."
+    },
     "identity": {"$template": "$identity"},
     "inflation_metrics": {
         "current_inflation_rate": 0.02,

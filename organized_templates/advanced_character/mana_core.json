@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Mana Core System",
+        "description": "Advanced magical energy storage and management system with core types, purity levels, regeneration mechanics, and evolutionary stages. Central to any magic-heavy MMORPG design.",
+        "category": "advanced_character",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["mana", "core", "storage", "purity", "regeneration", "evolution", "magic"],
+        "complexity": "high",
+        "usage_examples": [
+            "Mage character progression through core evolution",
+            "Mana storage capacity and efficiency systems",
+            "Magical purity affecting spell power",
+            "Core protection and vulnerability mechanics",
+            "Mana regeneration rate modifications"
+        ],
+        "related_templates": ["spell_school.json", "chakra.json", "soul.json", "spell_metamagic.json"],
+        "database_collections": ["character_mana_cores", "core_evolution", "mana_channels"],
+        "api_endpoints": ["/api/character/{id}/mana-core", "/api/mana/regeneration", "/api/mana/evolution"],
+        "balance_considerations": "Mana capacity should scale with character progression. Core evolution should require significant investment. Purity should affect both power and vulnerability."
+    },
     "identity": {"$template": "$identity"},
     "mana_storage": {
         "core_capacity": 100,

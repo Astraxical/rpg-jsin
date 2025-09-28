@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Taxation System",
+        "description": "Comprehensive taxation framework covering tax types, collection methods, compliance systems, and revenue allocation. Essential for government finance and economic policy.",
+        "category": "economy_trade",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["taxation", "government", "revenue", "compliance", "policy", "collection"],
+        "complexity": "high",
+        "usage_examples": [
+            "Progressive income tax systems for players",
+            "Property taxes on player-owned buildings",
+            "Trade taxes on merchant transactions",
+            "Luxury taxes on expensive items",
+            "Tax evasion and enforcement mechanics"
+        ],
+        "related_templates": ["government.json", "currency.json", "banking.json", "law.json"],
+        "database_collections": ["tax_records", "tax_collection", "tax_compliance"],
+        "api_endpoints": ["/api/tax/calculate", "/api/tax/collect", "/api/tax/compliance"],
+        "balance_considerations": "Tax rates should encourage economic activity. Collection should be fair and transparent. Evasion should have meaningful consequences."
+    },
     "identity": {"$template": "$identity"},
     "taxation_systems": {
         "tax_structure": "progressive",

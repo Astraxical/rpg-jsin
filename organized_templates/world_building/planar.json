@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Planar System",
+        "description": "Comprehensive multiverse and planar travel system covering planes of existence, planar travel mechanics, environmental effects, and planar inhabitants. Essential for games with dimensional travel and multiverse concepts.",
+        "category": "world_building",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["planar", "multiverse", "dimensions", "travel", "planes", "reality", "cosmology"],
+        "complexity": "high",
+        "usage_examples": [
+            "Planar travel quests to elemental planes",
+            "Dimensional rifts creating invasion scenarios",
+            "Planar-specific magic and abilities",
+            "Cross-dimensional trade and diplomacy",
+            "Reality-warping effects in unstable planes"
+        ],
+        "related_templates": ["dimensional.json", "spell_school.json", "summoning.json", "teleportation.json"],
+        "database_collections": ["planes_of_existence", "planar_travel", "dimensional_rifts"],
+        "api_endpoints": ["/api/planar/travel", "/api/planes/effects", "/api/dimensional/rifts"],
+        "balance_considerations": "Planar travel should be challenging and costly. Planar effects should be significant but not overwhelming. Cross-planar interactions should create unique opportunities."
+    },
     "identity": {"$template": "$identity"},
     "planes_of_existence": {
         "material_plane": {

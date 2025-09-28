@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Metamagic Enhancement System",
+        "description": "Advanced spell modification system allowing casters to enhance spells with metamagic abilities like empowering, quickening, or extending. Includes mastery progression and combination mechanics.",
+        "category": "magic_supernatural",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["metamagic", "spell_enhancement", "modification", "mastery", "combinations", "advanced_magic"],
+        "complexity": "high",
+        "usage_examples": [
+            "Empowered fireballs for increased damage",
+            "Quickened healing spells for combat casting",
+            "Extended buffs for longer duration",
+            "Silent spells for stealth casting",
+            "Metamagic combinations for unique effects"
+        ],
+        "related_templates": ["spell_school.json", "spell_component.json", "mana_core.json", "spell_failure.json"],
+        "database_collections": ["character_metamagic", "metamagic_combinations", "spell_modifications"],
+        "api_endpoints": ["/api/character/{id}/metamagic", "/api/metamagic/combinations", "/api/spells/enhance"],
+        "balance_considerations": "Metamagic should increase mana costs significantly. Combinations should have diminishing returns. Mastery should require extensive practice."
+    },
     "identity": {"$template": "$identity"},
     "metamagic_abilities": {
         "known_metamagic": [],

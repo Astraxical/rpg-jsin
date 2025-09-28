@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Bridge Infrastructure System",
+        "description": "Comprehensive bridge and crossing infrastructure system covering construction, maintenance, traffic management, and strategic importance. Essential for transportation networks and territorial control.",
+        "category": "transportation",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["bridge", "infrastructure", "transportation", "construction", "maintenance", "strategic"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Strategic bridge control in territorial warfare",
+            "Trade route bottlenecks and toll collection",
+            "Engineering projects for bridge construction",
+            "Bridge maintenance affecting transportation efficiency",
+            "Defensive positions and siege warfare scenarios"
+        ],
+        "related_templates": ["trade_route.json", "construction.json", "war.json", "government.json"],
+        "database_collections": ["bridges", "infrastructure_maintenance", "transportation_networks"],
+        "api_endpoints": ["/api/infrastructure/bridges", "/api/transportation/networks", "/api/construction/projects"],
+        "balance_considerations": "Bridge construction should require significant resources. Strategic bridges should affect territorial control. Maintenance should be ongoing but manageable."
+    },
     "identity": {"$template": "$identity"},
     "bridge_structure": {
         "bridge_type": {

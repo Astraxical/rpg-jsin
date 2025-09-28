@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Market System",
+        "description": "Core marketplace system managing vendors, pricing, supply and demand, market dynamics, and trading mechanics. Foundation for all economic interactions and commerce.",
+        "category": "economy_trade",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["market", "trading", "vendors", "pricing", "supply_demand", "commerce"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Player vendor stalls in marketplace districts",
+            "Dynamic pricing based on supply and demand",
+            "Regional market specializations and trade",
+            "Market competition affecting vendor success",
+            "Economic events influencing market conditions"
+        ],
+        "related_templates": ["commodity.json", "currency.json", "trade_route.json", "auction_house.json"],
+        "database_collections": ["markets", "vendors", "market_prices"],
+        "api_endpoints": ["/api/market/vendors", "/api/market/prices", "/api/trading/execute"],
+        "balance_considerations": "Pricing should reflect realistic supply and demand. Market competition should be fair. Economic events should create opportunities not disasters."
+    },
     "identity": {"$template": "$identity"},
     "market_dynamics": {
         "supply_levels": {},

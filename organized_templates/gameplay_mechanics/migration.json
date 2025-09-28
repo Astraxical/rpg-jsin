@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Population Migration System",
+        "description": "Dynamic population movement system tracking migration causes, patterns, demographics, and impacts. Creates realistic population shifts and cultural exchange.",
+        "category": "gameplay_mechanics",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["migration", "population", "movement", "demographics", "cultural_exchange"],
+        "complexity": "medium",
+        "usage_examples": [
+            "Seasonal worker migration affecting regional economies",
+            "Refugee movements from war-torn areas",
+            "Economic migration to resource-rich regions",
+            "Cultural exchange through population movement",
+            "Migration-driven city growth and development"
+        ],
+        "related_templates": ["war.json", "plague.json", "economy.json", "government.json"],
+        "database_collections": ["migration_events", "population_movements", "demographic_changes"],
+        "api_endpoints": ["/api/migration/events", "/api/population/movement", "/api/demographics"],
+        "balance_considerations": "Migration should have realistic causes and effects. Population changes should impact local economies. Cultural integration should take time."
+    },
     "identity": {"$template": "$identity"},
     "population_movement": {
         "migration_type": {

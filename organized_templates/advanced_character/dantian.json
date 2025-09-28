@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Dantian Cultivation System",
+        "description": "Traditional Chinese cultivation system with three energy storage centers (lower, middle, upper dantian). Manages cultivation levels, energy circulation, and breakthrough progression for martial arts MMORPGs.",
+        "category": "advanced_character",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["dantian", "cultivation", "energy_storage", "martial_arts", "breakthrough", "circulation"],
+        "complexity": "high",
+        "usage_examples": [
+            "Cultivation realm progression systems",
+            "Energy storage and circulation mechanics",
+            "Breakthrough tribulations and challenges",
+            "Dantian fusion for advanced practitioners",
+            "Cultivation resource and technique management"
+        ],
+        "related_templates": ["ki.json", "meridian.json", "constitution.json", "spirit.json"],
+        "database_collections": ["character_dantian", "cultivation_levels", "breakthrough_records"],
+        "api_endpoints": ["/api/character/{id}/dantian", "/api/cultivation/levels", "/api/cultivation/breakthrough"],
+        "balance_considerations": "Cultivation should require significant time investment. Breakthroughs should be challenging but achievable. Higher stages should provide meaningful power increases."
+    },
     "identity": {"$template": "$identity"},
     "energy_storage_centers": {
         "lower_dantian": {

@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Magical Ritual System",
+        "description": "Complex ritual magic system with preparation phases, component requirements, participant roles, and environmental factors. Perfect for powerful, time-intensive magical workings.",
+        "category": "magic_supernatural",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["ritual", "ceremony", "preparation", "components", "participants", "powerful_magic"],
+        "complexity": "high",
+        "usage_examples": [
+            "Guild-wide summoning rituals for powerful entities",
+            "Seasonal ceremonies for magical enhancement",
+            "Healing rituals for serious injuries or curses",
+            "Protective ward creation for cities or strongholds",
+            "Divination rituals for important prophecies"
+        ],
+        "related_templates": ["spell_component.json", "summoning.json", "spell_school.json", "spell_failure.json"],
+        "database_collections": ["active_rituals", "ritual_knowledge", "ritual_participants"],
+        "api_endpoints": ["/api/rituals/active", "/api/rituals/knowledge", "/api/rituals/participate"],
+        "balance_considerations": "Rituals should require significant time and resources. Failure should have meaningful consequences. Group participation should provide benefits."
+    },
     "identity": {"$template": "$identity"},
     "ritual_complexity": {
         "complexity_level": {

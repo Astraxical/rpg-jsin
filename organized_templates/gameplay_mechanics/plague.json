@@ -1,4 +1,24 @@
 {
+    "_meta": {
+        "template_name": "Disease Outbreak System",
+        "description": "Comprehensive disease and plague system with transmission mechanics, societal impacts, treatment methods, and prevention measures. Adds realism and challenge to world events.",
+        "category": "gameplay_mechanics",
+        "version": "1.0.0",
+        "author": "MMORPG Template System",
+        "tags": ["plague", "disease", "outbreak", "transmission", "treatment", "prevention", "crisis"],
+        "complexity": "high",
+        "usage_examples": [
+            "Magical plague spreading through trade routes",
+            "Quarantine mechanics affecting city access",
+            "Healer profession importance during outbreaks",
+            "Economic disruption from disease spread",
+            "Research quests for cure development"
+        ],
+        "related_templates": ["migration.json", "trade_route.json", "government.json", "economy.json"],
+        "database_collections": ["disease_outbreaks", "infection_tracking", "treatment_progress"],
+        "api_endpoints": ["/api/plague/outbreaks", "/api/disease/spread", "/api/treatment/progress"],
+        "balance_considerations": "Disease spread should be realistic but not frustrating. Treatment should be achievable. Economic impact should be meaningful but recoverable."
+    },
     "identity": {"$template": "$identity"},
     "disease_outbreak": {
         "plague_type": {
