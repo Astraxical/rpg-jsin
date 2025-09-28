@@ -1,0 +1,170 @@
+{
+    "identity": {"$template": "$identity"},
+    "population_movement": {
+        "migration_type": {
+            "$options": ["seasonal", "permanent", "forced", "voluntary", "economic", "political", "environmental", "magical"],
+            "$default": "voluntary"
+        },
+        "migration_scale": {
+            "$options": ["individual", "family", "community", "mass_exodus", "entire_population"],
+            "$default": "family"
+        },
+        "migration_distance": {
+            "$options": ["local", "regional", "national", "international", "continental", "planar"],
+            "$default": "regional"
+        },
+        "migration_frequency": {
+            "$options": ["one_time", "annual", "seasonal", "irregular", "continuous"],
+            "$default": "irregular"
+        }
+    },
+    "migration_causes": {
+        "push_factors": {
+            "economic_hardship": 0,
+            "political_persecution": 0,
+            "religious_persecution": 0,
+            "environmental_disasters": 0,
+            "warfare": 0,
+            "resource_depletion": 0,
+            "magical_catastrophes": 0,
+            "disease_outbreaks": 0
+        },
+        "pull_factors": {
+            "economic_opportunities": 0,
+            "political_freedom": 0,
+            "religious_tolerance": 0,
+            "better_climate": 0,
+            "safety_security": 0,
+            "resource_abundance": 0,
+            "magical_advantages": 0,
+            "family_reunification": 0
+        }
+    },
+    "migration_patterns": {
+        "seasonal_migrations": {
+            "spring_migration": {
+                "destination": "unknown",
+                "population_percentage": 0,
+                "duration": 90,
+                "reasons": []
+            },
+            "summer_migration": {
+                "destination": "unknown",
+                "population_percentage": 0,
+                "duration": 90,
+                "reasons": []
+            },
+            "autumn_migration": {
+                "destination": "unknown",
+                "population_percentage": 0,
+                "duration": 90,
+                "reasons": []
+            },
+            "winter_migration": {
+                "destination": "unknown",
+                "population_percentage": 0,
+                "duration": 90,
+                "reasons": []
+            }
+        },
+        "trade_route_migrations": {
+            "merchant_following": 0.1,
+            "caravan_settlements": [],
+            "trading_post_growth": 0.05,
+            "commercial_opportunities": []
+        },
+        "resource_based_migrations": {
+            "mining_rushes": [],
+            "agricultural_expansion": 0.02,
+            "fishing_grounds": [],
+            "magical_resource_discovery": []
+        }
+    },
+    "migration_demographics": {
+        "age_distribution": {
+            "children": 0.3,
+            "adults": 0.6,
+            "elderly": 0.1
+        },
+        "skill_distribution": {
+            "unskilled_laborers": 0.4,
+            "skilled_craftsmen": 0.3,
+            "professionals": 0.2,
+            "nobility": 0.1
+        },
+        "wealth_distribution": {
+            "poor": 0.6,
+            "middle_class": 0.3,
+            "wealthy": 0.1
+        }
+    },
+    "migration_impact": {
+        "origin_effects": {
+            "population_decline": 0,
+            "economic_impact": 0,
+            "cultural_loss": 0,
+            "labor_shortage": 0,
+            "infrastructure_abandonment": 0
+        },
+        "destination_effects": {
+            "population_growth": 0,
+            "economic_stimulation": 0,
+            "cultural_enrichment": 0,
+            "resource_strain": 0,
+            "social_tension": 0
+        },
+        "route_effects": {
+            "trade_route_development": 0,
+            "infrastructure_improvement": 0,
+            "security_concerns": 0,
+            "cultural_exchange": 0,
+            "environmental_impact": 0
+        }
+    },
+    "migration_challenges": {
+        "travel_hazards": {
+            "bandit_attacks": 0.1,
+            "wild_animals": 0.05,
+            "weather_dangers": 0.2,
+            "disease_spread": 0.08,
+            "magical_threats": 0.03
+        },
+        "legal_barriers": {
+            "border_controls": false,
+            "immigration_quotas": false,
+            "documentation_requirements": [],
+            "settlement_restrictions": [],
+            "citizenship_barriers": []
+        },
+        "social_barriers": {
+            "language_differences": 0.3,
+            "cultural_conflicts": 0.2,
+            "religious_differences": 0.15,
+            "economic_competition": 0.25,
+            "discrimination": 0.1
+        }
+    },
+    "migration_support": {
+        "government_assistance": {
+            "relocation_aid": false,
+            "settlement_grants": 0,
+            "integration_programs": [],
+            "protection_services": false,
+            "documentation_assistance": false
+        },
+        "community_support": {
+            "ethnic_communities": [],
+            "religious_organizations": [],
+            "mutual_aid_societies": [],
+            "cultural_preservation": [],
+            "language_education": []
+        },
+        "economic_support": {
+            "job_placement": false,
+            "skill_training": [],
+            "business_loans": false,
+            "housing_assistance": false,
+            "emergency_relief": []
+        }
+    }
+}

@@ -1,0 +1,206 @@
+{
+    "identity": {"$template": "$identity"},
+    "auction_system": {
+        "auction_type": {
+            "$options": ["open_outcry", "sealed_bid", "dutch_auction", "english_auction", "magical_binding", "divine_witnessed"],
+            "$default": "english_auction"
+        },
+        "auction_frequency": {
+            "$options": ["daily", "weekly", "monthly", "seasonal", "special_events", "on_demand"],
+            "$default": "weekly"
+        },
+        "auction_duration": 24,
+        "minimum_bid_increment": 1,
+        "reserve_price_allowed": true
+    },
+    "auction_house_operations": {
+        "facility_details": {
+            "location": "market_district",
+            "capacity": 200,
+            "security_level": {
+                "$options": ["minimal", "basic", "standard", "high", "maximum", "magical"],
+                "$default": "standard"
+            },
+            "storage_capacity": 1000,
+            "display_quality": 70
+        },
+        "staff_structure": {
+            "auctioneers": 3,
+            "appraisers": 2,
+            "security_guards": 5,
+            "clerks": 4,
+            "magical_specialists": 1
+        },
+        "operating_hours": {
+            "viewing_hours": {"start": 8, "end": 18},
+            "auction_hours": {"start": 10, "end": 16},
+            "settlement_hours": {"start": 9, "end": 17},
+            "closed_days": ["religious_holidays"]
+        }
+    },
+    "item_categories": {
+        "accepted_items": {
+            "weapons": {
+                "minimum_value": 100,
+                "condition_requirements": "functional",
+                "authentication_required": true,
+                "commission_rate": 0.1
+            },
+            "armor": {
+                "minimum_value": 150,
+                "condition_requirements": "good",
+                "authentication_required": true,
+                "commission_rate": 0.1
+            },
+            "magical_items": {
+                "minimum_value": 500,
+                "condition_requirements": "stable",
+                "authentication_required": true,
+                "commission_rate": 0.15
+            },
+            "artwork": {
+                "minimum_value": 200,
+                "condition_requirements": "intact",
+                "authentication_required": true,
+                "commission_rate": 0.12
+            },
+            "rare_materials": {
+                "minimum_value": 50,
+                "condition_requirements": "pure",
+                "authentication_required": false,
+                "commission_rate": 0.08
+            }
+        },
+        "prohibited_items": [
+            "stolen_goods",
+            "cursed_items",
+            "illegal_weapons",
+            "forbidden_magic",
+            "counterfeit_items",
+            "dangerous_substances"
+        ]
+    },
+    "bidding_system": {
+        "bidder_registration": {
+            "registration_fee": 10,
+            "identity_verification": true,
+            "credit_check": false,
+            "deposit_required": 100,
+            "bidding_limits": {
+                "new_bidders": 1000,
+                "established_bidders": 10000,
+                "premium_bidders": 100000
+            }
+        },
+        "bidding_mechanics": {
+            "proxy_bidding": true,
+            "absentee_bidding": true,
+            "increment_enforcement": true,
+            "bid_retraction": false,
+            "shill_bidding_prevention": true
+        },
+        "payment_methods": {
+            "accepted_currencies": ["gold", "silver", "trade_tokens"],
+            "credit_terms": false,
+            "installment_plans": false,
+            "magical_payment": true,
+            "barter_system": false
+        }
+    },
+    "auction_services": {
+        "pre_auction_services": {
+            "item_appraisal": {
+                "appraisal_fee": 5,
+                "appraisal_accuracy": 0.9,
+                "magical_item_expertise": true,
+                "certification_provided": true
+            },
+            "item_authentication": {
+                "authentication_fee": 20,
+                "magical_verification": true,
+                "provenance_research": true,
+                "forgery_detection": 0.95
+            },
+            "marketing_services": {
+                "catalog_listing": true,
+                "special_promotion": 50,
+                "expert_description": 25,
+                "magical_demonstration": 100
+            }
+        },
+        "post_auction_services": {
+            "payment_processing": {
+                "processing_fee": 0.02,
+                "payment_verification": true,
+                "fraud_protection": 0.98,
+                "dispute_resolution": true
+            },
+            "item_delivery": {
+                "local_delivery": 5,
+                "regional_shipping": 25,
+                "international_shipping": 100,
+                "magical_transport": 200,
+                "insurance_available": true
+            }
+        }
+    },
+    "market_dynamics": {
+        "price_discovery": {
+            "market_efficiency": 0.8,
+            "price_transparency": 0.9,
+            "information_asymmetry": 0.2,
+            "market_manipulation": 0.05,
+            "price_volatility": 0.15
+        },
+        "market_participants": {
+            "collectors": 0.3,
+            "dealers": 0.2,
+            "adventurers": 0.25,
+            "nobles": 0.15,
+            "institutions": 0.1
+        },
+        "seasonal_trends": {
+            "spring": {"activity_level": 1.1, "price_trends": "stable"},
+            "summer": {"activity_level": 1.3, "price_trends": "increasing"},
+            "autumn": {"activity_level": 1.2, "price_trends": "peak"},
+            "winter": {"activity_level": 0.8, "price_trends": "declining"}
+        }
+    },
+    "regulatory_framework": {
+        "licensing_requirements": {
+            "auction_house_license": true,
+            "auctioneer_certification": true,
+            "magical_item_permit": true,
+            "tax_registration": true
+        },
+        "legal_compliance": {
+            "consumer_protection": true,
+            "anti_fraud_measures": true,
+            "tax_collection": true,
+            "record_keeping": 2555,
+            "dispute_arbitration": true
+        },
+        "oversight_bodies": {
+            "government_regulation": true,
+            "guild_oversight": true,
+            "magical_authority": true,
+            "trade_commission": false
+        }
+    },
+    "special_features": {
+        "magical_enhancements": {
+            "truth_detection": true,
+            "item_preservation": true,
+            "security_wards": true,
+            "communication_spells": false,
+            "teleportation_access": false
+        },
+        "exclusive_services": {
+            "private_auctions": true,
+            "estate_sales": true,
+            "bulk_liquidation": true,
+            "consignment_sales": true,
+            "appraisal_services": true
+        }
+    }
+}

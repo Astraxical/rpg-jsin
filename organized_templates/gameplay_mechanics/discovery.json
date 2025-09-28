@@ -1,0 +1,179 @@
+{
+    "identity": {"$template": "$identity"},
+    "discovery_type": {
+        "discovery_category": {
+            "$options": ["geographical", "technological", "magical", "archaeological", "scientific", "cultural", "resource", "species", "planar", "divine"],
+            "$default": "geographical"
+        },
+        "discovery_scale": {
+            "$options": ["minor", "significant", "major", "revolutionary", "world_changing"],
+            "$default": "minor"
+        },
+        "discovery_rarity": {
+            "$options": ["common", "uncommon", "rare", "very_rare", "legendary", "unique"],
+            "$default": "uncommon"
+        }
+    },
+    "discovery_process": {
+        "discovery_method": {
+            "$options": ["accidental", "systematic_search", "research", "exploration", "divine_revelation", "magical_divination", "ancient_knowledge"],
+            "$default": "accidental"
+        },
+        "discoverer_type": {
+            "$options": ["individual_explorer", "research_team", "military_expedition", "merchant_caravan", "religious_pilgrimage", "magical_investigation"],
+            "$default": "individual_explorer"
+        },
+        "discovery_location": {
+            "$options": ["known_territory", "unexplored_wilderness", "underground", "underwater", "aerial", "planar", "dimensional_pocket"],
+            "$default": "unexplored_wilderness"
+        },
+        "discovery_circumstances": [],
+        "verification_required": true
+    },
+    "geographical_discoveries": {
+        "new_territories": {
+            "continents": [],
+            "islands": [],
+            "mountain_ranges": [],
+            "river_systems": [],
+            "underground_caverns": []
+        },
+        "natural_phenomena": {
+            "unique_ecosystems": [],
+            "magical_anomalies": [],
+            "weather_patterns": [],
+            "geological_formations": [],
+            "astronomical_objects": []
+        },
+        "strategic_locations": {
+            "natural_harbors": [],
+            "mountain_passes": [],
+            "river_crossings": [],
+            "defensive_positions": [],
+            "resource_deposits": []
+        }
+    },
+    "technological_discoveries": {
+        "inventions": {
+            "mechanical_devices": [],
+            "alchemical_processes": [],
+            "metallurgical_advances": [],
+            "agricultural_techniques": [],
+            "construction_methods": []
+        },
+        "knowledge_advances": {
+            "mathematical_concepts": [],
+            "scientific_principles": [],
+            "engineering_solutions": [],
+            "medical_procedures": [],
+            "magical_theories": []
+        }
+    },
+    "magical_discoveries": {
+        "new_spells": {
+            "spell_schools": [],
+            "spell_levels": [],
+            "unique_effects": [],
+            "casting_methods": [],
+            "component_requirements": []
+        },
+        "magical_phenomena": {
+            "ley_line_networks": [],
+            "magical_creatures": [],
+            "planar_connections": [],
+            "temporal_anomalies": [],
+            "reality_distortions": []
+        },
+        "magical_items": {
+            "artifacts": [],
+            "enchanted_materials": [],
+            "magical_weapons": [],
+            "protective_items": [],
+            "utility_items": []
+        }
+    },
+    "archaeological_discoveries": {
+        "ancient_civilizations": {
+            "lost_cities": [],
+            "burial_sites": [],
+            "temple_complexes": [],
+            "fortifications": [],
+            "cultural_artifacts": []
+        },
+        "historical_knowledge": {
+            "written_records": [],
+            "artistic_works": [],
+            "technological_remnants": [],
+            "magical_knowledge": [],
+            "genealogical_information": []
+        }
+    },
+    "discovery_impact": {
+        "immediate_effects": {
+            "economic_opportunities": [],
+            "strategic_advantages": [],
+            "knowledge_advancement": [],
+            "cultural_enrichment": [],
+            "political_implications": []
+        },
+        "long_term_consequences": {
+            "societal_changes": [],
+            "technological_progress": [],
+            "magical_advancement": [],
+            "geopolitical_shifts": [],
+            "cultural_evolution": []
+        },
+        "unintended_consequences": {
+            "environmental_impact": [],
+            "social_disruption": [],
+            "economic_displacement": [],
+            "political_instability": [],
+            "magical_contamination": []
+        }
+    },
+    "discovery_dissemination": {
+        "information_sharing": {
+            "publication_method": {
+                "$options": ["public_announcement", "scholarly_publication", "government_report", "guild_notification", "secret_classification"],
+                "$default": "public_announcement"
+            },
+            "access_restrictions": [],
+            "verification_process": [],
+            "peer_review": false,
+            "information_control": 0.2
+        },
+        "knowledge_preservation": {
+            "documentation_quality": {
+                "$options": ["poor", "adequate", "good", "excellent", "comprehensive"],
+                "$default": "adequate"
+            },
+            "storage_methods": [],
+            "backup_copies": 1,
+            "knowledge_security": 0.7,
+            "preservation_duration": 365
+        }
+    },
+    "discovery_exploitation": {
+        "commercial_development": {
+            "resource_extraction": [],
+            "trade_route_establishment": [],
+            "settlement_development": [],
+            "industrial_applications": [],
+            "tourism_potential": []
+        },
+        "military_applications": {
+            "strategic_value": 0,
+            "defensive_advantages": [],
+            "offensive_capabilities": [],
+            "intelligence_value": 0,
+            "tactical_implications": []
+        },
+        "research_applications": {
+            "further_research": [],
+            "experimental_opportunities": [],
+            "theoretical_implications": [],
+            "practical_applications": [],
+            "innovation_potential": []
+        }
+    }
+}

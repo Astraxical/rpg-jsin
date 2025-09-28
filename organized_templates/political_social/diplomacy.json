@@ -1,0 +1,161 @@
+{
+    "identity": {"$template": "$identity"},
+    "diplomatic_relations": {
+        "diplomatic_status": {
+            "$options": ["allied", "friendly", "neutral", "tense", "hostile", "at_war", "unknown"],
+            "$default": "neutral"
+        },
+        "relationship_history": [],
+        "current_agreements": [],
+        "ongoing_negotiations": [],
+        "diplomatic_incidents": []
+    },
+    "diplomatic_corps": {
+        "ambassadors": {
+            "appointed_ambassadors": [],
+            "ambassador_qualifications": {
+                "$options": ["noble_birth", "diplomatic_experience", "military_service", "scholarly_background", "merchant_experience", "magical_ability"],
+                "$default": "noble_birth"
+            },
+            "diplomatic_immunity": true,
+            "embassy_locations": [],
+            "staff_size": 10
+        },
+        "diplomatic_protocol": {
+            "formal_ceremonies": true,
+            "gift_exchange": true,
+            "protocol_strictness": {
+                "$options": ["very_strict", "strict", "moderate", "relaxed", "informal"],
+                "$default": "strict"
+            },
+            "language_requirements": [],
+            "cultural_sensitivity": 70
+        }
+    },
+    "treaty_system": {
+        "active_treaties": {
+            "trade_agreements": [],
+            "military_alliances": [],
+            "non_aggression_pacts": [],
+            "mutual_defense_treaties": [],
+            "cultural_exchanges": []
+        },
+        "treaty_negotiation": {
+            "negotiation_style": {
+                "$options": ["aggressive", "assertive", "cooperative", "accommodating", "compromising"],
+                "$default": "cooperative"
+            },
+            "negotiation_duration": 90,
+            "ratification_process": {
+                "$options": ["royal_decree", "council_approval", "popular_vote", "divine_blessing", "magical_binding"],
+                "$default": "royal_decree"
+            },
+            "treaty_enforcement": {
+                "$options": ["honor_system", "economic_sanctions", "military_pressure", "magical_binding", "divine_oath"],
+                "$default": "honor_system"
+            }
+        },
+        "treaty_violations": {
+            "violation_consequences": {
+                "$options": ["diplomatic_protest", "economic_sanctions", "military_action", "treaty_termination", "international_arbitration"],
+                "$default": "diplomatic_protest"
+            },
+            "dispute_resolution": {
+                "$options": ["bilateral_negotiation", "third_party_mediation", "international_court", "divine_judgment", "trial_by_combat"],
+                "$default": "bilateral_negotiation"
+            }
+        }
+    },
+    "intelligence_operations": {
+        "espionage_capabilities": {
+            "spy_networks": [],
+            "intelligence_gathering": {
+                "$options": ["none", "basic", "moderate", "advanced", "extensive"],
+                "$default": "basic"
+            },
+            "counterintelligence": {
+                "$options": ["none", "basic", "moderate", "advanced", "extensive"],
+                "$default": "basic"
+            },
+            "magical_surveillance": false,
+            "information_security": 60
+        },
+        "covert_operations": {
+            "sabotage_capability": false,
+            "assassination_capability": false,
+            "propaganda_operations": false,
+            "economic_warfare": false,
+            "magical_operations": false
+        }
+    },
+    "international_organizations": {
+        "membership": {
+            "trade_leagues": [],
+            "military_alliances": [],
+            "cultural_organizations": [],
+            "religious_councils": [],
+            "magical_consortiums": []
+        },
+        "leadership_roles": {
+            "organization_leadership": [],
+            "committee_memberships": [],
+            "special_positions": [],
+            "influence_level": {
+                "$options": ["none", "minimal", "moderate", "significant", "dominant"],
+                "$default": "minimal"
+            }
+        }
+    },
+    "diplomatic_tools": {
+        "economic_diplomacy": {
+            "trade_incentives": [],
+            "economic_sanctions": [],
+            "development_aid": [],
+            "investment_agreements": [],
+            "resource_sharing": []
+        },
+        "cultural_diplomacy": {
+            "cultural_exchanges": [],
+            "educational_programs": [],
+            "artistic_collaborations": [],
+            "language_promotion": [],
+            "religious_dialogue": []
+        },
+        "military_diplomacy": {
+            "joint_exercises": [],
+            "military_advisors": [],
+            "weapons_sales": [],
+            "defense_cooperation": [],
+            "peacekeeping_forces": []
+        }
+    },
+    "crisis_management": {
+        "conflict_resolution": {
+            "mediation_services": false,
+            "arbitration_capability": false,
+            "peacekeeping_experience": false,
+            "crisis_response_time": 72,
+            "diplomatic_solutions": {
+                "$options": ["negotiation", "mediation", "arbitration", "economic_pressure", "military_threat"],
+                "$default": "negotiation"
+            }
+        },
+        "emergency_protocols": {
+            "embassy_evacuation": [],
+            "citizen_protection": [],
+            "communication_channels": [],
+            "safe_passage_agreements": [],
+            "neutral_ground_locations": []
+        }
+    },
+    "diplomatic_reputation": {
+        "trustworthiness": 70,
+        "negotiation_skill": 60,
+        "treaty_compliance": 80,
+        "cultural_respect": 65,
+        "international_standing": {
+            "$options": ["pariah", "isolated", "neutral", "respected", "influential", "dominant"],
+            "$default": "neutral"
+        }
+    }
+}

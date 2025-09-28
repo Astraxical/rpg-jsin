@@ -1,9 +1,15 @@
 {
     "identity": {"$template": "$identity"},
     "legal_systems": {
-        "legal_tradition": "common_law",
+        "legal_tradition": {
+            "$options": ["common_law", "civil_law", "religious_law", "customary_law", "divine_law", "tribal_law", "merchant_law", "magical_law"],
+            "$default": "common_law"
+        },
         "court_hierarchy": ["local_court", "regional_court", "royal_court"],
-        "jurisdiction": "territorial",
+        "jurisdiction": {
+            "$options": ["territorial", "personal", "subject_matter", "universal", "divine", "magical", "commercial"],
+            "$default": "territorial"
+        },
         "legal_precedent": true,
         "written_code": false
     },

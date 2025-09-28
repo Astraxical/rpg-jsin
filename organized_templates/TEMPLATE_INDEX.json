@@ -186,6 +186,8 @@
                 "martial_arts.json",
                 "magic_school.json",
                 "spell_component.json",
+                "spell_metamagic.json",
+                "spell_failure.json",
                 "incantation.json",
                 "gesture.json",
                 "focus.json",
@@ -244,10 +246,19 @@
         },
         "political_social": {
             "description": "Political and social systems",
-            "count": 2,
+            "count": 10,
             "templates": [
                 "government.json",
-                "law.json"
+                "law.json",
+                "diplomacy.json",
+                "economy.json",
+                "culture.json",
+                "religion.json",
+                "language.json",
+                "education.json",
+                "military.json",
+                "nobility.json",
+                "citizenship.json"
             ]
         },
         "advanced_npc": {
@@ -295,7 +306,8 @@
                 "tax.json",
                 "inflation.json",
                 "stock_market.json",
-                "banking.json"
+                "banking.json",
+                "currency.json"
             ]
         },
         "transportation": {
@@ -337,7 +349,12 @@
                 "invasion.json",
                 "discovery.json",
                 "technological_advance.json",
-                "magical_phenomenon.json"
+                "magical_phenomenon.json",
+                "migration.json",
+                "plague.json",
+                "war.json",
+                "discovery.json",
+                "auction_house.json"
             ]
         },
         "future_expansion": {

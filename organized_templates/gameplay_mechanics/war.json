@@ -1,0 +1,179 @@
+{
+    "identity": {"$template": "$identity"},
+    "conflict_parameters": {
+        "war_type": {
+            "$options": ["civil_war", "territorial_war", "religious_war", "trade_war", "succession_war", "independence_war", "conquest_war", "magical_war"],
+            "$default": "territorial_war"
+        },
+        "conflict_scale": {
+            "$options": ["skirmish", "border_conflict", "regional_war", "national_war", "continental_war", "world_war", "planar_war"],
+            "$default": "regional_war"
+        },
+        "war_stage": {
+            "$options": ["brewing_tensions", "declaration", "mobilization", "active_combat", "stalemate", "decisive_phase", "ceasefire", "peace_negotiations"],
+            "$default": "brewing_tensions"
+        },
+        "duration": 365,
+        "intensity": {
+            "$options": ["low", "moderate", "high", "total_war", "apocalyptic"],
+            "$default": "moderate"
+        }
+    },
+    "warring_parties": {
+        "primary_belligerents": {
+            "attacking_faction": "unknown",
+            "defending_faction": "unknown",
+            "faction_strength": {
+                "attacker": 1.0,
+                "defender": 1.0
+            },
+            "war_goals": {
+                "attacker": [],
+                "defender": []
+            }
+        },
+        "allied_forces": {
+            "attacker_allies": [],
+            "defender_allies": [],
+            "neutral_parties": [],
+            "potential_allies": [],
+            "mercenary_forces": []
+        }
+    },
+    "military_operations": {
+        "battle_frequency": {
+            "$options": ["rare", "occasional", "regular", "frequent", "constant"],
+            "$default": "occasional"
+        },
+        "major_battles": [],
+        "siege_warfare": {
+            "active_sieges": [],
+            "siege_duration": 90,
+            "siege_success_rate": 0.6,
+            "siege_casualties": 0.3
+        },
+        "naval_warfare": {
+            "naval_battles": [],
+            "blockades": [],
+            "sea_control": "contested",
+            "naval_casualties": 0.2
+        },
+        "magical_warfare": {
+            "battle_mages": 0,
+            "magical_weapons": [],
+            "spell_bombardment": false,
+            "magical_defenses": [],
+            "arcane_casualties": 0.1
+        }
+    },
+    "war_economy": {
+        "military_spending": {
+            "war_budget": 0,
+            "military_production": 1.5,
+            "resource_allocation": {
+                "weapons": 0.4,
+                "supplies": 0.3,
+                "logistics": 0.2,
+                "intelligence": 0.1
+            }
+        },
+        "economic_impact": {
+            "civilian_economy": 0.7,
+            "trade_disruption": 0.5,
+            "inflation_rate": 0.08,
+            "unemployment": 0.15,
+            "war_profiteering": 0.2
+        },
+        "resource_strain": {
+            "manpower_shortage": 0.2,
+            "material_shortages": [],
+            "food_rationing": false,
+            "fuel_shortage": 0.1,
+            "magical_resource_depletion": 0.05
+        }
+    },
+    "casualties_damage": {
+        "military_casualties": {
+            "killed_in_action": 0,
+            "wounded_in_action": 0,
+            "missing_in_action": 0,
+            "prisoners_of_war": 0,
+            "desertion_rate": 0.05
+        },
+        "civilian_casualties": {
+            "civilian_deaths": 0,
+            "civilian_wounded": 0,
+            "refugees": 0,
+            "displaced_persons": 0,
+            "war_crimes": []
+        },
+        "infrastructure_damage": {
+            "cities_destroyed": [],
+            "bridges_destroyed": [],
+            "roads_damaged": 0.2,
+            "farms_burned": 0.1,
+            "magical_infrastructure": 0.05
+        }
+    },
+    "war_conduct": {
+        "rules_of_war": {
+            "prisoner_treatment": {
+                "$options": ["humane", "standard", "harsh", "brutal", "execution"],
+                "$default": "standard"
+            },
+            "civilian_protection": {
+                "$options": ["strict", "moderate", "minimal", "none"],
+                "$default": "moderate"
+            },
+            "forbidden_weapons": [],
+            "forbidden_magic": [],
+            "war_crimes_prosecution": false
+        },
+        "propaganda_warfare": {
+            "propaganda_campaigns": [],
+            "morale_warfare": 0.3,
+            "information_control": 0.5,
+            "enemy_demoralization": 0.4,
+            "civilian_support": 0.6
+        }
+    },
+    "diplomatic_efforts": {
+        "peace_negotiations": {
+            "negotiation_attempts": 0,
+            "mediating_parties": [],
+            "negotiation_progress": 0,
+            "ceasefire_agreements": [],
+            "peace_terms": []
+        },
+        "international_involvement": {
+            "foreign_mediation": false,
+            "international_sanctions": [],
+            "humanitarian_aid": [],
+            "arms_embargoes": [],
+            "diplomatic_pressure": 0.3
+        }
+    },
+    "war_outcomes": {
+        "victory_conditions": {
+            "military_victory": false,
+            "political_victory": false,
+            "economic_victory": false,
+            "territorial_gains": [],
+            "strategic_objectives": []
+        },
+        "peace_settlement": {
+            "peace_treaty": "none",
+            "territorial_changes": [],
+            "reparations": 0,
+            "political_changes": [],
+            "military_restrictions": []
+        },
+        "post_war_effects": {
+            "reconstruction_time": 1095,
+            "veteran_reintegration": 0.8,
+            "war_trauma": 0.4,
+            "political_stability": 0.6,
+            "international_relations": 0.5
+        }
+    }
+}
