@@ -1,0 +1,58 @@
+{
+    "identity": {"$template": "$identity"},
+    "spell_channeling": {
+        "channeling_ability": false,
+        "channel_duration": 0,
+        "channel_stability": 1.0,
+        "channel_efficiency": 1.0,
+        "channel_range": 10
+    },
+    "channeling_mechanics": {
+        "concentration_required": true,
+        "movement_restrictions": "limited",
+        "interruption_vulnerability": 0.8,
+        "power_scaling": 1.0,
+        "mana_drain_rate": 1.0
+    },
+    "channeling_types": {
+        "continuous_channeling": {
+            "sustained_spells": [],
+            "maintenance_cost": 1.0,
+            "duration_limit": 300,
+            "power_consistency": 0.9
+        },
+        "charged_channeling": {
+            "charge_time": 30,
+            "maximum_charge": 100,
+            "charge_decay": 0.1,
+            "overcharge_risk": 0.2
+        },
+        "ritual_channeling": {
+            "ritual_complexity": "basic",
+            "participant_count": 1,
+            "channeling_circle": false,
+            "divine_connection": false
+        }
+    },
+    "channeling_enhancement": {
+        "focus_items": [],
+        "channeling_techniques": [],
+        "environmental_bonuses": {},
+        "group_channeling": false,
+        "ley_line_connection": false
+    },
+    "channeling_risks": {
+        "mana_burn": 0.1,
+        "spell_backlash": 0.15,
+        "mental_fatigue": 0.3,
+        "channeling_addiction": 0.05,
+        "power_overload": 0.1
+    },
+    "interruption_effects": {
+        "spell_failure": 0.8,
+        "mana_loss": 0.5,
+        "backlash_damage": 0.3,
+        "recovery_time": 10,
+        "concentration_penalty": 0.2
+    }
+}

@@ -1,0 +1,97 @@
+{
+    "identity": {"$template": "$identity"},
+    "summoning_system": {
+        "summoning_type": "creature",
+        "summoning_method": "ritual",
+        "power_source": "mana",
+        "control_mechanism": "binding",
+        "dismissal_method": "command"
+    },
+    "creature_summoning": {
+        "summonable_creatures": {
+            "elementals": {"difficulty": "moderate", "mana_cost": 50, "duration": 3600, "loyalty": "bound"},
+            "spirits": {"difficulty": "hard", "mana_cost": 80, "duration": 1800, "loyalty": "negotiated"},
+            "demons": {"difficulty": "very_hard", "mana_cost": 120, "duration": 600, "loyalty": "hostile"},
+            "angels": {"difficulty": "extreme", "mana_cost": 200, "duration": 300, "loyalty": "conditional"},
+            "familiars": {"difficulty": "easy", "mana_cost": 20, "duration": "permanent", "loyalty": "devoted"}
+        },
+        "creature_abilities": {},
+        "creature_limitations": {},
+        "creature_personalities": {},
+        "creature_requirements": {}
+    },
+    "summoning_requirements": {
+        "skill_requirements": {
+            "summoning_skill": 5,
+            "binding_skill": 3,
+            "control_skill": 4,
+            "banishment_skill": 2,
+            "protection_skill": 3
+        },
+        "material_requirements": {
+            "summoning_circle": true,
+            "binding_materials": [],
+            "protective_wards": [],
+            "offering_items": [],
+            "focus_objects": []
+        },
+        "environmental_requirements": {
+            "location_type": "any",
+            "planar_alignment": "material",
+            "magical_field": "stable",
+            "interference": "none",
+            "witnesses": "none"
+        }
+    },
+    "summoning_process": {
+        "preparation_phase": {
+            "circle_creation": 30,
+            "ward_placement": 15,
+            "component_arrangement": 10,
+            "mental_preparation": 20,
+            "power_gathering": 25
+        },
+        "invocation_phase": {
+            "calling_ritual": 60,
+            "entity_response": 30,
+            "negotiation": 120,
+            "binding_establishment": 45,
+            "manifestation": 15
+        },
+        "control_phase": {
+            "command_establishment": 10,
+            "task_assignment": 5,
+            "monitoring": "continuous",
+            "correction": "as_needed",
+            "dismissal": 5
+        }
+    },
+    "summoning_risks": {
+        "summoning_failure": 0.2,
+        "binding_failure": 0.15,
+        "creature_rebellion": 0.1,
+        "dimensional_breach": 0.05,
+        "caster_possession": 0.02
+    },
+    "summoning_benefits": {
+        "combat_assistance": true,
+        "knowledge_access": true,
+        "skill_enhancement": true,
+        "magical_power": true,
+        "planar_travel": false
+    },
+    "summoning_ethics": {
+        "consent_required": "varies",
+        "payment_expected": "usually",
+        "harm_restrictions": [],
+        "duration_limits": true,
+        "release_obligations": true
+    },
+    "advanced_summoning": {
+        "mass_summoning": false,
+        "permanent_summoning": false,
+        "cross_planar": false,
+        "divine_summoning": false,
+        "soul_summoning": false
+    }
+}

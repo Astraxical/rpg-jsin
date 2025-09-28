@@ -1,0 +1,77 @@
+{
+    "identity": {"$template": "$identity"},
+    "counterspell_ability": {
+        "counterspell_skill": 0,
+        "reaction_time": 1.0,
+        "success_rate": 0.5,
+        "mana_efficiency": 1.0,
+        "range": 30
+    },
+    "counterspell_types": {
+        "direct_counter": {
+            "spell_negation": true,
+            "mana_cost_ratio": 1.0,
+            "timing_window": 3,
+            "success_rate": 0.7
+        },
+        "spell_absorption": {
+            "absorb_capacity": 50,
+            "mana_recovery": 0.5,
+            "spell_storage": false,
+            "overload_risk": 0.2
+        },
+        "spell_reflection": {
+            "reflection_accuracy": 0.6,
+            "power_retention": 0.8,
+            "reflection_range": 50,
+            "friendly_fire_risk": 0.1
+        },
+        "dispel_magic": {
+            "area_effect": 10,
+            "dispel_strength": 1.0,
+            "ongoing_effects": true,
+            "enchantment_removal": true
+        }
+    },
+    "counterspell_knowledge": {
+        "known_spells": [],
+        "spell_signatures": {},
+        "casting_patterns": {},
+        "vulnerability_database": {},
+        "school_specialization": []
+    },
+    "counterspell_techniques": {
+        "preemptive_counter": {
+            "prediction_skill": 0,
+            "preparation_time": 5,
+            "accuracy_bonus": 0.2,
+            "mana_cost_reduction": 0.1
+        },
+        "reactive_counter": {
+            "reaction_speed": 1.0,
+            "instinctive_response": false,
+            "panic_penalty": 0.1,
+            "experience_bonus": 0
+        },
+        "selective_dispel": {
+            "target_precision": 0.8,
+            "collateral_prevention": 0.9,
+            "beneficial_preservation": true,
+            "surgical_removal": false
+        }
+    },
+    "counterspell_limitations": {
+        "spell_level_limit": 5,
+        "school_restrictions": [],
+        "mana_requirements": {},
+        "cooldown_periods": {},
+        "concentration_demands": 0.8
+    },
+    "counterspell_mastery": {
+        "mastery_level": 0,
+        "signature_counters": [],
+        "legendary_dispels": [],
+        "teaching_ability": false,
+        "innovation_potential": 0
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "identity": {"$template": "$identity"},
+    "player_bounties": {
+        "active_bounties": [],
+        "bounty_amount": 0,
+        "bounty_reason": "",
+        "issuing_authority": "",
+        "bounty_duration": 0,
+        "capture_requirements": "dead_or_alive"
+    },
+    "bounty_hunting": {
+        "hunter_license": false,
+        "hunter_rank": "novice",
+        "completed_bounties": 0,
+        "success_rate": 0.0,
+        "reputation": 0,
+        "specializations": []
+    },
+    "bounty_board": {
+        "available_bounties": [],
+        "difficulty_levels": ["easy", "medium", "hard", "extreme", "legendary"],
+        "reward_types": ["gold", "items", "reputation", "titles"],
+        "posting_requirements": {},
+        "verification_process": []
+    },
+    "bounty_types": {
+        "criminal_bounties": {
+            "murder": {"base_reward": 1000, "difficulty": "hard", "danger_level": "high"},
+            "theft": {"base_reward": 100, "difficulty": "easy", "danger_level": "low"},
+            "assault": {"base_reward": 200, "difficulty": "medium", "danger_level": "medium"},
+            "fraud": {"base_reward": 300, "difficulty": "medium", "danger_level": "low"}
+        },
+        "monster_bounties": {
+            "common_beasts": {"base_reward": 50, "difficulty": "easy", "danger_level": "low"},
+            "rare_creatures": {"base_reward": 500, "difficulty": "hard", "danger_level": "high"},
+            "legendary_monsters": {"base_reward": 5000, "difficulty": "extreme", "danger_level": "extreme"},
+            "undead": {"base_reward": 200, "difficulty": "medium", "danger_level": "medium"}
+        },
+        "special_bounties": {
+            "rescue_missions": {"base_reward": 300, "difficulty": "medium", "time_sensitive": true},
+            "item_recovery": {"base_reward": 400, "difficulty": "medium", "stealth_required": true},
+            "information_gathering": {"base_reward": 150, "difficulty": "easy", "social_skills": true},
+            "escort_missions": {"base_reward": 250, "difficulty": "medium", "protection_required": true}
+        }
+    },
+    "bounty_mechanics": {
+        "posting_cost": 10,
+        "commission_rate": 0.1,
+        "time_limits": {},
+        "evidence_requirements": [],
+        "payment_methods": ["immediate", "escrow", "installment"]
+    },
+    "hunter_equipment": {
+        "tracking_tools": [],
+        "capture_equipment": [],
+        "communication_devices": [],
+        "transportation": [],
+        "survival_gear": []
+    },
+    "legal_framework": {
+        "jurisdiction": [],
+        "legal_authority": [],
+        "hunter_rights": [],
+        "target_rights": [],
+        "dispute_resolution": []
+    },
+    "reputation_system": {
+        "hunter_rankings": [],
+        "achievement_titles": [],
+        "reputation_benefits": {},
+        "reputation_penalties": {},
+        "guild_membership": []
+    },
+    "bounty_complications": {
+        "false_bounties": 0.05,
+        "target_allies": [],
+        "political_protection": [],
+        "competing_hunters": [],
+        "target_escape_attempts": []
+    }
+}

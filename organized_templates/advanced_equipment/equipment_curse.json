@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "curse_properties": {
+        "is_cursed": false,
+        "curse_type": "none",
+        "curse_strength": 0,
+        "curse_origin": "unknown",
+        "curse_age": 0
+    },
+    "curse_effects": {
+        "negative_effects": [],
+        "stat_penalties": {},
+        "ability_restrictions": [],
+        "behavioral_compulsions": [],
+        "physical_manifestations": []
+    },
+    "curse_triggers": {
+        "activation_conditions": [],
+        "escalation_triggers": [],
+        "dormancy_conditions": [],
+        "transfer_conditions": [],
+        "amplification_factors": []
+    },
+    "curse_mechanics": {
+        "removal_difficulty": "impossible",
+        "suppression_methods": [],
+        "mitigation_techniques": [],
+        "curse_resistance": 0,
+        "adaptation_potential": 0
+    },
+    "curse_progression": {
+        "progression_stages": [],
+        "escalation_timeline": {},
+        "severity_increases": {},
+        "new_manifestations": [],
+        "terminal_effects": []
+    },
+    "curse_benefits": {
+        "hidden_benefits": [],
+        "power_trade_offs": {},
+        "unique_abilities": [],
+        "curse_mastery": 0,
+        "symbiotic_relationship": false
+    },
+    "curse_removal": {
+        "removal_methods": [],
+        "required_components": [],
+        "ritual_requirements": [],
+        "success_probability": 0,
+        "removal_consequences": []
+    },
+    "curse_history": {
+        "previous_victims": [],
+        "curse_creator": "unknown",
+        "creation_purpose": "unknown",
+        "notable_incidents": [],
+        "curse_evolution": []
+    }
+}

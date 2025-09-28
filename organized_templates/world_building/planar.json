@@ -1,0 +1,62 @@
+{
+    "identity": {"$template": "$identity"},
+    "planes_of_existence": {
+        "material_plane": {
+            "stability": 100,
+            "magic_level": "moderate",
+            "time_flow": 1.0,
+            "physical_laws": "standard",
+            "planar_boundaries": "stable"
+        },
+        "elemental_planes": {
+            "plane_of_fire": {"accessibility": "difficult", "hostility": "extreme", "elemental_dominance": "fire"},
+            "plane_of_water": {"accessibility": "moderate", "hostility": "moderate", "elemental_dominance": "water"},
+            "plane_of_earth": {"accessibility": "difficult", "hostility": "high", "elemental_dominance": "earth"},
+            "plane_of_air": {"accessibility": "easy", "hostility": "low", "elemental_dominance": "air"}
+        },
+        "energy_planes": {
+            "positive_energy": {"life_enhancement": true, "healing_amplification": 2.0, "undead_vulnerability": true},
+            "negative_energy": {"life_drain": true, "undead_empowerment": 2.0, "living_vulnerability": true}
+        },
+        "outer_planes": {
+            "celestial_planes": {"divine_presence": true, "moral_alignment": "good", "planar_traits": ["blessed", "holy"]},
+            "infernal_planes": {"demonic_presence": true, "moral_alignment": "evil", "planar_traits": ["cursed", "corrupted"]},
+            "neutral_planes": {"balance_maintained": true, "moral_alignment": "neutral", "planar_traits": ["balanced", "stable"]}
+        }
+    },
+    "planar_travel": {
+        "travel_methods": ["portal", "spell", "artifact", "natural_gateway"],
+        "travel_difficulty": {},
+        "travel_risks": {},
+        "travel_costs": {},
+        "travel_restrictions": []
+    },
+    "planar_effects": {
+        "environmental_effects": {},
+        "magical_modifications": {},
+        "physical_alterations": {},
+        "mental_influences": {},
+        "spiritual_impacts": {}
+    },
+    "planar_inhabitants": {
+        "native_beings": {},
+        "planar_lords": {},
+        "extraplanar_visitors": {},
+        "trapped_entities": {},
+        "planar_guardians": {}
+    },
+    "planar_resources": {
+        "unique_materials": {},
+        "planar_energies": {},
+        "magical_phenomena": {},
+        "temporal_anomalies": {},
+        "spatial_distortions": {}
+    },
+    "planar_connections": {
+        "ley_line_networks": [],
+        "planar_convergences": [],
+        "dimensional_rifts": [],
+        "stable_portals": [],
+        "temporary_gateways": []
+    }
+}

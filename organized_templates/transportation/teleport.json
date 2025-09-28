@@ -1,0 +1,75 @@
+{
+    "identity": {"$template": "$identity"},
+    "teleportation_ability": {
+        "can_teleport": false,
+        "teleport_range": 0,
+        "teleport_accuracy": 0.5,
+        "teleport_speed": "instant",
+        "mana_cost": 100
+    },
+    "teleportation_methods": {
+        "self_teleportation": {
+            "personal_range": 0,
+            "line_of_sight": true,
+            "familiar_locations": [],
+            "teleport_fatigue": 10,
+            "cooldown_time": 300
+        },
+        "group_teleportation": {
+            "group_size_limit": 0,
+            "group_range": 0,
+            "consent_required": true,
+            "mana_cost_multiplier": 2.0,
+            "coordination_difficulty": "high"
+        },
+        "object_teleportation": {
+            "object_size_limit": 0,
+            "object_weight_limit": 0,
+            "living_objects": false,
+            "magical_objects": false,
+            "teleport_precision": 0.8
+        },
+        "planar_teleportation": {
+            "cross_planar": false,
+            "planar_knowledge": [],
+            "planar_anchors": [],
+            "dimensional_risk": 0.3,
+            "planar_resistance": {}
+        }
+    },
+    "teleportation_restrictions": {
+        "warded_areas": [],
+        "anti_teleport_fields": [],
+        "dimensional_locks": [],
+        "sacred_grounds": [],
+        "technological_interference": []
+    },
+    "teleportation_risks": {
+        "telefrag_risk": 0.01,
+        "displacement_error": 0.1,
+        "dimensional_drift": 0.05,
+        "teleport_sickness": 0.2,
+        "magical_backlash": 0.1
+    },
+    "teleportation_mastery": {
+        "precision_improvement": 0,
+        "range_extension": 0,
+        "cost_reduction": 0,
+        "speed_enhancement": 0,
+        "safety_protocols": []
+    },
+    "teleport_networks": {
+        "teleport_circles": [],
+        "waypoint_markers": [],
+        "teleport_hubs": [],
+        "network_access": false,
+        "network_fees": {}
+    },
+    "emergency_teleportation": {
+        "panic_teleport": false,
+        "emergency_destinations": [],
+        "automatic_triggers": [],
+        "safety_overrides": [],
+        "rescue_protocols": []
+    }
+}

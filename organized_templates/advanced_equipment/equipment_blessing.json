@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "blessing_properties": {
+        "is_blessed": false,
+        "blessing_type": "none",
+        "blessing_strength": 0,
+        "blessing_source": "unknown",
+        "blessing_age": 0
+    },
+    "divine_enhancement": {
+        "divine_patron": null,
+        "divine_favor": 0,
+        "holy_power": 0,
+        "sacred_purpose": "none",
+        "divine_mission": []
+    },
+    "blessing_effects": {
+        "positive_effects": [],
+        "stat_bonuses": {},
+        "ability_enhancements": [],
+        "protective_properties": [],
+        "divine_abilities": []
+    },
+    "blessing_activation": {
+        "activation_conditions": [],
+        "prayer_requirements": [],
+        "faith_threshold": 0,
+        "moral_alignment": "any",
+        "devotion_level": 0
+    },
+    "blessing_maintenance": {
+        "faith_upkeep": 0,
+        "ritual_maintenance": [],
+        "moral_requirements": [],
+        "blessing_decay": 0,
+        "renewal_methods": []
+    },
+    "blessing_growth": {
+        "blessing_evolution": 0,
+        "divine_favor_growth": 0,
+        "power_amplification": 1.0,
+        "new_abilities": [],
+        "blessing_mastery": 0
+    },
+    "blessing_conflicts": {
+        "opposing_forces": [],
+        "curse_interactions": {},
+        "divine_politics": [],
+        "moral_conflicts": [],
+        "faith_challenges": []
+    },
+    "blessing_manifestation": {
+        "visual_effects": [],
+        "aura_properties": [],
+        "environmental_influence": [],
+        "miraculous_events": [],
+        "divine_signs": []
+    }
+}

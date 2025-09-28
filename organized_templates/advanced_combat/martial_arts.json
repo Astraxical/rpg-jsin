@@ -1,42 +1,12 @@
 {
     "identity": {"$template": "$identity"},
     "unarmed_combat_styles": {
-        "boxing": {
-            "style_level": 0,
-            "techniques_mastered": [],
-            "style_bonuses": {},
-            "training_time": 0
-        },
-        "karate": {
-            "style_level": 0,
-            "techniques_mastered": [],
-            "style_bonuses": {},
-            "training_time": 0
-        },
-        "kung_fu": {
-            "style_level": 0,
-            "techniques_mastered": [],
-            "style_bonuses": {},
-            "training_time": 0
-        },
-        "taekwondo": {
-            "style_level": 0,
-            "techniques_mastered": [],
-            "style_bonuses": {},
-            "training_time": 0
-        },
-        "jujitsu": {
-            "style_level": 0,
-            "techniques_mastered": [],
-            "style_bonuses": {},
-            "training_time": 0
-        },
-        "muay_thai": {
-            "style_level": 0,
-            "techniques_mastered": [],
-            "style_bonuses": {},
-            "training_time": 0
-        }
+        "boxing": {"$ref": "common_structures/martial_style.json"},
+        "karate": {"$ref": "common_structures/martial_style.json"},
+        "kung_fu": {"$ref": "common_structures/martial_style.json"},
+        "taekwondo": {"$ref": "common_structures/martial_style.json"},
+        "jujitsu": {"$ref": "common_structures/martial_style.json"},
+        "muay_thai": {"$ref": "common_structures/martial_style.json"}
     },
     "martial_techniques": {
         "striking_techniques": {

@@ -1,0 +1,69 @@
+{
+    "identity": {"$template": "$identity"},
+    "flying_vehicles": {
+        "airship_type": "balloon",
+        "lift_mechanism": "hot_air",
+        "propulsion": "wind",
+        "altitude_ceiling": 3000,
+        "crew_capacity": 5,
+        "passenger_capacity": 10
+    },
+    "air_travel": {
+        "flight_speed": 30,
+        "maneuverability": "low",
+        "weather_resistance": "moderate",
+        "navigation_equipment": ["compass", "altimeter"],
+        "range": 500
+    },
+    "airship_systems": {
+        "lift_system": {
+            "lift_capacity": 1000,
+            "lift_efficiency": 0.8,
+            "altitude_control": "manual",
+            "emergency_descent": true,
+            "lift_maintenance": "daily"
+        },
+        "propulsion_system": {
+            "thrust_power": 50,
+            "fuel_efficiency": 0.7,
+            "speed_control": "manual",
+            "directional_control": "rudder",
+            "emergency_power": false
+        },
+        "navigation_system": {
+            "navigation_accuracy": 0.8,
+            "weather_prediction": false,
+            "route_planning": "basic",
+            "collision_avoidance": "visual",
+            "landing_assistance": false
+        }
+    },
+    "airship_construction": {
+        "hull_material": "fabric",
+        "frame_material": "wood",
+        "lift_gas": "hot_air",
+        "gondola_material": "wood",
+        "rigging_material": "rope"
+    },
+    "flight_crew": {
+        "captain": 1,
+        "navigator": 1,
+        "engineer": 1,
+        "crew_members": 2,
+        "required_skills": ["piloting", "navigation", "engineering"]
+    },
+    "aerial_hazards": {
+        "weather_threats": ["storms", "high_winds", "lightning"],
+        "altitude_sickness": true,
+        "aerial_predators": ["dragons", "griffins", "harpies"],
+        "navigation_hazards": ["mountains", "towers", "other_aircraft"],
+        "mechanical_failures": ["lift_loss", "propulsion_failure", "structural_damage"]
+    },
+    "air_routes": {
+        "established_routes": [],
+        "flight_corridors": [],
+        "restricted_airspace": [],
+        "landing_sites": [],
+        "refueling_stations": []
+    }
+}

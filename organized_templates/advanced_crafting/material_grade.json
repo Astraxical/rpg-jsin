@@ -1,0 +1,67 @@
+{
+    "identity": {"$template": "$identity"},
+    "material_quality": {
+        "quality_grades": {
+            "poor": {"quality_modifier": 0.5, "durability_modifier": 0.6, "value_modifier": 0.3},
+            "common": {"quality_modifier": 1.0, "durability_modifier": 1.0, "value_modifier": 1.0},
+            "good": {"quality_modifier": 1.3, "durability_modifier": 1.2, "value_modifier": 2.0},
+            "excellent": {"quality_modifier": 1.6, "durability_modifier": 1.5, "value_modifier": 4.0},
+            "masterwork": {"quality_modifier": 2.0, "durability_modifier": 2.0, "value_modifier": 8.0},
+            "legendary": {"quality_modifier": 3.0, "durability_modifier": 3.0, "value_modifier": 20.0}
+        }
+    },
+    "material_rarity": {
+        "rarity_levels": {
+            "abundant": {"availability": 0.9, "cost_modifier": 0.8, "special_properties": 0},
+            "common": {"availability": 0.7, "cost_modifier": 1.0, "special_properties": 0},
+            "uncommon": {"availability": 0.4, "cost_modifier": 2.0, "special_properties": 1},
+            "rare": {"availability": 0.2, "cost_modifier": 5.0, "special_properties": 2},
+            "very_rare": {"availability": 0.05, "cost_modifier": 15.0, "special_properties": 3},
+            "legendary": {"availability": 0.01, "cost_modifier": 50.0, "special_properties": 5}
+        }
+    },
+    "material_properties": {
+        "physical_properties": {
+            "hardness": 0,
+            "flexibility": 0,
+            "density": 0,
+            "conductivity": 0,
+            "corrosion_resistance": 0
+        },
+        "magical_properties": {
+            "mana_conductivity": 0,
+            "enchantment_capacity": 0,
+            "magical_resistance": 0,
+            "elemental_affinity": "none",
+            "planar_resonance": 0
+        },
+        "special_properties": {
+            "self_repair": false,
+            "temperature_adaptation": false,
+            "weight_reduction": false,
+            "sharpness_retention": false,
+            "magical_enhancement": false
+        }
+    },
+    "grading_criteria": {
+        "purity_level": 100,
+        "structural_integrity": 100,
+        "magical_stability": 100,
+        "processing_quality": 100,
+        "age_factor": 1.0
+    },
+    "grade_certification": {
+        "certified_by": "unknown",
+        "certification_date": 0,
+        "certification_method": "visual",
+        "authenticity_verified": false,
+        "grade_disputes": []
+    },
+    "material_enhancement": {
+        "enhancement_potential": 0,
+        "enhancement_methods": [],
+        "enhancement_costs": {},
+        "enhancement_risks": {},
+        "enhancement_history": []
+    }
+}

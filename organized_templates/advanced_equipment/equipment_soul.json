@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "sentient_equipment": {
+        "has_soul": false,
+        "soul_type": "none",
+        "consciousness_level": 0,
+        "personality_traits": [],
+        "intelligence": 0
+    },
+    "weapon_spirits": {
+        "spirit_name": "",
+        "spirit_origin": "unknown",
+        "spirit_age": 0,
+        "spirit_power": 0,
+        "spirit_alignment": "neutral"
+    },
+    "soul_communication": {
+        "communication_method": "none",
+        "language_known": [],
+        "telepathic_range": 0,
+        "emotional_empathy": false,
+        "memory_sharing": false
+    },
+    "soul_abilities": {
+        "autonomous_action": false,
+        "skill_enhancement": {},
+        "magical_amplification": 1.0,
+        "protective_instincts": false,
+        "combat_guidance": false
+    },
+    "soul_relationship": {
+        "bonding_level": 0,
+        "trust_rating": 0,
+        "compatibility": 50,
+        "relationship_history": [],
+        "shared_experiences": []
+    },
+    "soul_evolution": {
+        "growth_potential": 0,
+        "evolution_triggers": [],
+        "power_awakening": [],
+        "consciousness_expansion": 0,
+        "memory_recovery": []
+    },
+    "soul_conflicts": {
+        "internal_struggles": [],
+        "conflicting_desires": [],
+        "moral_dilemmas": [],
+        "past_trauma": [],
+        "unresolved_issues": []
+    },
+    "soul_manifestation": {
+        "physical_changes": [],
+        "aura_effects": [],
+        "environmental_influence": [],
+        "spiritual_presence": 0,
+        "manifestation_triggers": []
+    }
+}

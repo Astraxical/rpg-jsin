@@ -1,9 +1,7 @@
 {
     "identity": {"$template": "$identity"},
     "soul_energy": {
-        "current": 100,
-        "maximum": 100,
-        "regeneration_rate": 1.0,
+        "$ref": "common_structures/energy_system.json",
         "purity": 100,
         "corruption": 0,
         "essence_type": "pure"

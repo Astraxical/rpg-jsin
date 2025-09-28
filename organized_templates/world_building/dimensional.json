@@ -1,0 +1,68 @@
+{
+    "identity": {"$template": "$identity"},
+    "dimensional_travel": {
+        "travel_capability": false,
+        "dimensional_awareness": 0,
+        "travel_methods": [],
+        "dimensional_anchor": true,
+        "travel_experience": 0
+    },
+    "dimensional_barriers": {
+        "barrier_strength": 100,
+        "permeability": 0,
+        "stability": 100,
+        "breach_resistance": 90,
+        "repair_rate": 1.0
+    },
+    "dimensional_phenomena": {
+        "dimensional_storms": {
+            "frequency": "rare",
+            "intensity": "moderate",
+            "duration": 60,
+            "effects": ["reality_distortion", "magic_fluctuation"],
+            "warning_signs": []
+        },
+        "reality_tears": {
+            "occurrence_rate": "very_rare",
+            "size_range": [1, 10],
+            "stability": "unstable",
+            "closure_time": 3600,
+            "danger_level": "extreme"
+        },
+        "dimensional_echoes": {
+            "echo_strength": 0,
+            "echo_clarity": 0,
+            "echo_duration": 0,
+            "information_value": "none",
+            "temporal_displacement": 0
+        }
+    },
+    "dimensional_entities": {
+        "dimensional_beings": [],
+        "reality_warpers": [],
+        "dimensional_parasites": [],
+        "void_creatures": [],
+        "planar_refugees": []
+    },
+    "dimensional_effects": {
+        "reality_stability": 100,
+        "dimensional_flux": 0,
+        "space_distortion": 0,
+        "time_dilation": 1.0,
+        "gravity_anomalies": 0
+    },
+    "dimensional_technology": {
+        "dimensional_anchors": [],
+        "reality_stabilizers": [],
+        "dimensional_sensors": [],
+        "portal_generators": [],
+        "dimensional_shields": []
+    },
+    "dimensional_hazards": {
+        "dimensional_sickness": 0,
+        "reality_displacement": 0,
+        "temporal_paradox": 0,
+        "dimensional_madness": 0,
+        "existence_erosion": 0
+    }
+}

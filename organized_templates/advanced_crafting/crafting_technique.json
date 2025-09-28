@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "crafting_methods": {
+        "traditional_methods": {
+            "hand_crafting": {"$ref": "common_structures/skill_level.json"},
+            "tool_assisted": {"$ref": "common_structures/skill_level.json"},
+            "pattern_following": {"$ref": "common_structures/skill_level.json"},
+            "improvisation": {"$ref": "common_structures/skill_level.json"}
+        },
+        "advanced_methods": {
+            "precision_crafting": {"$ref": "common_structures/skill_level.json"},
+            "speed_crafting": {"$ref": "common_structures/skill_level.json"},
+            "bulk_production": {"$ref": "common_structures/skill_level.json"},
+            "custom_design": {"$ref": "common_structures/skill_level.json"}
+        }
+    },
+    "crafting_styles": {
+        "artistic_style": "functional",
+        "precision_preference": "balanced",
+        "innovation_tendency": "conservative",
+        "quality_priority": "high",
+        "efficiency_focus": "moderate"
+    },
+    "technique_mastery": {
+        "signature_techniques": [],
+        "secret_methods": [],
+        "family_traditions": [],
+        "guild_techniques": [],
+        "personal_innovations": []
+    },
+    "crafting_philosophy": {
+        "perfectionism_level": 50,
+        "experimentation_willingness": 50,
+        "tradition_respect": 70,
+        "innovation_drive": 30,
+        "quality_standards": "high"
+    },
+    "technique_development": {
+        "learning_methods": [],
+        "practice_regimen": [],
+        "skill_progression": {},
+        "mastery_milestones": [],
+        "teaching_ability": 0
+    },
+    "specialized_techniques": {
+        "material_specific": {},
+        "tool_specific": {},
+        "environment_specific": {},
+        "purpose_specific": {},
+        "cultural_specific": {}
+    },
+    "technique_sharing": {
+        "teaching_willingness": 50,
+        "trade_secrets": [],
+        "apprentice_training": false,
+        "guild_contributions": [],
+        "knowledge_exchange": []
+    }
+}

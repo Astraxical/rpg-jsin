@@ -148,6 +148,20 @@
             "count": 35,
             "note": "These are the original files from the remote repository, preserved for reference"
         },
+        "common_structures": {
+            "description": "Reusable template structures referenced by $ref",
+            "count": 8,
+            "templates": [
+                "mastery_level.json",
+                "energy_system.json",
+                "progression_system.json",
+                "resistance_system.json",
+                "condition_system.json",
+                "skill_level.json",
+                "technique_collection.json",
+                "martial_style.json"
+            ]
+        },
         "advanced_character": {
             "description": "Advanced character systems and spiritual mechanics",
             "count": 10,
@@ -230,50 +244,26 @@
         },
         "political_social": {
             "description": "Political and social systems",
-            "count": 10,
+            "count": 2,
             "templates": [
                 "government.json",
-                "law.json",
-                "economy.json",
-                "culture.json",
-                "religion.json",
-                "language.json",
-                "education.json",
-                "military.json",
-                "nobility.json",
-                "citizenship.json"
+                "law.json"
             ]
         },
         "advanced_npc": {
             "description": "Advanced NPC systems and AI",
-            "count": 10,
+            "count": 2,
             "templates": [
                 "npc_personality.json",
-                "npc_memory.json",
-                "npc_relationship.json",
-                "npc_schedule.json",
-                "npc_goal.json",
-                "npc_fear.json",
-                "npc_desire.json",
-                "npc_secret.json",
-                "npc_rumor.json",
-                "npc_faction.json"
+                "npc_memory.json"
             ]
         },
         "magic_supernatural": {
             "description": "Magic and supernatural systems",
-            "count": 10,
+            "count": 2,
             "templates": [
-                "spell_school.json",
-                "spell_level.json",
-                "spell_range.json",
-                "spell_duration.json",
-                "spell_target.json",
                 "ritual.json",
-                "summoning.json",
-                "binding.json",
-                "ward.json",
-                "spell_component.json"
+                "summoning.json"
             ]
         },
         "economy_trade": {
@@ -310,44 +300,22 @@
         },
         "gameplay_mechanics": {
             "description": "Player interaction and gameplay systems",
-            "count": 20,
+            "count": 4,
             "templates": [
                 "trading_post.json",
-                "auction_house.json",
-                "player_shop.json",
                 "mentorship.json",
-                "rivalry.json",
-                "alliance.json",
-                "contract.json",
-                "bounty_system.json",
-                "duel_system.json",
-                "tournament.json",
                 "natural_disaster.json",
-                "celestial_event.json",
-                "seasonal_change.json",
-                "migration.json",
-                "plague.json",
-                "war.json",
-                "invasion.json",
-                "discovery.json",
-                "technological_advance.json",
-                "magical_phenomenon.json"
+                "bounty_system.json"
             ]
         },
         "future_expansion": {
             "description": "Future expansion and supernatural elements",
-            "count": 10,
+            "count": 4,
             "templates": [
                 "divine_intervention.json",
-                "demonic_influence.json",
-                "ancestral_spirit.json",
-                "nature_spirit.json",
-                "elemental_being.json",
-                "cosmic_entity.json",
                 "dream_realm.json",
                 "shadow_realm.json",
-                "spirit_realm.json",
-                "void_realm.json"
+                "elemental_being.json"
             ]
         }
     },

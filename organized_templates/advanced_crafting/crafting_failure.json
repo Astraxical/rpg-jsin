@@ -1,0 +1,84 @@
+{
+    "identity": {"$template": "$identity"},
+    "failure_modes": {
+        "material_failure": {
+            "material_waste": 0.5,
+            "salvage_rate": 0.3,
+            "cause_analysis": [],
+            "prevention_methods": []
+        },
+        "technique_failure": {
+            "skill_inadequacy": 0.3,
+            "tool_malfunction": 0.2,
+            "process_error": 0.4,
+            "timing_issues": 0.1
+        },
+        "environmental_failure": {
+            "temperature_issues": 0.2,
+            "humidity_problems": 0.1,
+            "contamination": 0.3,
+            "magical_interference": 0.4
+        },
+        "design_failure": {
+            "flawed_blueprint": 0.6,
+            "impossible_requirements": 0.2,
+            "resource_mismatch": 0.2,
+            "complexity_overreach": 0.0
+        }
+    },
+    "failure_consequences": {
+        "resource_loss": {
+            "material_loss_percentage": 0,
+            "tool_damage": 0,
+            "time_wasted": 0,
+            "energy_expended": 0
+        },
+        "safety_hazards": {
+            "explosion_risk": 0.05,
+            "toxic_exposure": 0.02,
+            "fire_hazard": 0.1,
+            "magical_backlash": 0.03
+        },
+        "reputation_impact": {
+            "skill_reputation": 0,
+            "reliability_rating": 0,
+            "customer_satisfaction": 0,
+            "guild_standing": 0
+        }
+    },
+    "failure_recovery": {
+        "salvage_operations": {
+            "material_recovery": 0.3,
+            "component_reuse": 0.2,
+            "partial_completion": 0.1,
+            "lesson_learned": 1.0
+        },
+        "retry_potential": {
+            "immediate_retry": false,
+            "modified_approach": true,
+            "additional_resources": 0.5,
+            "success_probability": 0.7
+        }
+    },
+    "failure_prevention": {
+        "quality_control": {
+            "material_inspection": 0.8,
+            "tool_maintenance": 0.9,
+            "process_verification": 0.7,
+            "environmental_monitoring": 0.6
+        },
+        "risk_mitigation": {
+            "backup_materials": 0.2,
+            "safety_protocols": 0.8,
+            "emergency_procedures": 0.9,
+            "insurance_coverage": 0.1
+        }
+    },
+    "failure_analysis": {
+        "root_cause_analysis": [],
+        "contributing_factors": [],
+        "prevention_strategies": [],
+        "process_improvements": [],
+        "training_needs": []
+    }
+}

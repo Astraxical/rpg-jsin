@@ -1,0 +1,89 @@
+{
+    "identity": {"$template": "$identity"},
+    "personality_traits": {
+        "big_five": {
+            "openness": 50,
+            "conscientiousness": 50,
+            "extraversion": 50,
+            "agreeableness": 50,
+            "neuroticism": 50
+        },
+        "temperament": {
+            "sanguine": 25,
+            "choleric": 25,
+            "melancholic": 25,
+            "phlegmatic": 25
+        },
+        "moral_alignment": {
+            "lawful_chaotic": 0,
+            "good_evil": 0,
+            "alignment_strength": 50,
+            "moral_flexibility": 50
+        }
+    },
+    "behavioral_patterns": {
+        "social_behavior": {
+            "friendliness": 50,
+            "trust_level": 50,
+            "social_energy": 50,
+            "conflict_avoidance": 50,
+            "leadership_tendency": 50
+        },
+        "work_behavior": {
+            "work_ethic": 50,
+            "attention_to_detail": 50,
+            "innovation": 50,
+            "teamwork": 50,
+            "stress_response": 50
+        },
+        "emotional_behavior": {
+            "emotional_stability": 50,
+            "empathy": 50,
+            "optimism": 50,
+            "resilience": 50,
+            "emotional_expression": 50
+        }
+    },
+    "personality_quirks": {
+        "habits": [],
+        "mannerisms": [],
+        "speech_patterns": [],
+        "preferences": {},
+        "pet_peeves": []
+    },
+    "psychological_profile": {
+        "intelligence_type": "analytical",
+        "learning_style": "visual",
+        "decision_making": "rational",
+        "risk_tolerance": "moderate",
+        "change_adaptation": "flexible"
+    },
+    "social_dynamics": {
+        "relationship_style": "friendly",
+        "communication_style": "direct",
+        "conflict_resolution": "compromise",
+        "influence_style": "persuasion",
+        "group_role": "participant"
+    },
+    "personality_development": {
+        "core_values": [],
+        "life_experiences": [],
+        "formative_events": [],
+        "personality_changes": [],
+        "growth_potential": 50
+    },
+    "interaction_modifiers": {
+        "first_impression": 0,
+        "relationship_building": 1.0,
+        "trust_building": 1.0,
+        "conflict_escalation": 1.0,
+        "forgiveness_factor": 1.0
+    },
+    "personality_disorders": {
+        "has_disorders": false,
+        "disorder_types": [],
+        "severity_levels": {},
+        "coping_mechanisms": [],
+        "treatment_history": []
+    }
+}

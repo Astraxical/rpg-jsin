@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "equipment_synergy": {
+        "resonance_level": 0,
+        "compatibility_rating": 50,
+        "synergy_bonuses": {},
+        "harmonic_frequency": 1.0,
+        "resonance_stability": 100
+    },
+    "equipment_compatibility": {
+        "material_harmony": {},
+        "magical_alignment": {},
+        "elemental_balance": {},
+        "crafting_origin": {},
+        "age_compatibility": {}
+    },
+    "resonance_effects": {
+        "stat_amplification": {},
+        "ability_enhancement": {},
+        "new_combinations": [],
+        "emergent_properties": [],
+        "synergy_abilities": []
+    },
+    "resonance_patterns": {
+        "two_item_synergy": {},
+        "three_item_harmony": {},
+        "full_set_resonance": {},
+        "cross_category_synergy": {},
+        "elemental_resonance": {}
+    },
+    "resonance_development": {
+        "attunement_time": 0,
+        "usage_bonding": 0,
+        "shared_experiences": [],
+        "resonance_growth": 0,
+        "maximum_resonance": 100
+    },
+    "resonance_disruption": {
+        "conflicting_items": [],
+        "interference_sources": [],
+        "disruption_effects": {},
+        "stability_threats": [],
+        "resonance_decay": 0
+    },
+    "resonance_mastery": {
+        "resonance_control": 0,
+        "frequency_tuning": false,
+        "harmonic_manipulation": false,
+        "resonance_amplification": 1.0,
+        "dissonance_prevention": 0
+    },
+    "special_resonances": {
+        "legendary_combinations": [],
+        "artifact_synergies": [],
+        "divine_harmonies": [],
+        "planar_resonances": [],
+        "temporal_alignments": []
+    }
+}

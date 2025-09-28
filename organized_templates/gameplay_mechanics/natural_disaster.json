@@ -1,0 +1,104 @@
+{
+    "identity": {"$template": "$identity"},
+    "disaster_types": {
+        "earthquakes": {
+            "magnitude_scale": [1, 10],
+            "frequency": "rare",
+            "duration": [10, 300],
+            "affected_radius": 50,
+            "damage_types": ["structural", "terrain"],
+            "warning_signs": ["tremors", "animal_behavior"]
+        },
+        "floods": {
+            "severity_levels": ["minor", "moderate", "major", "catastrophic"],
+            "frequency": "uncommon",
+            "duration": [24, 168],
+            "affected_radius": 100,
+            "damage_types": ["water_damage", "erosion", "contamination"],
+            "warning_signs": ["heavy_rain", "river_levels"]
+        },
+        "volcanic_eruptions": {
+            "eruption_types": ["effusive", "explosive", "phreatomagmatic"],
+            "frequency": "very_rare",
+            "duration": [1, 720],
+            "affected_radius": 200,
+            "damage_types": ["lava", "ash", "toxic_gas"],
+            "warning_signs": ["seismic_activity", "gas_emissions"]
+        },
+        "tornadoes": {
+            "intensity_scale": ["F0", "F1", "F2", "F3", "F4", "F5"],
+            "frequency": "rare",
+            "duration": [5, 60],
+            "affected_radius": 5,
+            "damage_types": ["wind_damage", "debris"],
+            "warning_signs": ["storm_conditions", "rotation"]
+        }
+    },
+    "disaster_effects": {
+        "immediate_effects": {
+            "casualties": 0,
+            "structural_damage": 0,
+            "infrastructure_damage": 0,
+            "environmental_damage": 0,
+            "economic_loss": 0
+        },
+        "long_term_effects": {
+            "population_displacement": 0,
+            "agricultural_impact": 0,
+            "trade_disruption": 0,
+            "psychological_trauma": 0,
+            "ecological_changes": []
+        },
+        "magical_effects": {
+            "ley_line_disruption": false,
+            "magical_field_disturbance": 0,
+            "planar_instability": false,
+            "elemental_imbalance": {},
+            "curse_manifestation": false
+        }
+    },
+    "disaster_response": {
+        "early_warning": {
+            "detection_methods": [],
+            "warning_systems": [],
+            "evacuation_procedures": [],
+            "preparation_time": 0,
+            "accuracy_rate": 0.5
+        },
+        "emergency_response": {
+            "rescue_teams": [],
+            "medical_response": [],
+            "supply_distribution": [],
+            "communication_systems": [],
+            "coordination_center": false
+        },
+        "recovery_efforts": {
+            "damage_assessment": [],
+            "reconstruction_plans": [],
+            "resource_allocation": {},
+            "timeline": 0,
+            "funding_sources": []
+        }
+    },
+    "disaster_prediction": {
+        "scientific_methods": [],
+        "magical_divination": [],
+        "natural_indicators": [],
+        "prediction_accuracy": 0.3,
+        "false_alarm_rate": 0.2
+    },
+    "disaster_mitigation": {
+        "preventive_measures": [],
+        "protective_infrastructure": [],
+        "building_codes": [],
+        "land_use_planning": [],
+        "magical_protections": []
+    },
+    "historical_disasters": {
+        "past_events": [],
+        "disaster_frequency": {},
+        "lessons_learned": [],
+        "cultural_memory": [],
+        "legendary_disasters": []
+    }
+}

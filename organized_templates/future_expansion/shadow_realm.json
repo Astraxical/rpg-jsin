@@ -1,0 +1,123 @@
+{
+    "identity": {"$template": "$identity"},
+    "shadow_dimension": {
+        "access_methods": ["shadow_walking", "dark_magic", "shadow_portals"],
+        "access_difficulty": "very_hard",
+        "access_requirements": [],
+        "access_restrictions": [],
+        "dimensional_stability": "unstable"
+    },
+    "shadow_landscapes": {
+        "shadow_cities": {
+            "architecture": "twisted_reflections",
+            "inhabitants": ["shadow_beings", "lost_souls"],
+            "lighting": "perpetual_twilight",
+            "physics": "altered",
+            "dangers": ["shadow_traps", "memory_loss"]
+        },
+        "void_plains": {
+            "terrain": "featureless_expanse",
+            "visibility": "limited",
+            "navigation": "extremely_difficult",
+            "time_flow": "distorted",
+            "psychological_effects": ["despair", "isolation"]
+        },
+        "shadow_forests": {
+            "vegetation": "shadow_trees",
+            "wildlife": ["shadow_beasts", "wraiths"],
+            "pathways": "constantly_shifting",
+            "illusions": "common",
+            "escape_difficulty": "high"
+        }
+    },
+    "shadow_entities": {
+        "shadow_dwellers": {
+            "native_beings": ["umbral_spirits", "shade_walkers"],
+            "intelligence_level": "varies",
+            "hostility": "territorial",
+            "communication": "telepathic",
+            "motivations": ["territory", "essence_consumption"]
+        },
+        "corrupted_souls": {
+            "origin": "lost_travelers",
+            "corruption_level": "high",
+            "remaining_humanity": "minimal",
+            "abilities": ["shadow_manipulation", "fear_projection"],
+            "redemption_possibility": "very_low"
+        },
+        "shadow_echoes": {
+            "nature": "memory_fragments",
+            "behavior": "repetitive",
+            "interaction": "limited",
+            "information_value": "historical",
+            "stability": "fragile"
+        }
+    },
+    "shadow_abilities": {
+        "shadow_manipulation": {
+            "shadow_control": false,
+            "shadow_travel": false,
+            "shadow_concealment": false,
+            "shadow_binding": false,
+            "shadow_weaponry": false
+        },
+        "darkness_mastery": {
+            "light_absorption": false,
+            "darkness_generation": false,
+            "night_vision": false,
+            "fear_projection": false,
+            "stealth_enhancement": false
+        },
+        "void_powers": {
+            "void_touch": false,
+            "existence_drain": false,
+            "reality_weakening": false,
+            "dimensional_tears": false,
+            "entropy_acceleration": false
+        }
+    },
+    "shadow_artifacts": {
+        "shadow_weapons": [],
+        "void_crystals": [],
+        "darkness_cloaks": [],
+        "shadow_mirrors": [],
+        "umbral_keys": []
+    },
+    "shadow_effects": {
+        "psychological_impact": {
+            "sanity_drain": 0.1,
+            "fear_amplification": 2.0,
+            "depression_risk": 0.3,
+            "paranoia_development": 0.2,
+            "memory_suppression": 0.1
+        },
+        "physical_effects": {
+            "light_sensitivity": 0.5,
+            "shadow_affinity": 0.3,
+            "temperature_drop": 10,
+            "energy_drain": 0.2,
+            "aging_acceleration": 0.05
+        },
+        "magical_effects": {
+            "dark_magic_enhancement": 1.5,
+            "light_magic_suppression": 0.5,
+            "spell_corruption": 0.1,
+            "mana_drain": 0.3,
+            "curse_susceptibility": 1.3
+        }
+    },
+    "shadow_dangers": {
+        "getting_lost": 0.8,
+        "shadow_corruption": 0.4,
+        "soul_fragmentation": 0.2,
+        "memory_loss": 0.6,
+        "permanent_entrapment": 0.1
+    },
+    "shadow_navigation": {
+        "navigation_methods": ["shadow_compass", "soul_anchor", "light_beacon"],
+        "landmark_reliability": "poor",
+        "time_distortion": "severe",
+        "distance_distortion": "moderate",
+        "exit_difficulty": "extreme"
+    }
+}

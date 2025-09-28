@@ -1,0 +1,90 @@
+{
+    "identity": {"$template": "$identity"},
+    "riding_animals": {
+        "horses": {
+            "breed": "common",
+            "training_level": "basic",
+            "speed": 40,
+            "endurance": 100,
+            "carrying_capacity": 200,
+            "temperament": "calm",
+            "special_abilities": []
+        },
+        "exotic_mounts": {
+            "griffins": {"speed": 80, "flight_capable": true, "training_difficulty": "extreme", "rarity": "legendary"},
+            "dragons": {"speed": 120, "flight_capable": true, "training_difficulty": "impossible", "rarity": "mythical"},
+            "unicorns": {"speed": 60, "magical_abilities": ["healing", "purification"], "training_difficulty": "special", "rarity": "legendary"},
+            "pegasus": {"speed": 70, "flight_capable": true, "training_difficulty": "very_hard", "rarity": "rare"}
+        },
+        "pack_animals": {
+            "mules": {"carrying_capacity": 300, "endurance": 120, "terrain_adaptability": "high", "maintenance": "low"},
+            "oxen": {"carrying_capacity": 500, "speed": 15, "strength": "very_high", "maintenance": "moderate"},
+            "camels": {"carrying_capacity": 250, "desert_adaptation": "excellent", "water_efficiency": "high", "maintenance": "low"}
+        }
+    },
+    "vehicles": {
+        "carts": {
+            "capacity": 1000,
+            "speed": 20,
+            "terrain_suitability": ["roads", "paths"],
+            "crew_required": 1,
+            "maintenance": "low"
+        },
+        "wagons": {
+            "capacity": 2000,
+            "speed": 15,
+            "terrain_suitability": ["roads"],
+            "crew_required": 2,
+            "maintenance": "moderate"
+        },
+        "carriages": {
+            "passenger_capacity": 6,
+            "comfort_level": "high",
+            "speed": 30,
+            "luxury_features": [],
+            "maintenance": "high"
+        },
+        "sleds": {
+            "capacity": 800,
+            "speed": 25,
+            "terrain_suitability": ["snow", "ice"],
+            "seasonal_use": "winter",
+            "maintenance": "low"
+        }
+    },
+    "mount_training": {
+        "training_methods": ["positive_reinforcement", "repetition", "bonding"],
+        "training_time": {},
+        "training_costs": {},
+        "training_success_rate": {},
+        "specialized_training": []
+    },
+    "mount_care": {
+        "feeding_requirements": {},
+        "grooming_needs": {},
+        "medical_care": {},
+        "shelter_requirements": {},
+        "exercise_needs": {}
+    },
+    "riding_skills": {
+        "basic_riding": 0,
+        "advanced_riding": 0,
+        "combat_riding": 0,
+        "aerial_riding": 0,
+        "mounted_archery": 0
+    },
+    "equipment": {
+        "saddles": [],
+        "bridles": [],
+        "armor": [],
+        "storage": [],
+        "decorative": []
+    },
+    "transportation_routes": {
+        "preferred_paths": [],
+        "terrain_restrictions": [],
+        "weather_limitations": [],
+        "seasonal_availability": {},
+        "maintenance_requirements": []
+    }
+}

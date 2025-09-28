@@ -1,0 +1,78 @@
+{
+    "identity": {"$template": "$identity"},
+    "enchanting_station": {
+        "table_type": "basic",
+        "magical_conductivity": 1.0,
+        "enchantment_capacity": 5,
+        "stability_rating": 80,
+        "precision_level": "standard"
+    },
+    "enchantment_rituals": {
+        "ritual_circles": 1,
+        "focus_crystals": 4,
+        "runic_inscriptions": [],
+        "magical_conduits": [],
+        "power_amplifiers": []
+    },
+    "enchanting_tools": {
+        "enchanting_stylus": {
+            "material": "mithril",
+            "precision": 90,
+            "mana_conductivity": 1.2,
+            "condition": 100
+        },
+        "essence_vials": {
+            "capacity": 10,
+            "purity_preservation": 95,
+            "magical_isolation": true,
+            "current_stock": {}
+        },
+        "binding_apparatus": {
+            "binding_strength": 80,
+            "stability_enhancement": 1.1,
+            "failure_prevention": 0.1,
+            "automation_level": 0
+        }
+    },
+    "enchantment_processes": {
+        "essence_extraction": {
+            "extraction_efficiency": 75,
+            "purity_retention": 80,
+            "yield_rate": 70,
+            "time_factor": 1.0
+        },
+        "pattern_inscription": {
+            "inscription_accuracy": 85,
+            "pattern_complexity": "intermediate",
+            "error_rate": 0.1,
+            "speed_factor": 1.0
+        },
+        "power_binding": {
+            "binding_success": 80,
+            "power_retention": 90,
+            "stability_factor": 1.0,
+            "overflow_protection": 0.8
+        }
+    },
+    "enchantment_knowledge": {
+        "known_enchantments": [],
+        "mastered_patterns": [],
+        "research_projects": [],
+        "experimental_enchantments": [],
+        "forbidden_knowledge": []
+    },
+    "safety_systems": {
+        "magical_containment": 85,
+        "explosion_prevention": [],
+        "mana_overflow_protection": 90,
+        "emergency_dispel": true,
+        "protective_wards": []
+    },
+    "table_upgrades": {
+        "available_upgrades": [],
+        "upgrade_costs": {},
+        "upgrade_benefits": {},
+        "installation_requirements": {},
+        "maintenance_needs": {}
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "identity": {"$template": "$identity"},
+    "equipment_growth": {
+        "evolution_stage": 1,
+        "growth_points": 0,
+        "evolution_requirements": [],
+        "maximum_evolution": 10,
+        "evolution_path": "linear"
+    },
+    "transformation_system": {
+        "transformation_triggers": [],
+        "transformation_materials": [],
+        "transformation_rituals": [],
+        "transformation_costs": {},
+        "transformation_time": 0
+    },
+    "evolution_benefits": {
+        "stat_improvements": {},
+        "new_abilities": [],
+        "enhanced_properties": {},
+        "visual_changes": [],
+        "size_modifications": {}
+    },
+    "evolution_paths": {
+        "combat_evolution": {
+            "damage_enhancement": 0,
+            "durability_improvement": 0,
+            "special_attacks": [],
+            "combat_techniques": []
+        },
+        "magical_evolution": {
+            "mana_capacity": 0,
+            "spell_enhancement": {},
+            "magical_properties": [],
+            "enchantment_slots": 0
+        },
+        "utility_evolution": {
+            "convenience_features": [],
+            "quality_of_life": {},
+            "versatility_improvements": [],
+            "efficiency_bonuses": {}
+        }
+    },
+    "evolution_requirements": {
+        "usage_milestones": {},
+        "material_consumption": {},
+        "experience_thresholds": {},
+        "special_conditions": [],
+        "ritual_components": []
+    },
+    "evolution_risks": {
+        "evolution_failure": 0.1,
+        "stat_degradation": 0.05,
+        "ability_loss": 0.02,
+        "corruption_chance": 0.03,
+        "destruction_risk": 0.01
+    },
+    "evolution_memory": {
+        "previous_forms": [],
+        "evolution_history": [],
+        "learned_abilities": [],
+        "retained_properties": [],
+        "lost_features": []
+    }
+}

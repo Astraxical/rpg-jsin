@@ -1,0 +1,98 @@
+{
+    "identity": {"$template": "$identity"},
+    "memory_systems": {
+        "short_term_memory": {
+            "capacity": 7,
+            "duration": 300,
+            "current_items": [],
+            "retention_rate": 0.8,
+            "interference_susceptibility": 0.3
+        },
+        "long_term_memory": {
+            "capacity": 10000,
+            "storage_efficiency": 0.9,
+            "retrieval_accuracy": 0.8,
+            "memory_consolidation": 0.7,
+            "forgetting_curve": 0.1
+        },
+        "working_memory": {
+            "processing_capacity": 4,
+            "attention_span": 180,
+            "multitasking_ability": 0.6,
+            "cognitive_load": 0,
+            "focus_stability": 0.8
+        }
+    },
+    "memory_types": {
+        "episodic_memory": {
+            "personal_experiences": [],
+            "event_details": {},
+            "temporal_context": {},
+            "emotional_associations": {},
+            "vividness_levels": {}
+        },
+        "semantic_memory": {
+            "factual_knowledge": {},
+            "conceptual_understanding": {},
+            "language_knowledge": {},
+            "skill_knowledge": {},
+            "world_knowledge": {}
+        },
+        "procedural_memory": {
+            "motor_skills": {},
+            "cognitive_skills": {},
+            "habit_patterns": {},
+            "automatic_responses": {},
+            "skill_proficiency": {}
+        },
+        "emotional_memory": {
+            "emotional_events": [],
+            "trauma_memories": [],
+            "positive_associations": {},
+            "fear_conditioning": {},
+            "emotional_triggers": []
+        }
+    },
+    "memory_recall": {
+        "recall_triggers": [],
+        "association_networks": {},
+        "context_dependent_recall": true,
+        "state_dependent_recall": true,
+        "cue_effectiveness": {}
+    },
+    "memory_formation": {
+        "encoding_strength": 0.8,
+        "attention_influence": 0.9,
+        "emotional_enhancement": 0.7,
+        "repetition_effects": 0.8,
+        "interference_resistance": 0.6
+    },
+    "memory_distortions": {
+        "false_memories": [],
+        "memory_bias": {},
+        "suggestion_susceptibility": 0.3,
+        "confabulation_tendency": 0.1,
+        "memory_reconstruction": 0.2
+    },
+    "memory_management": {
+        "memory_organization": "hierarchical",
+        "memory_prioritization": {},
+        "memory_compression": 0.7,
+        "memory_archiving": true,
+        "memory_cleanup": 0.1
+    },
+    "memory_sharing": {
+        "can_share_memories": false,
+        "memory_transfer_methods": [],
+        "shared_memory_accuracy": 0.6,
+        "memory_privacy": "high",
+        "collective_memories": []
+    },
+    "memory_enhancement": {
+        "memory_techniques": [],
+        "external_memory_aids": [],
+        "magical_memory_enhancement": false,
+        "technological_augmentation": false,
+        "memory_training": 0
+    }
+}

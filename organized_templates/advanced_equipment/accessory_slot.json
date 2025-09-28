@@ -1,0 +1,81 @@
+{
+    "identity": {"$template": "$identity"},
+    "accessory_slots": {
+        "ring_slots": {
+            "left_hand": {
+                "occupied": false,
+                "item_id": null,
+                "slot_bonuses": {},
+                "enchantment_capacity": 3
+            },
+            "right_hand": {
+                "occupied": false,
+                "item_id": null,
+                "slot_bonuses": {},
+                "enchantment_capacity": 3
+            }
+        },
+        "necklace_slot": {
+            "occupied": false,
+            "item_id": null,
+            "slot_bonuses": {},
+            "enchantment_capacity": 5
+        },
+        "earring_slots": {
+            "left_ear": {
+                "occupied": false,
+                "item_id": null,
+                "slot_bonuses": {},
+                "enchantment_capacity": 2
+            },
+            "right_ear": {
+                "occupied": false,
+                "item_id": null,
+                "slot_bonuses": {},
+                "enchantment_capacity": 2
+            }
+        },
+        "bracelet_slots": {
+            "left_wrist": {
+                "occupied": false,
+                "item_id": null,
+                "slot_bonuses": {},
+                "enchantment_capacity": 2
+            },
+            "right_wrist": {
+                "occupied": false,
+                "item_id": null,
+                "slot_bonuses": {},
+                "enchantment_capacity": 2
+            }
+        }
+    },
+    "slot_positioning": {
+        "detailed_placement": true,
+        "interference_detection": true,
+        "comfort_rating": {},
+        "visibility_settings": {},
+        "cultural_appropriateness": {}
+    },
+    "slot_restrictions": {
+        "size_limitations": {},
+        "weight_limitations": {},
+        "material_restrictions": [],
+        "magical_interference": {},
+        "cultural_taboos": []
+    },
+    "slot_bonuses": {
+        "set_bonuses": {},
+        "proximity_bonuses": {},
+        "synergy_effects": {},
+        "resonance_amplification": {},
+        "slot_mastery": {}
+    },
+    "customization_options": {
+        "slot_modifications": [],
+        "piercing_options": [],
+        "mounting_systems": [],
+        "quick_change_mechanisms": [],
+        "security_features": []
+    }
+}

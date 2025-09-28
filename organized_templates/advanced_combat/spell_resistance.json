@@ -1,0 +1,74 @@
+{
+    "identity": {"$template": "$identity"},
+    "magical_resistance": {
+        "base_resistance": 0,
+        "resistance_types": {
+            "spell_resistance": {"$ref": "common_structures/resistance_system.json"},
+            "elemental_resistance": {"$ref": "common_structures/resistance_system.json"},
+            "mental_resistance": {"$ref": "common_structures/resistance_system.json"},
+            "divine_resistance": {"$ref": "common_structures/resistance_system.json"},
+            "necromantic_resistance": {"$ref": "common_structures/resistance_system.json"}
+        }
+    },
+    "resistance_sources": {
+        "natural_resistance": {
+            "racial_bonus": 0,
+            "bloodline_resistance": 0,
+            "constitution_bonus": 0,
+            "age_factor": 1.0
+        },
+        "trained_resistance": {
+            "meditation_training": 0,
+            "exposure_therapy": 0,
+            "mental_discipline": 0,
+            "willpower_training": 0
+        },
+        "magical_resistance": {
+            "enchanted_items": [],
+            "protective_spells": [],
+            "ward_effects": [],
+            "blessing_protection": []
+        },
+        "environmental_resistance": {
+            "ley_line_exposure": 0,
+            "planar_adaptation": {},
+            "magical_saturation": 0,
+            "dimensional_stability": 1.0
+        }
+    },
+    "resistance_mechanics": {
+        "penetration_threshold": 50,
+        "scaling_factor": 1.0,
+        "resistance_stacking": "diminishing",
+        "bypass_conditions": [],
+        "vulnerability_triggers": []
+    },
+    "resistance_effects": {
+        "damage_reduction": 0,
+        "effect_duration_reduction": 0,
+        "spell_failure_chance": 0,
+        "backlash_to_caster": 0,
+        "spell_absorption": false
+    },
+    "resistance_development": {
+        "adaptation_rate": 0.01,
+        "exposure_memory": [],
+        "resistance_growth": 0,
+        "maximum_resistance": 95,
+        "degradation_rate": 0.001
+    },
+    "resistance_weaknesses": {
+        "penetrating_spells": [],
+        "resistance_bypass": [],
+        "vulnerability_windows": [],
+        "overload_threshold": 100,
+        "resistance_fatigue": 0
+    },
+    "special_resistances": {
+        "spell_turning": false,
+        "magic_immunity": false,
+        "selective_resistance": {},
+        "adaptive_resistance": false,
+        "resistance_sharing": false
+    }
+}

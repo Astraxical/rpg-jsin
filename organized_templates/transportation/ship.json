@@ -1,0 +1,85 @@
+{
+    "identity": {"$template": "$identity"},
+    "naval_vessels": {
+        "ship_type": "merchant",
+        "size_class": "medium",
+        "hull_material": "wood",
+        "propulsion": "sail",
+        "crew_capacity": 20,
+        "passenger_capacity": 10
+    },
+    "ship_specifications": {
+        "length": 30,
+        "width": 8,
+        "draft": 3,
+        "displacement": 200,
+        "cargo_capacity": 500,
+        "speed": 8
+    },
+    "sea_travel": {
+        "navigation_equipment": ["compass", "charts"],
+        "navigation_skill": 1.0,
+        "weather_resistance": "moderate",
+        "sea_worthiness": "good",
+        "range": 1000
+    },
+    "ship_systems": {
+        "sails": {
+            "sail_configuration": "square_rigged",
+            "sail_area": 400,
+            "sail_condition": 100,
+            "wind_efficiency": 0.8,
+            "storm_resistance": "moderate"
+        },
+        "hull": {
+            "hull_integrity": 100,
+            "waterproofing": 95,
+            "damage_resistance": "moderate",
+            "repair_difficulty": "moderate",
+            "maintenance_frequency": 30
+        },
+        "rigging": {
+            "rigging_complexity": "standard",
+            "rigging_condition": 100,
+            "maintenance_requirements": "regular",
+            "crew_skill_needed": "basic",
+            "weather_vulnerability": "moderate"
+        }
+    },
+    "ship_equipment": {
+        "anchors": 2,
+        "lifeboats": 1,
+        "emergency_supplies": [],
+        "communication_equipment": ["flags", "horns"],
+        "defensive_equipment": []
+    },
+    "crew_roles": {
+        "captain": 1,
+        "first_mate": 1,
+        "sailors": 15,
+        "cook": 1,
+        "navigator": 1,
+        "carpenter": 1
+    },
+    "cargo_handling": {
+        "loading_equipment": ["crane", "pulleys"],
+        "storage_organization": "hold_compartments",
+        "cargo_security": "basic",
+        "loading_time": 4,
+        "unloading_time": 4
+    },
+    "maritime_hazards": {
+        "storm_resistance": "moderate",
+        "piracy_vulnerability": "high",
+        "monster_encounters": "possible",
+        "navigation_hazards": ["reefs", "rocks"],
+        "emergency_procedures": []
+    },
+    "port_services": {
+        "docking_requirements": [],
+        "port_fees": {},
+        "repair_services": [],
+        "supply_services": [],
+        "customs_procedures": []
+    }
+}

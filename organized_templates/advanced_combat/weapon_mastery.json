@@ -1,62 +1,14 @@
 {
     "identity": {"$template": "$identity"},
     "weapon_proficiencies": {
-        "swords": {
-            "mastery_level": 0,
-            "experience_points": 0,
-            "techniques_known": [],
-            "specializations": [],
-            "mastery_bonuses": {}
-        },
-        "axes": {
-            "mastery_level": 0,
-            "experience_points": 0,
-            "techniques_known": [],
-            "specializations": [],
-            "mastery_bonuses": {}
-        },
-        "maces": {
-            "mastery_level": 0,
-            "experience_points": 0,
-            "techniques_known": [],
-            "specializations": [],
-            "mastery_bonuses": {}
-        },
-        "spears": {
-            "mastery_level": 0,
-            "experience_points": 0,
-            "techniques_known": [],
-            "specializations": [],
-            "mastery_bonuses": {}
-        },
-        "bows": {
-            "mastery_level": 0,
-            "experience_points": 0,
-            "techniques_known": [],
-            "specializations": [],
-            "mastery_bonuses": {}
-        },
-        "crossbows": {
-            "mastery_level": 0,
-            "experience_points": 0,
-            "techniques_known": [],
-            "specializations": [],
-            "mastery_bonuses": {}
-        },
-        "daggers": {
-            "mastery_level": 0,
-            "experience_points": 0,
-            "techniques_known": [],
-            "specializations": [],
-            "mastery_bonuses": {}
-        },
-        "staves": {
-            "mastery_level": 0,
-            "experience_points": 0,
-            "techniques_known": [],
-            "specializations": [],
-            "mastery_bonuses": {}
-        }
+        "swords": {"$ref": "common_structures/mastery_level.json"},
+        "axes": {"$ref": "common_structures/mastery_level.json"},
+        "maces": {"$ref": "common_structures/mastery_level.json"},
+        "spears": {"$ref": "common_structures/mastery_level.json"},
+        "bows": {"$ref": "common_structures/mastery_level.json"},
+        "crossbows": {"$ref": "common_structures/mastery_level.json"},
+        "daggers": {"$ref": "common_structures/mastery_level.json"},
+        "staves": {"$ref": "common_structures/mastery_level.json"}
     },
     "mastery_progression": {
         "total_weapon_experience": 0,
@@ -72,13 +24,7 @@
         "dual_wielding_ability": false,
         "weapon_switching_speed": 1.0
     },
-    "combat_techniques": {
-        "basic_techniques": [],
-        "advanced_techniques": [],
-        "master_techniques": [],
-        "secret_techniques": [],
-        "forbidden_techniques": []
-    },
+    "combat_techniques": {"$ref": "common_structures/technique_collection.json"},
     "weapon_bonding": {
         "bonded_weapons": [],
         "bond_strength": {},

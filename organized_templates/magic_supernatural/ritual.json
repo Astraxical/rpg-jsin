@@ -1,0 +1,89 @@
+{
+    "identity": {"$template": "$identity"},
+    "ritual_complexity": {
+        "complexity_level": "basic",
+        "participant_count": 1,
+        "preparation_time": 60,
+        "casting_time": 300,
+        "components_required": 5
+    },
+    "magical_rituals": {
+        "ritual_type": "enhancement",
+        "power_source": "personal_mana",
+        "ritual_focus": "circle",
+        "success_conditions": [],
+        "failure_consequences": []
+    },
+    "ritual_components": {
+        "material_components": {
+            "candles": 4,
+            "incense": 1,
+            "crystals": [],
+            "herbs": [],
+            "precious_metals": []
+        },
+        "symbolic_components": {
+            "ritual_circle": true,
+            "sacred_symbols": [],
+            "geometric_patterns": [],
+            "runic_inscriptions": [],
+            "elemental_representations": []
+        },
+        "temporal_components": {
+            "moon_phase": "any",
+            "time_of_day": "any",
+            "seasonal_timing": "any",
+            "astrological_alignment": "none",
+            "duration_requirements": 300
+        }
+    },
+    "ritual_participants": {
+        "primary_caster": true,
+        "assistant_casters": 0,
+        "ritual_observers": 0,
+        "sacrificial_offerings": false,
+        "divine_witnesses": false
+    },
+    "ritual_environment": {
+        "location_requirements": ["quiet", "undisturbed"],
+        "environmental_conditions": [],
+        "sacred_ground": false,
+        "ley_line_proximity": false,
+        "planar_alignment": "material"
+    },
+    "ritual_effects": {
+        "primary_effect": "unknown",
+        "secondary_effects": [],
+        "duration": 3600,
+        "area_of_effect": 10,
+        "power_level": 1
+    },
+    "ritual_knowledge": {
+        "learning_difficulty": "moderate",
+        "teaching_requirements": [],
+        "knowledge_sources": [],
+        "secret_variations": [],
+        "forbidden_aspects": []
+    },
+    "ritual_risks": {
+        "failure_rate": 0.1,
+        "backlash_severity": "minor",
+        "corruption_risk": 0.05,
+        "attention_risk": 0.02,
+        "dimensional_breach": 0.01
+    },
+    "ritual_traditions": {
+        "cultural_origin": "unknown",
+        "religious_affiliation": "none",
+        "magical_school": "universal",
+        "historical_usage": [],
+        "modern_adaptations": []
+    },
+    "ritual_variations": {
+        "power_variations": [],
+        "component_substitutions": {},
+        "timing_alternatives": [],
+        "location_adaptations": [],
+        "participant_modifications": []
+    }
+}

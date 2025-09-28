@@ -1,0 +1,112 @@
+{
+    "identity": {"$template": "$identity"},
+    "elemental_nature": {
+        "primary_element": "fire",
+        "secondary_elements": [],
+        "elemental_purity": 100,
+        "elemental_stability": 100,
+        "manifestation_form": "humanoid"
+    },
+    "elemental_types": {
+        "fire_elementals": {
+            "temperature": 1000,
+            "combustion_ability": true,
+            "heat_aura": 50,
+            "flame_control": "complete",
+            "fire_immunity": true
+        },
+        "water_elementals": {
+            "fluidity": 100,
+            "pressure_control": true,
+            "temperature_range": [-10, 100],
+            "healing_properties": true,
+            "drowning_ability": true
+        },
+        "earth_elementals": {
+            "density": 300,
+            "stone_manipulation": true,
+            "seismic_control": "limited",
+            "mineral_affinity": "all",
+            "crushing_strength": "extreme"
+        },
+        "air_elementals": {
+            "wind_speed": 200,
+            "flight_capability": true,
+            "weather_influence": "moderate",
+            "invisibility": "partial",
+            "suffocation_ability": true
+        }
+    },
+    "elemental_abilities": {
+        "elemental_mastery": {
+            "element_generation": true,
+            "element_control": "complete",
+            "element_absorption": true,
+            "element_immunity": true,
+            "element_enhancement": 2.0
+        },
+        "environmental_control": {
+            "local_weather": "moderate",
+            "terrain_modification": "limited",
+            "ecosystem_influence": "natural",
+            "seasonal_effects": "minor",
+            "natural_disasters": "possible"
+        },
+        "energy_manipulation": {
+            "energy_conversion": true,
+            "power_amplification": 1.5,
+            "energy_storage": 200,
+            "energy_transfer": true,
+            "energy_sensing": "excellent"
+        }
+    },
+    "physical_properties": {
+        "corporeal_form": "semi_solid",
+        "size_variation": [0.5, 3.0],
+        "density_control": true,
+        "shape_shifting": "limited",
+        "regeneration": "elemental_dependent"
+    },
+    "elemental_weaknesses": {
+        "opposing_elements": [],
+        "elemental_drain": 0.1,
+        "binding_materials": [],
+        "banishment_methods": [],
+        "corruption_susceptibility": 0.2
+    },
+    "summoning_binding": {
+        "summoning_difficulty": "hard",
+        "summoning_requirements": [],
+        "binding_strength": "moderate",
+        "service_duration": 3600,
+        "rebellion_chance": 0.1
+    },
+    "elemental_intelligence": {
+        "intelligence_level": "moderate",
+        "communication_ability": "telepathic",
+        "language_understanding": ["elemental", "common"],
+        "learning_capacity": "limited",
+        "memory_span": "eternal"
+    },
+    "elemental_society": {
+        "social_structure": "hierarchical",
+        "elemental_courts": [],
+        "inter_elemental_relations": {},
+        "territorial_behavior": "strong",
+        "reproduction_method": "elemental_fusion"
+    },
+    "plane_connections": {
+        "elemental_plane_access": true,
+        "planar_travel": "limited",
+        "dimensional_anchoring": "weak",
+        "plane_influence": "moderate",
+        "portal_creation": false
+    },
+    "mortal_interaction": {
+        "attitude_toward_mortals": "indifferent",
+        "service_willingness": "conditional",
+        "teaching_ability": "elemental_magic",
+        "alliance_potential": "possible",
+        "threat_level": "moderate"
+    }
+}
