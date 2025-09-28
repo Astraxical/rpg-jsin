@@ -1,0 +1,70 @@
+{
+    "identity": {"$template": "$identity"},
+    "spiritual_dimension": {
+        "access_methods": ["meditation", "death", "spiritual_projection", "divine_intervention"],
+        "access_difficulty": "extreme",
+        "dimensional_stability": "stable",
+        "spiritual_density": "high",
+        "time_flow": 0.1
+    },
+    "spirit_realm_zones": {
+        "peaceful_meadows": {
+            "environment": "serene_nature",
+            "inhabitants": ["benevolent_spirits", "nature_guardians"],
+            "healing_properties": true,
+            "meditation_bonus": 2.0,
+            "spiritual_growth": 1.5
+        },
+        "ancestral_halls": {
+            "environment": "ethereal_architecture",
+            "inhabitants": ["ancestor_spirits", "family_guardians"],
+            "knowledge_access": true,
+            "wisdom_bonus": 2.0,
+            "memory_enhancement": true
+        },
+        "spirit_crossroads": {
+            "environment": "dimensional_nexus",
+            "inhabitants": ["spirit_guides", "dimensional_travelers"],
+            "portal_access": true,
+            "navigation_hub": true,
+            "information_exchange": true
+        }
+    },
+    "spirit_entities": {
+        "guardian_spirits": {
+            "protection_level": "high",
+            "guidance_ability": true,
+            "communication_clarity": "clear",
+            "manifestation_power": "moderate",
+            "benevolence": "high"
+        },
+        "lost_souls": {
+            "confusion_level": "high",
+            "help_needed": true,
+            "communication_difficulty": "moderate",
+            "redemption_potential": "variable",
+            "danger_level": "low"
+        },
+        "ancient_spirits": {
+            "wisdom_level": "extreme",
+            "power_level": "legendary",
+            "accessibility": "very_difficult",
+            "knowledge_depth": "infinite",
+            "teaching_willingness": "selective"
+        }
+    },
+    "spiritual_abilities": {
+        "spirit_communication": false,
+        "spiritual_sight": false,
+        "spirit_healing": false,
+        "spiritual_guidance": false,
+        "spirit_summoning": false
+    },
+    "realm_effects": {
+        "spiritual_enhancement": 2.0,
+        "magical_amplification": 1.5,
+        "healing_acceleration": 3.0,
+        "wisdom_gain": 2.0,
+        "peace_restoration": true
+    }
+}

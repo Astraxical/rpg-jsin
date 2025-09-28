@@ -31,7 +31,13 @@
         },
         "environmental_resistance": {
             "ley_line_exposure": 0,
-            "planar_adaptation": {},
+            "planar_adaptation": {
+                "material_plane": 1.0,
+                "elemental_planes": 0.5,
+                "shadow_plane": 0.3,
+                "astral_plane": 0.7,
+                "ethereal_plane": 0.6
+            },
             "magical_saturation": 0,
             "dimensional_stability": 1.0
         }
@@ -67,7 +73,16 @@
     "special_resistances": {
         "spell_turning": false,
         "magic_immunity": false,
-        "selective_resistance": {},
+        "selective_resistance": {
+            "school_specific": {
+                "evocation": 0,
+                "necromancy": 0,
+                "enchantment": 0,
+                "illusion": 0
+            },
+            "caster_specific": {},
+            "spell_specific": {}
+        },
         "adaptive_resistance": false,
         "resistance_sharing": false
     }

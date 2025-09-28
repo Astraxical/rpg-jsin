@@ -1,0 +1,50 @@
+{
+    "identity": {"$template": "$identity"},
+    "air_composition": {
+        "oxygen_percentage": 21,
+        "nitrogen_percentage": 78,
+        "carbon_dioxide_percentage": 0.04,
+        "noble_gases_percentage": 0.96,
+        "magical_particles": 0
+    },
+    "breathing_requirements": {
+        "breathable_for_humans": true,
+        "oxygen_requirements": 16,
+        "toxic_gases": [],
+        "altitude_effects": true,
+        "pressure_requirements": [0.5, 2.0]
+    },
+    "atmospheric_pressure": {
+        "sea_level_pressure": 101.3,
+        "pressure_variations": {},
+        "altitude_pressure_drop": true,
+        "weather_pressure_changes": true,
+        "artificial_pressure": false
+    },
+    "atmospheric_layers": {
+        "troposphere": {"height": 12, "temperature_range": [-60, 15], "weather_layer": true},
+        "stratosphere": {"height": 50, "temperature_range": [-60, 0], "ozone_layer": true},
+        "mesosphere": {"height": 85, "temperature_range": [-90, -60], "meteor_layer": true},
+        "thermosphere": {"height": 600, "temperature_range": [200, 2000], "aurora_layer": true}
+    },
+    "atmospheric_phenomena": {
+        "aurora": {"frequency": "rare", "colors": ["green", "blue", "red"], "magical_influence": false},
+        "meteor_showers": {"frequency": "uncommon", "intensity": "moderate", "magical_meteors": false},
+        "atmospheric_magic": {"mana_density": 1.0, "spell_amplification": 1.0, "magical_storms": false},
+        "sky_islands": {"floating_landmasses": false, "magical_suspension": false, "accessibility": "impossible"}
+    },
+    "air_quality": {
+        "pollution_level": 0,
+        "dust_particles": 0,
+        "magical_contamination": 0,
+        "pollen_count": 0,
+        "visibility_reduction": 0
+    },
+    "atmospheric_magic": {
+        "air_elemental_presence": 0,
+        "wind_magic_amplification": 1.0,
+        "flight_magic_efficiency": 1.0,
+        "weather_control_difficulty": 1.0,
+        "atmospheric_divination": false
+    }
+}

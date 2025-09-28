@@ -1,0 +1,61 @@
+{
+    "identity": {"$template": "$identity"},
+    "magnetic_properties": {
+        "magnetic_field_strength": 1.0,
+        "magnetic_declination": 0,
+        "magnetic_inclination": 0,
+        "field_stability": 100,
+        "polarity": "normal"
+    },
+    "navigation_effects": {
+        "compass_accuracy": 95,
+        "magnetic_interference": 0,
+        "navigation_difficulty": 1.0,
+        "magnetic_anomalies": [],
+        "dead_zones": []
+    },
+    "magnetic_phenomena": {
+        "magnetic_storms": {
+            "frequency": "rare",
+            "intensity": "moderate",
+            "duration": 24,
+            "effects": ["compass_disruption", "aurora_enhancement"],
+            "magical_amplification": false
+        },
+        "magnetic_reversals": {
+            "reversal_frequency": "never",
+            "reversal_duration": 0,
+            "reversal_effects": [],
+            "warning_signs": [],
+            "protection_methods": []
+        },
+        "magnetic_levitation": {
+            "natural_levitation": false,
+            "levitation_zones": [],
+            "magnetic_materials": [],
+            "levitation_strength": 0,
+            "control_difficulty": "impossible"
+        }
+    },
+    "technological_effects": {
+        "metal_detection": true,
+        "electromagnetic_devices": true,
+        "magnetic_weapons": false,
+        "magnetic_shields": false,
+        "magnetic_propulsion": false
+    },
+    "magical_interactions": {
+        "magnetic_magic": [],
+        "metal_magic_amplification": 1.0,
+        "electromagnetic_spells": [],
+        "magnetic_enchantments": [],
+        "lodestone_effects": {}
+    },
+    "biological_effects": {
+        "animal_navigation": true,
+        "migration_patterns": {},
+        "magnetic_sensitivity": 0,
+        "health_effects": "none",
+        "adaptation_mechanisms": []
+    }
+}

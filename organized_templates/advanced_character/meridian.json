@@ -29,13 +29,22 @@
     "meridian_blockages": {
         "blockage_locations": [],
         "blockage_causes": [],
-        "blockage_severity": {},
+        "blockage_severity": {
+            "minor_blockage": 0,
+            "moderate_blockage": 0,
+            "major_blockage": 0,
+            "severe_blockage": 0,
+            "complete_blockage": 0
+        },
         "blockage_effects": [],
         "blockage_treatments": []
     },
     "energy_flow": {
         "overall_flow_rate": 1.0,
-        "flow_direction": "normal",
+        "flow_direction": {
+            "$options": ["normal", "reversed", "chaotic", "stagnant", "accelerated", "circular", "spiral"],
+            "$default": "normal"
+        },
         "flow_interruptions": [],
         "flow_enhancements": [],
         "flow_patterns": []
@@ -48,8 +57,17 @@
         "power_points": []
     },
     "meridian_cultivation": {
-        "cultivation_method": "natural",
-        "cultivation_progress": {},
+        "cultivation_method": {
+            "$options": ["natural", "acupuncture", "meditation", "martial_arts", "herbal_medicine", "energy_manipulation", "divine_guidance"],
+            "$default": "natural"
+        },
+        "cultivation_progress": {
+            "primary_meridians_opened": 0,
+            "extraordinary_meridians_opened": 0,
+            "total_cultivation_time": 0,
+            "cultivation_milestones": [],
+            "breakthrough_achievements": []
+        },
         "cultivation_techniques": [],
         "cultivation_benefits": []
     },

@@ -1,0 +1,75 @@
+{
+    "identity": {"$template": "$identity"},
+    "protective_barriers": {
+        "ward_type": "basic_protection",
+        "ward_strength": 100,
+        "ward_duration": 3600,
+        "ward_coverage": "personal",
+        "ward_visibility": false
+    },
+    "ward_categories": {
+        "physical_wards": {
+            "damage_absorption": 50,
+            "physical_immunity": [],
+            "deflection_chance": 0.3,
+            "barrier_thickness": 1,
+            "impact_resistance": 80
+        },
+        "magical_wards": {
+            "spell_resistance": {"$ref": "common_structures/resistance_system.json"},
+            "magic_absorption": 0,
+            "spell_reflection": 0.1,
+            "dispel_resistance": 70,
+            "magical_immunity": []
+        },
+        "elemental_wards": {
+            "fire_protection": 0,
+            "ice_protection": 0,
+            "lightning_protection": 0,
+            "earth_protection": 0,
+            "air_protection": 0
+        },
+        "spiritual_wards": {
+            "undead_protection": 0,
+            "demonic_protection": 0,
+            "divine_protection": 0,
+            "psychic_protection": 0,
+            "soul_protection": 0
+        }
+    },
+    "ward_creation": {
+        "creation_method": "spell",
+        "creation_cost": 100,
+        "creation_time": 60,
+        "required_materials": [],
+        "skill_requirements": 5
+    },
+    "ward_maintenance": {
+        "energy_drain": 1,
+        "maintenance_frequency": 86400,
+        "renewal_cost": 20,
+        "degradation_rate": 0.01,
+        "stability_factors": {}
+    },
+    "ward_interactions": {
+        "ward_stacking": "limited",
+        "ward_conflicts": [],
+        "ward_synergies": {},
+        "ward_interference": 0.1,
+        "ward_resonance": {}
+    },
+    "ward_vulnerabilities": {
+        "dispel_vulnerability": 0.3,
+        "overload_threshold": 200,
+        "bypass_methods": [],
+        "weakness_types": [],
+        "failure_conditions": []
+    },
+    "advanced_ward_features": {
+        "selective_permeability": false,
+        "adaptive_protection": false,
+        "self_repair": false,
+        "alarm_system": false,
+        "counter_attack": false
+    }
+}

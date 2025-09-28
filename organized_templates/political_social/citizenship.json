@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "citizenship_status": {
+        "citizenship_type": "natural_born",
+        "citizenship_level": "full",
+        "citizenship_duration": 0,
+        "multiple_citizenship": false,
+        "citizenship_documentation": true
+    },
+    "citizenship_rights": {
+        "civil_rights": ["freedom_of_movement", "property_ownership", "legal_protection"],
+        "political_rights": [],
+        "economic_rights": ["trade", "employment", "business_ownership"],
+        "social_rights": ["education", "healthcare"],
+        "cultural_rights": ["language", "religion", "customs"]
+    },
+    "citizenship_responsibilities": {
+        "legal_obligations": ["law_compliance", "tax_payment"],
+        "civic_duties": [],
+        "military_service": "voluntary",
+        "jury_duty": false,
+        "community_service": false
+    },
+    "citizenship_acquisition": {
+        "birth_citizenship": true,
+        "naturalization_process": [],
+        "naturalization_requirements": [],
+        "naturalization_time": 0,
+        "citizenship_tests": []
+    },
+    "residency_requirements": {
+        "minimum_residence": 0,
+        "residence_documentation": true,
+        "address_registration": false,
+        "travel_restrictions": [],
+        "residence_benefits": {}
+    },
+    "citizenship_loss": {
+        "revocation_conditions": [],
+        "voluntary_renunciation": true,
+        "automatic_loss": [],
+        "restoration_process": [],
+        "statelessness_prevention": true
+    },
+    "alien_status": {
+        "foreign_visitor_rights": [],
+        "immigrant_rights": [],
+        "refugee_protections": [],
+        "diplomatic_immunity": [],
+        "extradition_treaties": []
+    },
+    "citizenship_benefits": {
+        "government_services": [],
+        "social_programs": [],
+        "legal_protections": [],
+        "economic_opportunities": [],
+        "political_participation": []
+    }
+}

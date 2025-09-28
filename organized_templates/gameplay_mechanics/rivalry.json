@@ -1,0 +1,68 @@
+{
+    "identity": {"$template": "$identity"},
+    "competitive_relationships": {
+        "active_rivalries": [],
+        "rivalry_intensity": {},
+        "rivalry_duration": {},
+        "rivalry_origins": {},
+        "rivalry_status": {}
+    },
+    "rivalry_types": {
+        "personal_rivalry": {
+            "emotional_investment": 70,
+            "personal_stakes": "high",
+            "relationship_history": [],
+            "grudge_level": 50,
+            "respect_level": 30
+        },
+        "professional_rivalry": {
+            "career_competition": 60,
+            "skill_comparison": {},
+            "achievement_tracking": {},
+            "recognition_seeking": 80,
+            "market_competition": 70
+        },
+        "romantic_rivalry": {
+            "love_interest": null,
+            "jealousy_level": 60,
+            "romantic_history": [],
+            "emotional_intensity": 90,
+            "relationship_interference": 50
+        },
+        "ideological_rivalry": {
+            "belief_conflicts": [],
+            "value_differences": {},
+            "philosophical_debates": [],
+            "conviction_strength": 80,
+            "conversion_attempts": 20
+        }
+    },
+    "rivalry_dynamics": {
+        "competition_frequency": "regular",
+        "escalation_tendency": 40,
+        "resolution_attempts": [],
+        "third_party_involvement": [],
+        "public_awareness": 30
+    },
+    "rivalry_effects": {
+        "motivation_boost": 1.3,
+        "performance_enhancement": 1.2,
+        "stress_increase": 1.4,
+        "social_impact": {},
+        "decision_influence": 0.3
+    },
+    "rivalry_resolution": {
+        "resolution_methods": [],
+        "reconciliation_potential": 30,
+        "victory_conditions": {},
+        "defeat_acceptance": 40,
+        "ongoing_tension": 60
+    },
+    "rivalry_consequences": {
+        "relationship_damage": [],
+        "reputation_effects": {},
+        "alliance_impacts": {},
+        "opportunity_costs": {},
+        "personal_growth": {}
+    }
+}

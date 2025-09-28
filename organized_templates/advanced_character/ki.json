@@ -3,7 +3,10 @@
     "life_force_energy": {
         "current_ki": 100,
         "maximum_ki": 100,
-        "ki_quality": "pure",
+        "ki_quality": {
+            "$options": ["pure", "corrupted", "elemental_fire", "elemental_water", "elemental_earth", "elemental_air", "divine", "demonic", "neutral", "chaotic"],
+            "$default": "pure"
+        },
         "ki_density": 1.0,
         "ki_flow_rate": 1.0
     },
@@ -16,13 +19,41 @@
     },
     "ki_techniques": {
         "known_techniques": [],
-        "technique_mastery": {},
+        "technique_mastery": {
+            "basic_techniques": {
+                "ki_punch": 0,
+                "ki_kick": 0,
+                "energy_gathering": 0,
+                "ki_sensing": 0
+            },
+            "intermediate_techniques": {
+                "ki_blast": 0,
+                "ki_barrier": 0,
+                "ki_enhancement": 0,
+                "ki_healing": 0
+            },
+            "advanced_techniques": {
+                "ki_flight": 0,
+                "ki_teleportation": 0,
+                "ki_manipulation": 0,
+                "ki_fusion": 0
+            },
+            "master_techniques": {
+                "ki_avatar": 0,
+                "ki_transcendence": 0,
+                "ki_creation": 0,
+                "ki_destruction": 0
+            }
+        },
         "technique_combinations": [],
         "forbidden_techniques": [],
         "signature_techniques": []
     },
     "ki_cultivation": {
-        "cultivation_method": "natural",
+        "cultivation_method": {
+            "$options": ["natural", "martial_arts", "meditation", "combat_training", "elemental_focus", "divine_guidance", "demonic_pact", "technological_enhancement"],
+            "$default": "natural"
+        },
         "cultivation_level": 1,
         "cultivation_progress": 0,
         "cultivation_bottlenecks": [],

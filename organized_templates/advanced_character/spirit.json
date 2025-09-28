@@ -4,8 +4,14 @@
         "current": 100,
         "maximum": 100,
         "power_level": 1,
-        "spiritual_rank": "novice",
-        "power_source": "inner_cultivation"
+        "spiritual_rank": {
+            "$options": ["novice", "apprentice", "adept", "master", "grandmaster", "enlightened", "transcendent"],
+            "$default": "novice"
+        },
+        "power_source": {
+            "$options": ["inner_cultivation", "divine_blessing", "ancestral_connection", "natural_harmony", "cosmic_alignment", "elemental_bond"],
+            "$default": "inner_cultivation"
+        }
     },
     "meditation": {
         "meditation_level": 1,
@@ -27,7 +33,26 @@
     },
     "spiritual_guides": {
         "spirit_guides": [],
-        "guide_relationships": {},
+        "guide_relationships": {
+            "spirit_animal": {
+                "relationship_strength": 0,
+                "communication_clarity": 0,
+                "manifestation_frequency": "never",
+                "guidance_accuracy": 0
+            },
+            "ancestor_spirit": {
+                "relationship_strength": 0,
+                "communication_clarity": 0,
+                "manifestation_frequency": "never",
+                "guidance_accuracy": 0
+            },
+            "divine_messenger": {
+                "relationship_strength": 0,
+                "communication_clarity": 0,
+                "manifestation_frequency": "never",
+                "guidance_accuracy": 0
+            }
+        },
         "guide_communication": false,
         "guide_manifestation": false
     },
@@ -39,7 +64,10 @@
         "pilgrimage_completed": []
     },
     "spiritual_alignment": {
-        "alignment_type": "neutral",
+        "alignment_type": {
+            "$options": ["neutral", "light", "dark", "elemental_fire", "elemental_water", "elemental_earth", "elemental_air", "divine", "nature", "cosmic"],
+            "$default": "neutral"
+        },
         "alignment_strength": 0,
         "conflicting_energies": [],
         "harmony_level": 100

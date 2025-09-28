@@ -1,0 +1,70 @@
+{
+    "identity": {"$template": "$identity"},
+    "universal_beings": {
+        "cosmic_awareness": 0,
+        "universal_connection": false,
+        "cosmic_entity_contact": false,
+        "reality_perception": "limited",
+        "dimensional_awareness": 0
+    },
+    "cosmic_hierarchy": {
+        "stellar_entities": {
+            "star_spirits": {"contact": false, "influence": 0, "power_level": "stellar"},
+            "constellation_beings": {"contact": false, "influence": 0, "power_level": "galactic"},
+            "nebula_consciousness": {"contact": false, "influence": 0, "power_level": "cosmic"}
+        },
+        "universal_forces": {
+            "entropy_entities": {"contact": false, "influence": 0, "power_level": "universal"},
+            "creation_forces": {"contact": false, "influence": 0, "power_level": "universal"},
+            "time_entities": {"contact": false, "influence": 0, "power_level": "temporal"},
+            "space_beings": {"contact": false, "influence": 0, "power_level": "dimensional"}
+        },
+        "abstract_entities": {
+            "concept_beings": {"contact": false, "influence": 0, "power_level": "conceptual"},
+            "law_entities": {"contact": false, "influence": 0, "power_level": "fundamental"},
+            "chaos_forces": {"contact": false, "influence": 0, "power_level": "primordial"}
+        }
+    },
+    "cosmic_powers": {
+        "reality_manipulation": false,
+        "universal_knowledge": false,
+        "cosmic_travel": false,
+        "dimensional_control": false,
+        "time_manipulation": false
+    },
+    "cosmic_communication": {
+        "telepathic_contact": false,
+        "conceptual_communication": false,
+        "reality_messaging": false,
+        "dimensional_signals": false,
+        "universal_language": false
+    },
+    "cosmic_influence": {
+        "reality_alteration": 0,
+        "probability_manipulation": 0,
+        "causal_influence": 0,
+        "temporal_effects": 0,
+        "dimensional_impact": 0
+    },
+    "cosmic_responsibilities": {
+        "universal_balance": 0,
+        "reality_maintenance": 0,
+        "cosmic_order": 0,
+        "dimensional_stability": 0,
+        "temporal_integrity": 0
+    },
+    "cosmic_dangers": {
+        "reality_dissolution": 0,
+        "cosmic_madness": 0,
+        "dimensional_displacement": 0,
+        "temporal_paradox": 0,
+        "existence_erasure": 0
+    },
+    "cosmic_evolution": {
+        "consciousness_expansion": 0,
+        "reality_transcendence": 0,
+        "dimensional_ascension": 0,
+        "cosmic_integration": 0,
+        "universal_unity": 0
+    }
+}

@@ -1,8 +1,14 @@
 {
     "identity": {"$template": "$identity"},
     "hereditary_powers": {
-        "bloodline_name": "unknown",
-        "bloodline_origin": "unknown",
+        "bloodline_name": {
+            "$options": ["unknown", "dragon_blood", "phoenix_heritage", "demon_lineage", "angel_descent", "fae_ancestry", "giant_blood", "elemental_heritage", "divine_lineage", "void_touched"],
+            "$default": "unknown"
+        },
+        "bloodline_origin": {
+            "$options": ["unknown", "ancient_curse", "divine_blessing", "magical_experiment", "planar_exposure", "artifact_influence", "ritual_transformation", "natural_evolution", "crossbreeding"],
+            "$default": "unknown"
+        },
         "bloodline_purity": 100,
         "inherited_abilities": [],
         "dormant_abilities": [],
@@ -17,7 +23,26 @@
     },
     "ancestry": {
         "known_ancestors": [],
-        "ancestor_powers": {},
+        "ancestor_powers": {
+            "first_generation": {
+                "power_level": 0,
+                "known_abilities": [],
+                "legendary_feats": [],
+                "artifacts_left": []
+            },
+            "ancient_ancestors": {
+                "power_level": 0,
+                "mythical_abilities": [],
+                "world_shaping_events": [],
+                "divine_connections": []
+            },
+            "bloodline_founder": {
+                "power_level": 0,
+                "original_abilities": [],
+                "creation_story": "",
+                "founding_purpose": ""
+            }
+        },
         "ancestral_memories": [],
         "ancestral_guidance": false,
         "family_tree_depth": 0
@@ -43,7 +68,10 @@
         "evolution_costs": []
     },
     "bloodline_inheritance": {
-        "inheritance_pattern": "dominant",
+        "inheritance_pattern": {
+            "$options": ["dominant", "recessive", "co_dominant", "sex_linked", "random", "environmental", "magical_dependent", "bloodline_strength_based"],
+            "$default": "dominant"
+        },
         "inheritance_strength": 1.0,
         "can_pass_to_offspring": true,
         "inheritance_modifications": []

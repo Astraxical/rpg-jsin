@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "road_systems": {
+        "road_type": "dirt",
+        "road_quality": "poor",
+        "road_width": 3,
+        "road_capacity": 20,
+        "maintenance_level": "minimal"
+    },
+    "infrastructure": {
+        "road_network": [],
+        "bridges": [],
+        "tunnels": [],
+        "rest_stops": [],
+        "toll_stations": []
+    },
+    "road_construction": {
+        "construction_materials": ["dirt", "stone", "gravel"],
+        "construction_methods": ["manual", "magical"],
+        "construction_cost": 1000,
+        "construction_time": 30,
+        "construction_crew": 10
+    },
+    "road_maintenance": {
+        "maintenance_frequency": 30,
+        "maintenance_cost": 100,
+        "maintenance_crew": 3,
+        "repair_methods": [],
+        "weather_damage": 0.1
+    },
+    "traffic_management": {
+        "traffic_volume": 50,
+        "traffic_rules": [],
+        "speed_limits": 30,
+        "traffic_control": "none",
+        "congestion_level": "low"
+    },
+    "road_safety": {
+        "accident_rate": 0.01,
+        "safety_measures": [],
+        "hazard_warnings": [],
+        "emergency_services": [],
+        "lighting": false
+    },
+    "road_features": {
+        "signage": [],
+        "milestones": [],
+        "waypoints": [],
+        "landmarks": [],
+        "scenic_routes": []
+    },
+    "economic_impact": {
+        "trade_facilitation": 1.2,
+        "economic_development": 1.1,
+        "property_values": 1.0,
+        "tourism_boost": 1.0,
+        "maintenance_costs": 1000
+    }
+}

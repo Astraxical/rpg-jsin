@@ -1,0 +1,73 @@
+{
+    "identity": {"$template": "$identity"},
+    "demonic_presence": {
+        "demonic_contact": false,
+        "corruption_level": 0,
+        "demonic_pacts": [],
+        "infernal_influence": 0,
+        "demonic_attention": 0
+    },
+    "evil_entity_involvement": {
+        "demon_types": {
+            "lesser_demons": {"influence": 0, "contact_frequency": "never", "power_level": "low"},
+            "greater_demons": {"influence": 0, "contact_frequency": "never", "power_level": "high"},
+            "demon_lords": {"influence": 0, "contact_frequency": "never", "power_level": "extreme"},
+            "archdemons": {"influence": 0, "contact_frequency": "never", "power_level": "cosmic"}
+        },
+        "demonic_hierarchy": {},
+        "infernal_politics": {},
+        "demonic_rivalries": [],
+        "demonic_alliances": []
+    },
+    "corruption_effects": {
+        "physical_corruption": {
+            "appearance_changes": [],
+            "physical_mutations": [],
+            "health_degradation": 0,
+            "pain_tolerance": 1.0,
+            "regeneration_corruption": 0
+        },
+        "mental_corruption": {
+            "personality_changes": [],
+            "moral_degradation": 0,
+            "impulse_control": 1.0,
+            "empathy_loss": 0,
+            "sadistic_tendencies": 0
+        },
+        "spiritual_corruption": {
+            "soul_damage": 0,
+            "divine_disconnection": 0,
+            "evil_alignment": 0,
+            "redemption_difficulty": 1.0,
+            "damnation_risk": 0
+        }
+    },
+    "demonic_powers": {
+        "granted_abilities": [],
+        "infernal_magic": [],
+        "corruption_spreading": false,
+        "demonic_summoning": false,
+        "soul_manipulation": false
+    },
+    "demonic_prices": {
+        "soul_fragments": 0,
+        "moral_compromises": [],
+        "service_obligations": [],
+        "corruption_acceptance": 0,
+        "eternal_consequences": []
+    },
+    "resistance_methods": {
+        "divine_protection": [],
+        "holy_artifacts": [],
+        "purification_rituals": [],
+        "exorcism_procedures": [],
+        "willpower_resistance": 0
+    },
+    "demonic_consequences": {
+        "social_ostracism": 0,
+        "divine_punishment": [],
+        "karmic_debt": 0,
+        "afterlife_implications": [],
+        "generational_curses": []
+    }
+}

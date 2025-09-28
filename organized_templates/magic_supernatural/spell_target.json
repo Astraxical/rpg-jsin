@@ -1,0 +1,76 @@
+{
+    "identity": {"$template": "$identity"},
+    "target_types": {
+        "single_target": {
+            "target_precision": "exact",
+            "targeting_difficulty": "easy",
+            "power_concentration": 1.0,
+            "collateral_damage": 0,
+            "friendly_fire_risk": 0
+        },
+        "multiple_targets": {
+            "target_limit": 5,
+            "targeting_difficulty": "moderate",
+            "power_distribution": "equal",
+            "selection_method": "manual",
+            "coordination_required": true
+        },
+        "area_targets": {
+            "area_shape": "circle",
+            "area_size": 10,
+            "targeting_difficulty": "easy",
+            "discrimination": false,
+            "edge_effects": "gradual"
+        },
+        "chain_targets": {
+            "chain_length": 3,
+            "chain_range": 5,
+            "power_degradation": 0.2,
+            "targeting_intelligence": "basic",
+            "chain_breaking": 0.1
+        }
+    },
+    "valid_targets": {
+        "living_creatures": true,
+        "undead_creatures": true,
+        "constructs": false,
+        "objects": false,
+        "energy": false,
+        "concepts": false
+    },
+    "targeting_restrictions": {
+        "line_of_sight": true,
+        "range_limitations": true,
+        "size_restrictions": {},
+        "type_restrictions": [],
+        "condition_requirements": []
+    },
+    "target_selection": {
+        "selection_method": "visual",
+        "targeting_aids": [],
+        "automatic_targeting": false,
+        "target_memory": false,
+        "predictive_targeting": false
+    },
+    "target_resistance": {
+        "resistance_types": [],
+        "resistance_calculation": "standard",
+        "penetration_methods": [],
+        "resistance_feedback": true,
+        "adaptive_resistance": false
+    },
+    "targeting_effects": {
+        "target_marking": false,
+        "target_tracking": false,
+        "target_analysis": false,
+        "target_vulnerability": {},
+        "target_enhancement": {}
+    },
+    "targeting_errors": {
+        "miss_chance": 0.05,
+        "wrong_target": 0.02,
+        "partial_effect": 0.1,
+        "targeting_feedback": true,
+        "error_consequences": []
+    }
+}

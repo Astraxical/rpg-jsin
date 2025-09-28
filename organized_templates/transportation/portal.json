@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "portal_system": {
+        "portal_type": "magical",
+        "portal_stability": 100,
+        "portal_range": 1000,
+        "portal_capacity": 10,
+        "portal_duration": 3600
+    },
+    "permanent_portals": {
+        "portal_network": [],
+        "portal_hubs": [],
+        "portal_maintenance": {},
+        "portal_security": {},
+        "access_control": []
+    },
+    "portal_creation": {
+        "creation_method": "spell",
+        "creation_cost": 1000,
+        "creation_time": 300,
+        "creation_requirements": [],
+        "creation_skill": 10
+    },
+    "portal_travel": {
+        "travel_time": "instant",
+        "travel_safety": 95,
+        "travel_comfort": 80,
+        "travel_cost": 100,
+        "travel_restrictions": []
+    },
+    "portal_destinations": {
+        "known_destinations": [],
+        "destination_accuracy": 95,
+        "destination_safety": {},
+        "destination_permissions": {},
+        "forbidden_destinations": []
+    },
+    "portal_hazards": {
+        "portal_instability": 0.05,
+        "dimensional_drift": 0.02,
+        "portal_collapse": 0.01,
+        "hostile_interception": 0.03,
+        "magical_interference": 0.1
+    },
+    "portal_technology": {
+        "portal_anchors": [],
+        "stabilization_devices": [],
+        "portal_keys": [],
+        "portal_sensors": [],
+        "emergency_shutoffs": []
+    },
+    "portal_magic": {
+        "portal_spells": [],
+        "dimensional_magic": [],
+        "spatial_manipulation": [],
+        "planar_connections": [],
+        "portal_enchantments": []
+    }
+}

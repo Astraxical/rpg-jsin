@@ -1,16 +1,28 @@
 {
     "identity": {"$template": "$identity"},
     "ritual_complexity": {
-        "complexity_level": "basic",
+        "complexity_level": {
+            "$options": ["basic", "intermediate", "advanced", "expert", "master", "legendary", "mythical"],
+            "$default": "basic"
+        },
         "participant_count": 1,
         "preparation_time": 60,
         "casting_time": 300,
         "components_required": 5
     },
     "magical_rituals": {
-        "ritual_type": "enhancement",
-        "power_source": "personal_mana",
-        "ritual_focus": "circle",
+        "ritual_type": {
+            "$options": ["enhancement", "summoning", "divination", "healing", "protection", "transformation", "banishment", "creation", "destruction"],
+            "$default": "enhancement"
+        },
+        "power_source": {
+            "$options": ["personal_mana", "ley_lines", "divine_power", "elemental_energy", "life_force", "group_energy", "artifact_power", "planar_energy"],
+            "$default": "personal_mana"
+        },
+        "ritual_focus": {
+            "$options": ["circle", "altar", "artifact", "natural_formation", "architectural_structure", "living_being", "celestial_body"],
+            "$default": "circle"
+        },
         "success_conditions": [],
         "failure_consequences": []
     },
@@ -81,7 +93,23 @@
     },
     "ritual_variations": {
         "power_variations": [],
-        "component_substitutions": {},
+        "component_substitutions": {
+            "material_alternatives": {
+                "candles": ["torches", "magical_lights", "bioluminescent_fungi"],
+                "incense": ["burning_herbs", "aromatic_oils", "magical_vapors"],
+                "crystals": ["gemstones", "magical_stones", "elemental_shards"]
+            },
+            "symbolic_alternatives": {
+                "circles": ["squares", "triangles", "natural_formations"],
+                "symbols": ["runes", "hieroglyphs", "elemental_marks"],
+                "patterns": ["geometric", "organic", "celestial"]
+            },
+            "temporal_alternatives": {
+                "moon_phases": ["new_moon", "full_moon", "eclipse"],
+                "times": ["dawn", "noon", "dusk", "midnight"],
+                "seasons": ["spring", "summer", "autumn", "winter"]
+            }
+        },
         "timing_alternatives": [],
         "location_adaptations": [],
         "participant_modifications": []

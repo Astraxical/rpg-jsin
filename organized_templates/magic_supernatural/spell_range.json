@@ -1,0 +1,87 @@
+{
+    "identity": {"$template": "$identity"},
+    "spell_range_categories": {
+        "touch": {
+            "base_range": 0,
+            "range_modifier": 0,
+            "accuracy_bonus": 0.2,
+            "power_bonus": 0.1,
+            "risk_factor": 0.8
+        },
+        "close": {
+            "base_range": 5,
+            "range_modifier": 0,
+            "accuracy_bonus": 0.1,
+            "power_bonus": 0.05,
+            "risk_factor": 0.4
+        },
+        "medium": {
+            "base_range": 30,
+            "range_modifier": 0,
+            "accuracy_bonus": 0,
+            "power_bonus": 0,
+            "risk_factor": 0.2
+        },
+        "long": {
+            "base_range": 100,
+            "range_modifier": 0,
+            "accuracy_bonus": -0.1,
+            "power_bonus": -0.05,
+            "risk_factor": 0.1
+        },
+        "extreme": {
+            "base_range": 500,
+            "range_modifier": 0,
+            "accuracy_bonus": -0.3,
+            "power_bonus": -0.2,
+            "risk_factor": 0.05
+        }
+    },
+    "area_effects": {
+        "point_target": {
+            "area_size": 0,
+            "target_precision": "exact",
+            "collateral_damage": 0,
+            "friendly_fire_risk": 0
+        },
+        "small_area": {
+            "area_size": 5,
+            "target_precision": "approximate",
+            "collateral_damage": 0.1,
+            "friendly_fire_risk": 0.1
+        },
+        "medium_area": {
+            "area_size": 15,
+            "target_precision": "general",
+            "collateral_damage": 0.3,
+            "friendly_fire_risk": 0.3
+        },
+        "large_area": {
+            "area_size": 50,
+            "target_precision": "broad",
+            "collateral_damage": 0.6,
+            "friendly_fire_risk": 0.6
+        }
+    },
+    "range_modifiers": {
+        "caster_skill": 0,
+        "spell_focus": 0,
+        "environmental_factors": {},
+        "magical_amplification": 1.0,
+        "range_enhancement": []
+    },
+    "targeting_systems": {
+        "line_of_sight": true,
+        "indirect_targeting": false,
+        "area_targeting": true,
+        "multi_targeting": false,
+        "homing_capability": false
+    },
+    "range_limitations": {
+        "physical_barriers": true,
+        "magical_barriers": true,
+        "dimensional_barriers": true,
+        "range_decay": 0.1,
+        "accuracy_degradation": 0.2
+    }
+}

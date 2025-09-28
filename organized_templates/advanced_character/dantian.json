@@ -27,7 +27,10 @@
         }
     },
     "cultivation_levels": {
-        "current_stage": "foundation_establishment",
+        "current_stage": {
+            "$options": ["foundation_establishment", "qi_condensation", "core_formation", "nascent_soul", "soul_transformation", "void_refinement", "body_integration", "mahayana", "tribulation_transcendence"],
+            "$default": "foundation_establishment"
+        },
         "stage_progress": 0,
         "breakthrough_requirements": [],
         "cultivation_bottlenecks": [],
@@ -36,7 +39,10 @@
     "dantian_connections": {
         "inter_dantian_flow": false,
         "connection_strength": 0,
-        "energy_circulation": "basic",
+        "energy_circulation": {
+            "$options": ["basic", "small_circulation", "great_circulation", "reverse_circulation", "chaotic_circulation", "perfect_circulation"],
+            "$default": "basic"
+        },
         "circulation_efficiency": 1.0
     },
     "cultivation_techniques": {

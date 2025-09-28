@@ -1,0 +1,67 @@
+{
+    "identity": {"$template": "$identity"},
+    "natural_entity_involvement": {
+        "spirit_contact": false,
+        "nature_affinity": 0,
+        "environmental_harmony": 50,
+        "natural_communication": false,
+        "ecosystem_integration": 0
+    },
+    "spirit_types": {
+        "forest_spirits": {
+            "tree_spirits": {"relationship": "neutral", "communication": false, "blessing": false},
+            "woodland_guardians": {"relationship": "neutral", "communication": false, "protection": false},
+            "nature_elementals": {"relationship": "neutral", "communication": false, "cooperation": false}
+        },
+        "water_spirits": {
+            "river_spirits": {"relationship": "neutral", "communication": false, "blessing": false},
+            "lake_guardians": {"relationship": "neutral", "communication": false, "protection": false},
+            "ocean_entities": {"relationship": "neutral", "communication": false, "cooperation": false}
+        },
+        "earth_spirits": {
+            "mountain_spirits": {"relationship": "neutral", "communication": false, "blessing": false},
+            "stone_guardians": {"relationship": "neutral", "communication": false, "protection": false},
+            "cave_entities": {"relationship": "neutral", "communication": false, "cooperation": false}
+        },
+        "sky_spirits": {
+            "wind_spirits": {"relationship": "neutral", "communication": false, "blessing": false},
+            "storm_guardians": {"relationship": "neutral", "communication": false, "protection": false},
+            "cloud_entities": {"relationship": "neutral", "communication": false, "cooperation": false}
+        }
+    },
+    "nature_magic": {
+        "druidic_abilities": [],
+        "plant_communication": false,
+        "animal_communication": false,
+        "weather_influence": false,
+        "natural_healing": false
+    },
+    "environmental_responsibilities": {
+        "conservation_duties": [],
+        "ecosystem_protection": 0,
+        "pollution_prevention": 0,
+        "wildlife_guardianship": 0,
+        "natural_balance": 50
+    },
+    "nature_blessings": {
+        "fertility_blessings": [],
+        "growth_enhancement": 1.0,
+        "harvest_abundance": 1.0,
+        "weather_favor": 0,
+        "natural_protection": 0
+    },
+    "spirit_communication": {
+        "communication_methods": [],
+        "language_understanding": [],
+        "telepathic_connection": false,
+        "empathic_link": false,
+        "symbolic_communication": false
+    },
+    "natural_harmony": {
+        "ecosystem_balance": 50,
+        "seasonal_attunement": 50,
+        "elemental_balance": 50,
+        "life_cycle_respect": 50,
+        "natural_law_adherence": 50
+    }
+}

@@ -1,0 +1,75 @@
+{
+    "identity": {"$template": "$identity"},
+    "duration_categories": {
+        "instantaneous": {
+            "duration": 0,
+            "effect_permanence": false,
+            "lingering_effects": [],
+            "immediate_impact": true,
+            "duration_modifiers": 0
+        },
+        "concentration": {
+            "base_duration": 600,
+            "concentration_required": true,
+            "interruption_vulnerability": 0.8,
+            "maximum_duration": 3600,
+            "fatigue_accumulation": 0.1
+        },
+        "short_term": {
+            "base_duration": 60,
+            "duration_variance": 0.2,
+            "extension_possible": true,
+            "early_termination": true,
+            "duration_stability": 0.9
+        },
+        "medium_term": {
+            "base_duration": 3600,
+            "duration_variance": 0.1,
+            "extension_possible": false,
+            "early_termination": false,
+            "duration_stability": 0.95
+        },
+        "long_term": {
+            "base_duration": 86400,
+            "duration_variance": 0.05,
+            "extension_possible": false,
+            "early_termination": false,
+            "duration_stability": 0.98
+        },
+        "permanent": {
+            "duration": -1,
+            "dispel_resistance": 0.9,
+            "natural_decay": 0.001,
+            "maintenance_required": false,
+            "permanence_conditions": []
+        }
+    },
+    "duration_modifiers": {
+        "caster_skill": 0,
+        "spell_power": 0,
+        "material_components": {},
+        "environmental_factors": {},
+        "target_resistance": 0
+    },
+    "duration_effects": {
+        "effect_degradation": {},
+        "power_fluctuation": {},
+        "stability_changes": {},
+        "side_effect_accumulation": {},
+        "termination_effects": []
+    },
+    "duration_control": {
+        "early_dismissal": true,
+        "duration_extension": false,
+        "effect_suspension": false,
+        "duration_transfer": false,
+        "temporal_anchoring": false
+    },
+    "duration_interactions": {
+        "spell_stacking": "limited",
+        "duration_conflicts": [],
+        "temporal_interference": 0.1,
+        "duration_synchronization": false,
+        "cascade_effects": []
+    }
+}

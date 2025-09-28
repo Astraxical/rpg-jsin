@@ -1,0 +1,101 @@
+{
+    "identity": {"$template": "$identity"},
+    "personal_goals": {
+        "short_term_goals": [],
+        "long_term_goals": [],
+        "life_ambitions": [],
+        "goal_priorities": {
+            "survival": 100,
+            "family": 80,
+            "career": 60,
+            "wealth": 40,
+            "fame": 20,
+            "knowledge": 50,
+            "power": 30,
+            "love": 70
+        },
+        "goal_progress": {
+            "daily_progress": 0,
+            "weekly_progress": 0,
+            "monthly_progress": 0,
+            "yearly_progress": 0,
+            "lifetime_progress": 0
+        }
+    },
+    "motivations": {
+        "primary_motivations": [],
+        "secondary_motivations": [],
+        "motivation_strength": {
+            "fear_based": 0,
+            "desire_based": 0,
+            "duty_based": 0,
+            "curiosity_based": 0,
+            "revenge_based": 0,
+            "love_based": 0,
+            "survival_based": 0,
+            "achievement_based": 0
+        },
+        "motivation_conflicts": [],
+        "motivation_evolution": []
+    },
+    "goal_categories": {
+        "survival_goals": [],
+        "social_goals": [],
+        "achievement_goals": [],
+        "material_goals": [],
+        "spiritual_goals": []
+    },
+    "goal_pursuit": {
+        "planning_ability": 60,
+        "persistence_level": 70,
+        "resource_allocation": {
+            "time_allocation": {
+                "work": 0.4,
+                "family": 0.3,
+                "personal_goals": 0.2,
+                "leisure": 0.1
+            },
+            "money_allocation": {
+                "necessities": 0.6,
+                "goals": 0.2,
+                "savings": 0.1,
+                "luxury": 0.1
+            },
+            "energy_allocation": {
+                "primary_goals": 0.5,
+                "secondary_goals": 0.3,
+                "maintenance": 0.2
+            }
+        },
+        "obstacle_handling": 50,
+        "goal_adaptation": 40
+    },
+    "success_metrics": {
+        "progress_tracking": {},
+        "milestone_recognition": [],
+        "success_celebration": [],
+        "failure_response": [],
+        "goal_reassessment": 30
+    },
+    "external_influences": {
+        "social_pressure": 30,
+        "family_expectations": 50,
+        "cultural_influences": 40,
+        "economic_factors": 60,
+        "environmental_constraints": 20
+    },
+    "goal_conflicts": {
+        "internal_conflicts": [],
+        "external_obstacles": [],
+        "resource_limitations": [],
+        "time_constraints": [],
+        "moral_dilemmas": []
+    },
+    "goal_sharing": {
+        "shared_goals": [],
+        "goal_communication": 50,
+        "collaboration_willingness": 60,
+        "goal_secrecy": 30,
+        "mentorship_seeking": 40
+    }
+}

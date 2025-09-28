@@ -1,0 +1,45 @@
+{
+    "identity": {"$template": "$identity"},
+    "resource_costs": {
+        "material_costs": {},
+        "tool_wear_costs": {},
+        "facility_usage_costs": {},
+        "energy_costs": {},
+        "labor_costs": {}
+    },
+    "cost_efficiency": {
+        "material_efficiency": 1.0,
+        "waste_reduction": 0,
+        "bulk_discounts": {},
+        "skill_cost_reduction": 0,
+        "technology_savings": 0
+    },
+    "economic_factors": {
+        "market_prices": {},
+        "supply_demand": {},
+        "seasonal_variations": {},
+        "quality_premiums": {},
+        "rarity_multipliers": {}
+    },
+    "cost_optimization": {
+        "cost_analysis": {},
+        "alternative_materials": {},
+        "process_optimization": {},
+        "supplier_negotiation": {},
+        "bulk_purchasing": {}
+    },
+    "hidden_costs": {
+        "setup_costs": 0,
+        "maintenance_costs": 0,
+        "storage_costs": 0,
+        "transportation_costs": 0,
+        "insurance_costs": 0
+    },
+    "cost_tracking": {
+        "cost_history": [],
+        "cost_trends": {},
+        "profitability_analysis": {},
+        "break_even_points": {},
+        "roi_calculations": {}
+    }
+}

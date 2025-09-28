@@ -1,0 +1,116 @@
+{
+    "identity": {"$template": "$identity"},
+    "raw_materials": {
+        "agricultural_products": {
+            "grains": {"wheat": 0, "barley": 0, "oats": 0, "rice": 0},
+            "livestock": {"cattle": 0, "sheep": 0, "pigs": 0, "poultry": 0},
+            "produce": {"vegetables": 0, "fruits": 0, "herbs": 0, "spices": 0},
+            "processed_foods": {"flour": 0, "bread": 0, "cheese": 0, "preserved_meat": 0}
+        },
+        "mineral_resources": {
+            "base_metals": {"iron": 0, "copper": 0, "tin": 0, "lead": 0},
+            "precious_metals": {"gold": 0, "silver": 0, "platinum": 0},
+            "gemstones": {"diamonds": 0, "rubies": 0, "emeralds": 0, "sapphires": 0},
+            "building_materials": {"stone": 0, "marble": 0, "clay": 0, "sand": 0}
+        },
+        "organic_materials": {
+            "textiles": {"wool": 0, "cotton": 0, "silk": 0, "linen": 0},
+            "wood_products": {"lumber": 0, "charcoal": 0, "paper": 0, "furniture": 0},
+            "animal_products": {"leather": 0, "fur": 0, "bone": 0, "ivory": 0},
+            "magical_components": {"herbs": 0, "crystals": 0, "essences": 0, "reagents": 0}
+        }
+    },
+    "commodity_trading": {
+        "market_prices": {},
+        "price_volatility": {},
+        "trading_volumes": {
+            "daily_volume": {
+                "wheat": 1000,
+                "iron": 500,
+                "gold": 10,
+                "wool": 200,
+                "lumber": 800
+            },
+            "weekly_trends": {
+                "increasing": ["seasonal_goods"],
+                "decreasing": ["winter_items"],
+                "stable": ["basic_necessities"]
+            },
+            "market_liquidity": {
+                "high": ["grains", "basic_metals"],
+                "medium": ["crafted_goods", "textiles"],
+                "low": ["precious_metals", "rare_materials"]
+            }
+        },
+        "seasonal_patterns": {
+            "spring": {
+                "high_demand": ["seeds", "farming_tools", "livestock"],
+                "low_demand": ["preserved_foods", "winter_clothing"],
+                "price_trends": "increasing_for_agricultural"
+            },
+            "summer": {
+                "high_demand": ["fresh_produce", "travel_supplies"],
+                "low_demand": ["heating_materials", "heavy_clothing"],
+                "price_trends": "peak_for_perishables"
+            },
+            "autumn": {
+                "high_demand": ["preservation_materials", "harvest_tools"],
+                "low_demand": ["summer_goods", "cooling_items"],
+                "price_trends": "declining_for_fresh_goods"
+            },
+            "winter": {
+                "high_demand": ["fuel", "warm_clothing", "preserved_foods"],
+                "low_demand": ["fresh_produce", "outdoor_equipment"],
+                "price_trends": "premium_for_essentials"
+            }
+        },
+        "supply_sources": {
+            "local_production": {
+                "percentage": 60,
+                "reliability": 0.8,
+                "quality": "standard",
+                "cost_efficiency": 1.0
+            },
+            "regional_trade": {
+                "percentage": 30,
+                "reliability": 0.7,
+                "quality": "variable",
+                "cost_efficiency": 1.2
+            },
+            "international_import": {
+                "percentage": 10,
+                "reliability": 0.6,
+                "quality": "premium",
+                "cost_efficiency": 1.8
+            }
+        }
+    },
+    "quality_standards": {
+        "grading_systems": {},
+        "quality_certifications": [],
+        "inspection_processes": [],
+        "quality_premiums": {},
+        "quality_penalties": {}
+    },
+    "storage_logistics": {
+        "storage_requirements": {},
+        "preservation_methods": {},
+        "storage_costs": {},
+        "spoilage_rates": {},
+        "inventory_turnover": {}
+    },
+    "commodity_exchanges": {
+        "trading_platforms": [],
+        "futures_markets": false,
+        "spot_markets": true,
+        "contract_specifications": {},
+        "settlement_methods": []
+    },
+    "resource_economics": {
+        "extraction_costs": {},
+        "processing_costs": {},
+        "transportation_costs": {},
+        "market_access": {},
+        "value_chains": {}
+    }
+}

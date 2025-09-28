@@ -1,0 +1,61 @@
+{
+    "identity": {"$template": "$identity"},
+    "insurance_coverage": {
+        "coverage_types": {
+            "property_insurance": {"coverage_amount": 0, "premium": 0, "deductible": 0},
+            "life_insurance": {"coverage_amount": 0, "premium": 0, "beneficiaries": []},
+            "health_insurance": {"coverage_amount": 0, "premium": 0, "coverage_scope": []},
+            "trade_insurance": {"coverage_amount": 0, "premium": 0, "covered_routes": []},
+            "magical_insurance": {"coverage_amount": 0, "premium": 0, "magical_risks": []}
+        }
+    },
+    "risk_management": {
+        "risk_assessment": {},
+        "risk_mitigation": [],
+        "risk_monitoring": {},
+        "claim_history": [],
+        "risk_rating": "standard"
+    },
+    "insurance_providers": {
+        "insurance_companies": [],
+        "guild_insurance": [],
+        "mutual_insurance": [],
+        "government_insurance": [],
+        "magical_insurance": []
+    },
+    "policy_terms": {
+        "policy_duration": 365,
+        "coverage_limits": {},
+        "exclusions": [],
+        "conditions": [],
+        "renewal_terms": {}
+    },
+    "claims_process": {
+        "claim_procedures": [],
+        "documentation_requirements": [],
+        "investigation_process": [],
+        "settlement_methods": [],
+        "dispute_resolution": []
+    },
+    "premium_calculation": {
+        "base_premium": 0,
+        "risk_factors": {},
+        "discount_factors": {},
+        "payment_schedule": "annual",
+        "premium_adjustments": {}
+    },
+    "insurance_benefits": {
+        "financial_protection": true,
+        "risk_transfer": true,
+        "peace_of_mind": true,
+        "business_continuity": true,
+        "legal_compliance": false
+    },
+    "specialized_coverage": {
+        "adventure_insurance": false,
+        "magical_accident_coverage": false,
+        "curse_protection": false,
+        "dimensional_travel_insurance": false,
+        "artifact_insurance": false
+    }
+}

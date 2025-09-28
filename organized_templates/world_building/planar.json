@@ -26,17 +26,65 @@
     },
     "planar_travel": {
         "travel_methods": ["portal", "spell", "artifact", "natural_gateway"],
-        "travel_difficulty": {},
-        "travel_risks": {},
-        "travel_costs": {},
+        "travel_difficulty": {
+            "material_to_elemental": "hard",
+            "material_to_outer": "extreme",
+            "elemental_to_elemental": "moderate",
+            "within_plane": "easy",
+            "energy_planes": "impossible"
+        },
+        "travel_risks": {
+            "dimensional_displacement": 0.1,
+            "planar_adaptation_failure": 0.2,
+            "hostile_entity_encounter": 0.3,
+            "environmental_hazards": 0.4,
+            "temporal_distortion": 0.05
+        },
+        "travel_costs": {
+            "mana_cost": 100,
+            "material_components": 500,
+            "time_investment": 24,
+            "risk_factor": "high",
+            "preparation_required": true
+        },
         "travel_restrictions": []
     },
     "planar_effects": {
-        "environmental_effects": {},
-        "magical_modifications": {},
-        "physical_alterations": {},
-        "mental_influences": {},
-        "spiritual_impacts": {}
+        "environmental_effects": {
+            "temperature_extremes": "varies_by_plane",
+            "atmospheric_changes": "plane_dependent",
+            "gravity_alterations": "possible",
+            "time_flow_changes": "common",
+            "physics_variations": "frequent"
+        },
+        "magical_modifications": {
+            "spell_power_changes": "varies",
+            "magic_school_enhancement": {},
+            "spell_failure_rates": {},
+            "mana_regeneration": "altered",
+            "magical_item_effects": "modified"
+        },
+        "physical_alterations": {
+            "size_changes": "rare",
+            "strength_modifications": "possible",
+            "appearance_shifts": "uncommon",
+            "sensory_changes": "frequent",
+            "movement_alterations": "common"
+        },
+        "mental_influences": {
+            "emotion_amplification": "plane_specific",
+            "thought_clarity": "varies",
+            "memory_effects": "possible",
+            "personality_shifts": "rare",
+            "mental_resistance": "altered"
+        },
+        "spiritual_impacts": {
+            "soul_resonance": "strong",
+            "divine_connection": "enhanced_or_blocked",
+            "spiritual_growth": "accelerated",
+            "karmic_effects": "amplified",
+            "afterlife_preparation": "influenced"
+        }
     },
     "planar_inhabitants": {
         "native_beings": {},

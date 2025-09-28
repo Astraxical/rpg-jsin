@@ -1,0 +1,45 @@
+{
+    "identity": {"$template": "$identity"},
+    "critical_success": {
+        "critical_chance": 0.05,
+        "critical_multiplier": 2.0,
+        "critical_triggers": [],
+        "critical_conditions": [],
+        "critical_bonuses": {}
+    },
+    "masterwork_creation": {
+        "masterwork_chance": 0.01,
+        "masterwork_requirements": [],
+        "masterwork_bonuses": {},
+        "masterwork_recognition": false,
+        "masterwork_value": 5.0
+    },
+    "critical_effects": {
+        "quality_enhancement": 1.5,
+        "durability_bonus": 1.3,
+        "special_properties": [],
+        "aesthetic_improvement": true,
+        "efficiency_bonus": 1.2
+    },
+    "inspiration_system": {
+        "inspiration_points": 0,
+        "inspiration_sources": [],
+        "inspiration_effects": {},
+        "inspiration_duration": 0,
+        "inspiration_stacking": false
+    },
+    "perfect_conditions": {
+        "optimal_environment": {},
+        "perfect_materials": {},
+        "ideal_tools": {},
+        "master_techniques": {},
+        "divine_blessing": false
+    },
+    "critical_mastery": {
+        "mastery_level": 0,
+        "critical_control": 0,
+        "consistency_improvement": 0,
+        "critical_prediction": false,
+        "legendary_crafting": false
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "vertical_transportation": {
+        "elevator_type": "pulley_system",
+        "lift_capacity": 500,
+        "maximum_height": 50,
+        "operation_method": "manual",
+        "safety_rating": "basic"
+    },
+    "elevator_mechanism": {
+        "power_source": "manual_labor",
+        "lifting_system": "rope_and_pulley",
+        "counterweight": true,
+        "control_system": "manual",
+        "emergency_brake": false
+    },
+    "elevator_construction": {
+        "shaft_construction": "stone",
+        "platform_material": "wood",
+        "guide_rails": "wooden",
+        "safety_barriers": "minimal",
+        "construction_cost": 5000
+    },
+    "operation_requirements": {
+        "operator_skill": 3,
+        "maintenance_crew": 2,
+        "operation_time": "daylight_hours",
+        "weather_restrictions": ["high_winds", "storms"],
+        "load_restrictions": 400
+    },
+    "elevator_safety": {
+        "safety_inspections": 30,
+        "accident_rate": 0.05,
+        "emergency_procedures": [],
+        "safety_equipment": ["ropes", "hooks"],
+        "operator_training": 7
+    },
+    "maintenance_requirements": {
+        "daily_inspection": true,
+        "rope_replacement": 90,
+        "pulley_maintenance": 30,
+        "platform_repair": 180,
+        "safety_checks": 7
+    },
+    "usage_applications": {
+        "cargo_transport": true,
+        "personnel_transport": true,
+        "construction_aid": true,
+        "military_applications": false,
+        "emergency_evacuation": false
+    },
+    "operational_limitations": {
+        "weather_dependency": true,
+        "daylight_operation": true,
+        "skilled_operator_required": true,
+        "regular_maintenance": true,
+        "load_limitations": true
+    }
+}

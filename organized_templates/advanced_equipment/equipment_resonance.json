@@ -3,30 +3,108 @@
     "equipment_synergy": {
         "resonance_level": 0,
         "compatibility_rating": 50,
-        "synergy_bonuses": {},
+        "synergy_bonuses": {
+            "damage_bonus": 0,
+            "defense_bonus": 0,
+            "magical_power": 0,
+            "efficiency_bonus": 0,
+            "special_effects": []
+        },
         "harmonic_frequency": 1.0,
         "resonance_stability": 100
     },
     "equipment_compatibility": {
-        "material_harmony": {},
-        "magical_alignment": {},
-        "elemental_balance": {},
-        "crafting_origin": {},
-        "age_compatibility": {}
+        "material_harmony": {
+            "metal_metal": 0.9,
+            "metal_wood": 0.6,
+            "metal_stone": 0.7,
+            "wood_wood": 0.8,
+            "organic_organic": 0.9
+        },
+        "magical_alignment": {
+            "arcane_arcane": 0.9,
+            "divine_divine": 0.9,
+            "arcane_divine": 0.3,
+            "elemental_elemental": 0.8,
+            "neutral_any": 0.7
+        },
+        "elemental_balance": {
+            "fire_fire": 0.9,
+            "fire_water": 0.1,
+            "earth_air": 0.2,
+            "complementary": 0.8,
+            "neutral": 0.6
+        },
+        "crafting_origin": {
+            "same_crafter": 0.9,
+            "same_school": 0.7,
+            "same_region": 0.6,
+            "same_era": 0.5,
+            "different_all": 0.3
+        },
+        "age_compatibility": {
+            "ancient_ancient": 0.8,
+            "modern_modern": 0.7,
+            "ancient_modern": 0.4,
+            "timeless": 1.0,
+            "temporal_mismatch": 0.2
+        }
     },
     "resonance_effects": {
-        "stat_amplification": {},
-        "ability_enhancement": {},
+        "stat_amplification": {
+            "strength_bonus": 0,
+            "dexterity_bonus": 0,
+            "intelligence_bonus": 0,
+            "wisdom_bonus": 0,
+            "constitution_bonus": 0
+        },
+        "ability_enhancement": {
+            "skill_bonuses": {},
+            "spell_power": 0,
+            "critical_chance": 0,
+            "resistance_bonus": 0,
+            "speed_bonus": 0
+        },
         "new_combinations": [],
         "emergent_properties": [],
         "synergy_abilities": []
     },
     "resonance_patterns": {
-        "two_item_synergy": {},
-        "three_item_harmony": {},
-        "full_set_resonance": {},
-        "cross_category_synergy": {},
-        "elemental_resonance": {}
+        "two_item_synergy": {
+            "weapon_armor": 0.8,
+            "weapon_accessory": 0.6,
+            "armor_accessory": 0.7,
+            "ring_ring": 0.9,
+            "complementary_items": 0.8
+        },
+        "three_item_harmony": {
+            "weapon_armor_shield": 0.9,
+            "jewelry_set": 0.8,
+            "elemental_trio": 0.9,
+            "crafted_set": 0.8,
+            "thematic_group": 0.7
+        },
+        "full_set_resonance": {
+            "complete_armor_set": 1.0,
+            "matched_jewelry": 0.9,
+            "crafter_signature": 0.95,
+            "legendary_collection": 1.2,
+            "artifact_ensemble": 1.5
+        },
+        "cross_category_synergy": {
+            "weapon_magic_focus": 0.8,
+            "armor_mobility_item": 0.6,
+            "utility_combat_mix": 0.7,
+            "defensive_offensive": 0.8,
+            "magical_mundane": 0.5
+        },
+        "elemental_resonance": {
+            "fire_items": 0.9,
+            "water_items": 0.9,
+            "earth_items": 0.9,
+            "air_items": 0.9,
+            "mixed_elements": 0.4
+        }
     },
     "resonance_development": {
         "attunement_time": 0,
@@ -38,7 +116,13 @@
     "resonance_disruption": {
         "conflicting_items": [],
         "interference_sources": [],
-        "disruption_effects": {},
+        "disruption_effects": {
+            "resonance_reduction": 0.5,
+            "stability_loss": 0.3,
+            "harmonic_interference": 0.4,
+            "synergy_cancellation": 0.6,
+            "frequency_distortion": 0.2
+        },
         "stability_threats": [],
         "resonance_decay": 0
     },

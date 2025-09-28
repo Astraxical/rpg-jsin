@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "shop_ownership": {
+        "owner_id": null,
+        "shop_name": "unnamed_shop",
+        "shop_type": "general",
+        "ownership_duration": 0,
+        "shop_license": false
+    },
+    "shop_inventory": {
+        "inventory_slots": 50,
+        "current_items": [],
+        "item_categories": [],
+        "stock_levels": {},
+        "restock_schedule": {}
+    },
+    "shop_economics": {
+        "startup_cost": 10000,
+        "operating_costs": 100,
+        "profit_margins": {},
+        "daily_revenue": 0,
+        "tax_obligations": {}
+    },
+    "shop_management": {
+        "opening_hours": {"start": 8, "end": 18},
+        "staff_count": 1,
+        "automation_level": 0,
+        "customer_service": 70,
+        "inventory_management": 60
+    },
+    "shop_location": {
+        "location_type": "market_district",
+        "foot_traffic": 50,
+        "competition_level": "moderate",
+        "rent_cost": 500,
+        "location_benefits": {}
+    },
+    "customer_relations": {
+        "customer_base": [],
+        "customer_satisfaction": 70,
+        "loyalty_programs": [],
+        "customer_feedback": [],
+        "repeat_customers": 30
+    },
+    "shop_features": {
+        "shop_decorations": [],
+        "security_measures": [],
+        "storage_capacity": 1000,
+        "display_quality": 60,
+        "accessibility": 80
+    },
+    "shop_reputation": {
+        "reputation_score": 50,
+        "quality_rating": 70,
+        "service_rating": 60,
+        "price_rating": 50,
+        "reliability_rating": 80
+    }
+}

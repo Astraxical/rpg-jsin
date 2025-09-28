@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "religious_systems": {
+        "dominant_religion": "unknown",
+        "religious_diversity": 50,
+        "religious_freedom": 80,
+        "state_religion": false,
+        "religious_influence": 60
+    },
+    "deities": {
+        "pantheon_size": 0,
+        "active_deities": [],
+        "dormant_deities": [],
+        "fallen_deities": [],
+        "divine_hierarchy": {}
+    },
+    "religious_practices": {
+        "worship_methods": [],
+        "prayer_frequency": "daily",
+        "religious_ceremonies": [],
+        "pilgrimage_sites": [],
+        "sacred_texts": []
+    },
+    "religious_organization": {
+        "clergy_structure": [],
+        "religious_orders": [],
+        "temple_hierarchy": [],
+        "religious_education": [],
+        "missionary_activities": []
+    },
+    "divine_intervention": {
+        "divine_manifestations": "rare",
+        "miracle_frequency": "very_rare",
+        "divine_communication": "indirect",
+        "prophetic_visions": "uncommon",
+        "divine_punishment": "rare"
+    },
+    "religious_conflicts": {
+        "sectarian_divisions": [],
+        "religious_wars": [],
+        "heretical_movements": [],
+        "religious_persecution": [],
+        "interfaith_relations": {}
+    },
+    "sacred_locations": {
+        "temples": [],
+        "shrines": [],
+        "holy_sites": [],
+        "consecrated_ground": [],
+        "forbidden_places": []
+    },
+    "religious_magic": {
+        "divine_magic": true,
+        "clerical_spells": [],
+        "religious_artifacts": [],
+        "blessed_items": [],
+        "cursed_objects": []
+    }
+}

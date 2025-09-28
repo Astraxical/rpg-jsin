@@ -252,18 +252,34 @@
         },
         "advanced_npc": {
             "description": "Advanced NPC systems and AI",
-            "count": 2,
+            "count": 10,
             "templates": [
                 "npc_personality.json",
-                "npc_memory.json"
+                "npc_memory.json",
+                "npc_relationship.json",
+                "npc_schedule.json",
+                "npc_goal.json",
+                "npc_fear.json",
+                "npc_desire.json",
+                "npc_secret.json",
+                "npc_rumor.json",
+                "npc_faction.json"
             ]
         },
         "magic_supernatural": {
             "description": "Magic and supernatural systems",
-            "count": 2,
+            "count": 10,
             "templates": [
+                "spell_school.json",
+                "spell_level.json",
+                "spell_range.json",
+                "spell_duration.json",
+                "spell_target.json",
                 "ritual.json",
-                "summoning.json"
+                "summoning.json",
+                "binding.json",
+                "ward.json",
+                "spell_component.json"
             ]
         },
         "economy_trade": {
@@ -273,13 +289,13 @@
                 "market.json",
                 "trade_route.json",
                 "caravan.json",
-                "bank.json",
+                "supply_demand.json",
                 "insurance.json",
+                "commodity.json",
                 "tax.json",
                 "inflation.json",
-                "supply_demand.json",
-                "commodity.json",
-                "stock_market.json"
+                "stock_market.json",
+                "banking.json"
             ]
         },
         "transportation": {
@@ -300,22 +316,44 @@
         },
         "gameplay_mechanics": {
             "description": "Player interaction and gameplay systems",
-            "count": 4,
+            "count": 20,
             "templates": [
                 "trading_post.json",
+                "auction_house.json",
+                "player_shop.json",
                 "mentorship.json",
+                "rivalry.json",
+                "alliance.json",
+                "contract.json",
+                "bounty_system.json",
+                "duel_system.json",
+                "tournament.json",
                 "natural_disaster.json",
-                "bounty_system.json"
+                "celestial_event.json",
+                "seasonal_change.json",
+                "migration.json",
+                "plague.json",
+                "war.json",
+                "invasion.json",
+                "discovery.json",
+                "technological_advance.json",
+                "magical_phenomenon.json"
             ]
         },
         "future_expansion": {
             "description": "Future expansion and supernatural elements",
-            "count": 4,
+            "count": 10,
             "templates": [
                 "divine_intervention.json",
+                "demonic_influence.json",
+                "ancestral_spirit.json",
+                "nature_spirit.json",
+                "elemental_being.json",
+                "cosmic_entity.json",
                 "dream_realm.json",
                 "shadow_realm.json",
-                "elemental_being.json"
+                "spirit_realm.json",
+                "void_realm.json"
             ]
         }
     },
@@ -327,8 +365,17 @@
         ],
         "reference_patterns": {
             "$template": "References to other template files",
-            "$ref": "JSON Schema style references", 
+            "$ref": "JSON Schema style references to common_structures", 
             "$compose": "Composition of multiple templates"
+        },
+        "reusable_template_rules": {
+            "common_structures_usage": "All reusable object structures must be placed in common_structures/ directory",
+            "ref_requirement": "Templates with repeated structures MUST use $ref to reference common_structures",
+            "dry_principle": "Do not repeat yourself - extract common patterns into reusable templates",
+            "naming_convention": "Common structure files should describe the pattern (e.g., mastery_level.json, energy_system.json)",
+            "documentation_requirement": "All common structures must be documented in the common_structures section of this index",
+            "consistency_rule": "Once a pattern is extracted to common_structures, ALL templates must use $ref instead of duplicating",
+            "evolution_guideline": "When adding new templates, check if structures already exist in common_structures before creating new ones"
         }
     },
     "usage_guidelines": {

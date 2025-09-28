@@ -1,0 +1,45 @@
+{
+    "identity": {"$template": "$identity"},
+    "time_requirements": {
+        "base_crafting_time": 60,
+        "complexity_modifier": 1.0,
+        "skill_modifier": 1.0,
+        "tool_modifier": 1.0,
+        "material_modifier": 1.0
+    },
+    "time_acceleration": {
+        "speed_techniques": [],
+        "time_reduction_methods": [],
+        "efficiency_bonuses": {},
+        "magical_acceleration": 1.0,
+        "technological_assistance": 1.0
+    },
+    "time_management": {
+        "batch_processing": false,
+        "parallel_crafting": false,
+        "preparation_time": 0,
+        "cleanup_time": 0,
+        "optimization_level": 0
+    },
+    "temporal_effects": {
+        "time_dilation": 1.0,
+        "temporal_stability": 100,
+        "time_magic_influence": 0,
+        "chronological_enhancement": false,
+        "time_loop_crafting": false
+    },
+    "scheduling_system": {
+        "crafting_queue": [],
+        "priority_system": "fifo",
+        "deadline_management": {},
+        "time_allocation": {},
+        "schedule_optimization": false
+    },
+    "time_costs": {
+        "opportunity_cost": 0,
+        "resource_time_value": {},
+        "labor_time_cost": 0,
+        "equipment_time_cost": 0,
+        "facility_time_cost": 0
+    }
+}

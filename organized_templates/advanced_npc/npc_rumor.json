@@ -1,0 +1,68 @@
+{
+    "identity": {"$template": "$identity"},
+    "gossip_network": {
+        "information_sources": [],
+        "rumor_contacts": [],
+        "gossip_frequency": "daily",
+        "information_reliability": 60,
+        "rumor_spreading_tendency": 70
+    },
+    "information_spreading": {
+        "rumor_creation": 30,
+        "rumor_amplification": 50,
+        "rumor_verification": 40,
+        "rumor_suppression": 20,
+        "information_filtering": 30
+    },
+    "rumor_categories": {
+        "personal_gossip": {
+            "relationship_rumors": [],
+            "scandal_information": [],
+            "personal_affairs": [],
+            "family_drama": [],
+            "social_conflicts": []
+        },
+        "political_rumors": {
+            "government_secrets": [],
+            "political_scandals": [],
+            "policy_changes": [],
+            "leadership_conflicts": [],
+            "conspiracy_theories": []
+        },
+        "economic_rumors": {
+            "market_information": [],
+            "business_secrets": [],
+            "trade_opportunities": [],
+            "financial_troubles": [],
+            "economic_predictions": []
+        },
+        "magical_rumors": {
+            "magical_discoveries": [],
+            "supernatural_events": [],
+            "magical_accidents": [],
+            "artifact_locations": [],
+            "spell_innovations": []
+        }
+    },
+    "rumor_accuracy": {
+        "truth_percentage": 40,
+        "exaggeration_factor": 1.5,
+        "distortion_level": 0.3,
+        "fabrication_rate": 0.2,
+        "verification_attempts": 30
+    },
+    "rumor_impact": {
+        "social_influence": 0.4,
+        "reputation_effects": {},
+        "decision_influence": 0.2,
+        "relationship_changes": {},
+        "behavioral_modifications": []
+    },
+    "information_value": {
+        "strategic_value": {},
+        "entertainment_value": 70,
+        "social_currency": 60,
+        "blackmail_potential": 20,
+        "trading_value": 30
+    }
+}

@@ -21,7 +21,12 @@
     },
     "soul_bonds": {
         "bonded_entities": [],
-        "bond_strength": {},
+        "bond_strength": {
+            "weak": 0.3,
+            "moderate": 0.6,
+            "strong": 0.9,
+            "unbreakable": 1.0
+        },
         "bond_types": ["familiar", "soulmate", "contract", "curse"],
         "max_bonds": 3
     },

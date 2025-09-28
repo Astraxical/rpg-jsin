@@ -1,11 +1,23 @@
 {
     "identity": {"$template": "$identity"},
     "physical_constitution": {
-        "constitution_type": "normal",
-        "constitution_rank": "mortal",
+        "constitution_type": {
+            "$options": ["normal", "enhanced", "divine", "demonic", "elemental", "void", "crystalline", "ethereal", "mechanical", "hybrid"],
+            "$default": "normal"
+        },
+        "constitution_rank": {
+            "$options": ["mortal", "enhanced_mortal", "transcendent", "immortal", "divine", "cosmic", "primordial"],
+            "$default": "mortal"
+        },
         "constitution_stability": 100,
         "constitution_adaptability": 1.0,
-        "constitution_limits": {}
+        "constitution_limits": {
+            "maximum_enhancement": 10.0,
+            "adaptation_ceiling": 5.0,
+            "regeneration_cap": 100.0,
+            "resistance_maximum": 95,
+            "evolution_stages": 10
+        }
     },
     "body_tempering": {
         "tempering_level": 0,
@@ -35,10 +47,34 @@
             "adaptation_limits": []
         },
         "resistance": {
-            "damage_resistance": {},
-            "status_resistance": {},
-            "environmental_resistance": {},
-            "magical_resistance": {}
+            "damage_resistance": {
+                "physical_damage": 0,
+                "elemental_damage": 0,
+                "magical_damage": 0,
+                "psychic_damage": 0,
+                "divine_damage": 0
+            },
+            "status_resistance": {
+                "poison": 0,
+                "disease": 0,
+                "curse": 0,
+                "charm": 0,
+                "fear": 0
+            },
+            "environmental_resistance": {
+                "extreme_temperature": 0,
+                "pressure_changes": 0,
+                "radiation": 0,
+                "toxic_atmosphere": 0,
+                "dimensional_effects": 0
+            },
+            "magical_resistance": {
+                "spell_resistance": 0,
+                "enchantment_resistance": 0,
+                "transformation_resistance": 0,
+                "dispel_resistance": 0,
+                "antimagic_tolerance": 0
+            }
         }
     },
     "constitution_weaknesses": {

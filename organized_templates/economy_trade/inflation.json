@@ -1,0 +1,84 @@
+{
+    "identity": {"$template": "$identity"},
+    "inflation_metrics": {
+        "current_inflation_rate": 0.02,
+        "target_inflation_rate": 0.02,
+        "inflation_trend": "stable",
+        "inflation_volatility": 0.005,
+        "core_inflation": 0.018
+    },
+    "price_changes": {
+        "general_price_level": 100,
+        "sector_inflation": {
+            "agriculture": 0.015,
+            "manufacturing": 0.025,
+            "services": 0.03,
+            "housing": 0.04,
+            "transportation": 0.02,
+            "magical_services": 0.05
+        },
+        "commodity_inflation": {
+            "food_staples": 0.02,
+            "raw_materials": 0.03,
+            "energy_sources": 0.04,
+            "precious_metals": 0.01,
+            "magical_components": 0.06
+        },
+        "service_inflation": {
+            "healthcare": 0.035,
+            "education": 0.025,
+            "financial_services": 0.02,
+            "entertainment": 0.03,
+            "magical_services": 0.05
+        },
+        "asset_inflation": {
+            "real_estate": 0.04,
+            "equipment": 0.025,
+            "magical_items": 0.06,
+            "artwork": 0.03,
+            "collectibles": 0.08
+        }
+    },
+    "inflation_causes": {
+        "demand_pull": 0.3,
+        "cost_push": 0.2,
+        "monetary_expansion": 0.3,
+        "supply_shocks": 0.1,
+        "expectations": 0.1
+    },
+    "economic_effects": {
+        "purchasing_power": 0.98,
+        "real_wages": 1.0,
+        "savings_erosion": 0.02,
+        "debt_burden": 0.98,
+        "investment_impact": {}
+    },
+    "inflation_control": {
+        "monetary_policy": [],
+        "fiscal_policy": [],
+        "price_controls": false,
+        "supply_management": [],
+        "expectation_management": []
+    },
+    "inflation_measurement": {
+        "price_indices": {},
+        "basket_composition": {},
+        "measurement_frequency": "monthly",
+        "data_sources": [],
+        "calculation_methods": []
+    },
+    "inflation_expectations": {
+        "consumer_expectations": 0.025,
+        "business_expectations": 0.02,
+        "market_expectations": 0.022,
+        "expert_forecasts": 0.021,
+        "expectation_anchoring": 0.8
+    },
+    "deflation_risks": {
+        "deflation_probability": 0.05,
+        "deflationary_pressures": [],
+        "deflation_consequences": {},
+        "deflation_prevention": [],
+        "liquidity_trap_risk": 0.02
+    }
+}

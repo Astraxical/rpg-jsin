@@ -8,7 +8,10 @@
         "aura_stability": 100
     },
     "aura_colors": {
-        "primary_color": "white",
+        "primary_color": {
+            "$options": ["red", "orange", "yellow", "green", "blue", "indigo", "violet", "white", "black", "gold", "silver", "rainbow"],
+            "$default": "white"
+        },
         "secondary_colors": [],
         "color_meanings": {
             "red": "passion_anger",
@@ -22,7 +25,18 @@
             "black": "mystery_absorption",
             "gold": "divine_enlightenment"
         },
-        "color_intensity": {},
+        "color_intensity": {
+            "red": 0,
+            "orange": 0,
+            "yellow": 0,
+            "green": 0,
+            "blue": 0,
+            "indigo": 0,
+            "violet": 0,
+            "white": 100,
+            "black": 0,
+            "gold": 0
+        },
         "color_fluctuation": 0
     },
     "aura_effects": {
@@ -53,7 +67,23 @@
     "aura_resonance": {
         "compatible_auras": [],
         "incompatible_auras": [],
-        "resonance_effects": {},
+        "resonance_effects": {
+            "amplification": {
+                "power_boost": 1.0,
+                "range_extension": 1.0,
+                "duration_increase": 1.0
+            },
+            "harmony": {
+                "healing_bonus": 1.0,
+                "peace_effect": 1.0,
+                "cooperation_boost": 1.0
+            },
+            "discord": {
+                "interference": 1.0,
+                "instability": 1.0,
+                "conflict_escalation": 1.0
+            }
+        },
         "harmonic_frequency": 1.0
     }
 }

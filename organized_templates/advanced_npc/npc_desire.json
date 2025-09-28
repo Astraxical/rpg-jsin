@@ -1,0 +1,66 @@
+{
+    "identity": {"$template": "$identity"},
+    "wants_and_needs": {
+        "basic_needs": {
+            "survival_needs": {"food": 80, "water": 90, "shelter": 70, "safety": 85},
+            "comfort_needs": {"warmth": 60, "rest": 70, "cleanliness": 50, "privacy": 40},
+            "social_needs": {"companionship": 60, "belonging": 50, "recognition": 40, "love": 30}
+        },
+        "material_desires": {
+            "wealth": 50,
+            "possessions": 40,
+            "luxury_items": 20,
+            "property": 30,
+            "status_symbols": 25
+        },
+        "emotional_desires": {
+            "happiness": 80,
+            "peace": 70,
+            "excitement": 40,
+            "fulfillment": 60,
+            "contentment": 65
+        }
+    },
+    "desire_intensity": {
+        "primary_desires": [],
+        "secondary_desires": [],
+        "suppressed_desires": [],
+        "forbidden_desires": [],
+        "unconscious_desires": []
+    },
+    "desire_fulfillment": {
+        "satisfaction_level": 50,
+        "fulfillment_methods": [],
+        "obstacles_to_fulfillment": [],
+        "compromise_willingness": 60,
+        "delayed_gratification": 40
+    },
+    "desire_conflicts": {
+        "competing_desires": [],
+        "moral_conflicts": [],
+        "practical_limitations": [],
+        "social_constraints": [],
+        "resource_limitations": []
+    },
+    "desire_evolution": {
+        "changing_priorities": [],
+        "life_stage_influences": {},
+        "experience_modifications": [],
+        "cultural_adaptations": [],
+        "personal_growth_impact": []
+    },
+    "desire_expression": {
+        "open_expression": 50,
+        "hidden_desires": [],
+        "sublimated_desires": [],
+        "projected_desires": [],
+        "symbolic_expression": []
+    },
+    "desire_influence": {
+        "decision_impact": 0.7,
+        "behavior_motivation": 0.8,
+        "relationship_effects": {},
+        "goal_alignment": 0.6,
+        "life_direction": 0.5
+    }
+}

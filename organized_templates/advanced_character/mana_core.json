@@ -25,7 +25,10 @@
         "regeneration_interruptions": []
     },
     "core_structure": {
-        "core_type": "basic",
+        "core_type": {
+            "$options": ["basic", "crystalline", "liquid", "gaseous", "plasma", "void", "elemental", "divine", "demonic", "artificial"],
+            "$default": "basic"
+        },
         "core_density": 1.0,
         "core_stability": 100,
         "core_resonance": 1.0,

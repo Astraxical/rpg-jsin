@@ -1,0 +1,61 @@
+{
+    "identity": {"$template": "$identity"},
+    "time_manipulation": {
+        "time_control_ability": false,
+        "temporal_awareness": 0,
+        "time_resistance": 0,
+        "chronological_stability": 100,
+        "temporal_anchor": true
+    },
+    "time_zones": {
+        "local_time_flow": 1.0,
+        "temporal_variations": {},
+        "time_distortions": [],
+        "chronological_anomalies": [],
+        "time_pockets": []
+    },
+    "temporal_effects": {
+        "aging_rate": 1.0,
+        "decay_acceleration": 1.0,
+        "healing_time_modifier": 1.0,
+        "spell_duration_modifier": 1.0,
+        "cooldown_modifier": 1.0
+    },
+    "time_travel": {
+        "time_travel_possible": false,
+        "temporal_paradox_protection": true,
+        "timeline_stability": 100,
+        "causality_enforcement": true,
+        "temporal_police": false
+    },
+    "chronological_phenomena": {
+        "time_storms": {
+            "frequency": "never",
+            "intensity": 0,
+            "duration": 0,
+            "effects": [],
+            "warning_signs": []
+        },
+        "temporal_rifts": {
+            "occurrence": "never",
+            "size_range": [0, 0],
+            "stability": 0,
+            "danger_level": 0,
+            "closure_methods": []
+        },
+        "time_loops": {
+            "loop_possibility": false,
+            "loop_duration": 0,
+            "loop_awareness": false,
+            "escape_methods": [],
+            "loop_effects": []
+        }
+    },
+    "temporal_magic": {
+        "time_spells": [],
+        "temporal_enchantments": [],
+        "chronological_artifacts": [],
+        "time_based_abilities": [],
+        "temporal_summoning": false
+    }
+}

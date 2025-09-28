@@ -1,0 +1,96 @@
+{
+    "identity": {"$template": "$identity"},
+    "tournament_structure": {
+        "tournament_type": "single_elimination",
+        "participant_limit": 32,
+        "current_participants": 0,
+        "tournament_format": "combat",
+        "tournament_duration": 7
+    },
+    "competitive_events": {
+        "combat_tournaments": {
+            "weapon_restrictions": [],
+            "magic_allowed": true,
+            "armor_restrictions": [],
+            "victory_conditions": ["defeat", "surrender", "timeout"],
+            "safety_measures": []
+        },
+        "skill_competitions": {
+            "crafting_contests": {"$ref": "common_structures/skill_level.json"},
+            "magic_duels": {"$ref": "common_structures/skill_level.json"},
+            "archery_contests": {"$ref": "common_structures/skill_level.json"},
+            "racing_events": {"$ref": "common_structures/skill_level.json"}
+        }
+    },
+    "tournament_rules": {
+        "eligibility_requirements": [],
+        "entry_fees": 100,
+        "equipment_regulations": [],
+        "conduct_rules": [],
+        "disqualification_conditions": []
+    },
+    "tournament_rewards": {
+        "prize_pool": 10000,
+        "winner_rewards": {
+            "gold_prize": 5000,
+            "trophy": "golden_cup",
+            "title": "tournament_champion",
+            "special_items": [],
+            "reputation_bonus": 100
+        },
+        "participation_rewards": {
+            "participation_fee_return": 0.5,
+            "experience_points": 50,
+            "participation_certificate": true,
+            "consolation_prize": 10,
+            "reputation_bonus": 5
+        },
+        "ranking_rewards": {
+            "second_place": 2000,
+            "third_place": 1000,
+            "top_8": 500,
+            "top_16": 200,
+            "participation": 50
+        },
+        "special_achievements": []
+    },
+    "tournament_organization": {
+        "organizer": "unknown",
+        "sponsors": [],
+        "venue": "arena",
+        "officials": [],
+        "medical_staff": []
+    },
+    "tournament_progression": {
+        "current_round": 0,
+        "match_schedule": [],
+        "bracket_structure": {
+            "single_elimination": true,
+            "double_elimination": false,
+            "round_robin": false,
+            "swiss_system": false,
+            "seeding_method": "random"
+        },
+        "advancement_criteria": {
+            "win_condition": "defeat_opponent",
+            "time_limit": 600,
+            "judge_decision": true,
+            "forfeit_allowed": true,
+            "draw_resolution": "overtime"
+        },
+        "elimination_tracking": []
+    },
+    "spectator_features": {
+        "spectator_capacity": 1000,
+        "ticket_prices": {
+            "general_admission": 5,
+            "reserved_seating": 15,
+            "vip_box": 50,
+            "season_pass": 200,
+            "student_discount": 0.5
+        },
+        "betting_allowed": false,
+        "broadcast_coverage": false,
+        "audience_participation": []
+    }
+}

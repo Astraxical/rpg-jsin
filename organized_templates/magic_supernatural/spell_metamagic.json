@@ -1,0 +1,201 @@
+{
+    "identity": {"$template": "$identity"},
+    "metamagic_abilities": {
+        "known_metamagic": [],
+        "metamagic_mastery": {
+            "empower_spell": 0,
+            "extend_spell": 0,
+            "maximize_spell": 0,
+            "quicken_spell": 0,
+            "silent_spell": 0,
+            "still_spell": 0,
+            "widen_spell": 0,
+            "heighten_spell": 0
+        },
+        "metamagic_slots": 3,
+        "metamagic_efficiency": 1.0
+    },
+    "spell_modifications": {
+        "power_modifications": {
+            "empower_spell": {
+                "effect": "increase_damage_by_50_percent",
+                "cost_multiplier": 1.5,
+                "casting_time_modifier": 1.0,
+                "difficulty_increase": 2
+            },
+            "maximize_spell": {
+                "effect": "maximum_possible_damage",
+                "cost_multiplier": 2.0,
+                "casting_time_modifier": 1.0,
+                "difficulty_increase": 3
+            },
+            "heighten_spell": {
+                "effect": "increase_spell_level",
+                "cost_multiplier": "variable",
+                "casting_time_modifier": 1.0,
+                "difficulty_increase": "variable"
+            }
+        },
+        "duration_modifications": {
+            "extend_spell": {
+                "effect": "double_duration",
+                "cost_multiplier": 1.3,
+                "casting_time_modifier": 1.0,
+                "difficulty_increase": 1
+            },
+            "permanent_spell": {
+                "effect": "permanent_duration",
+                "cost_multiplier": 10.0,
+                "casting_time_modifier": 5.0,
+                "difficulty_increase": 8
+            }
+        },
+        "area_modifications": {
+            "widen_spell": {
+                "effect": "double_area_of_effect",
+                "cost_multiplier": 1.4,
+                "casting_time_modifier": 1.0,
+                "difficulty_increase": 2
+            },
+            "enlarge_spell": {
+                "effect": "increase_range_by_100_percent",
+                "cost_multiplier": 1.2,
+                "casting_time_modifier": 1.0,
+                "difficulty_increase": 1
+            }
+        },
+        "casting_modifications": {
+            "quicken_spell": {
+                "effect": "reduce_casting_time",
+                "cost_multiplier": 2.0,
+                "casting_time_modifier": 0.1,
+                "difficulty_increase": 4
+            },
+            "silent_spell": {
+                "effect": "remove_verbal_components",
+                "cost_multiplier": 1.2,
+                "casting_time_modifier": 1.0,
+                "difficulty_increase": 1
+            },
+            "still_spell": {
+                "effect": "remove_somatic_components",
+                "cost_multiplier": 1.2,
+                "casting_time_modifier": 1.0,
+                "difficulty_increase": 1
+            }
+        }
+    },
+    "metamagic_learning": {
+        "learning_methods": {
+            "$options": ["formal_training", "self_discovery", "magical_research", "divine_inspiration", "artifact_study", "mentor_teaching"],
+            "$default": "formal_training"
+        },
+        "learning_requirements": {
+            "minimum_caster_level": 3,
+            "prerequisite_spells": [],
+            "training_time": 30,
+            "training_cost": 1000,
+            "success_rate": 0.7
+        },
+        "mastery_progression": {
+            "novice": {
+                "metamagic_limit": 1,
+                "cost_reduction": 0,
+                "failure_rate": 0.2
+            },
+            "apprentice": {
+                "metamagic_limit": 2,
+                "cost_reduction": 0.1,
+                "failure_rate": 0.1
+            },
+            "adept": {
+                "metamagic_limit": 3,
+                "cost_reduction": 0.2,
+                "failure_rate": 0.05
+            },
+            "master": {
+                "metamagic_limit": 5,
+                "cost_reduction": 0.3,
+                "failure_rate": 0.02
+            }
+        }
+    },
+    "metamagic_combinations": {
+        "compatible_combinations": {
+            "empower_extend": {
+                "synergy_bonus": 0.1,
+                "cost_efficiency": 0.9,
+                "stability": 0.8
+            },
+            "silent_still": {
+                "synergy_bonus": 0.2,
+                "cost_efficiency": 0.85,
+                "stability": 0.9
+            },
+            "maximize_quicken": {
+                "synergy_bonus": 0.05,
+                "cost_efficiency": 0.7,
+                "stability": 0.6
+            }
+        },
+        "incompatible_combinations": [
+            "empower_maximize",
+            "extend_permanent",
+            "quicken_extend"
+        ],
+        "combination_limits": {
+            "maximum_metamagics": 3,
+            "cost_cap": 5.0,
+            "stability_threshold": 0.3
+        }
+    },
+    "metamagic_risks": {
+        "spell_failure": {
+            "base_failure_rate": 0.05,
+            "complexity_modifier": 0.02,
+            "fatigue_modifier": 0.01,
+            "environmental_modifier": 0.0
+        },
+        "magical_backlash": {
+            "backlash_chance": 0.03,
+            "backlash_severity": {
+                "$options": ["minor", "moderate", "major", "severe", "catastrophic"],
+                "$default": "minor"
+            },
+            "backlash_effects": ["mana_drain", "spell_lock", "magical_feedback", "component_destruction"]
+        },
+        "metamagic_fatigue": {
+            "fatigue_accumulation": 0.1,
+            "recovery_time": 3600,
+            "fatigue_effects": ["reduced_efficiency", "increased_failure", "mana_penalty"]
+        }
+    },
+    "advanced_metamagic": {
+        "legendary_metamagic": {
+            "spell_turning": {
+                "effect": "reflect_spell_back_to_caster",
+                "cost_multiplier": 3.0,
+                "difficulty_increase": 6,
+                "requirements": ["master_level", "specific_training"]
+            },
+            "spell_splitting": {
+                "effect": "target_multiple_enemies",
+                "cost_multiplier": 2.5,
+                "difficulty_increase": 5,
+                "requirements": ["adept_level", "concentration_mastery"]
+            },
+            "spell_storing": {
+                "effect": "store_spell_for_later_use",
+                "cost_multiplier": 1.8,
+                "difficulty_increase": 4,
+                "requirements": ["apprentice_level", "magical_focus"]
+            }
+        },
+        "metamagic_innovation": {
+            "custom_metamagic": false,
+            "research_capability": false,
+            "innovation_points": 0,
+            "breakthrough_chance": 0.01
+        }
+    }
+}

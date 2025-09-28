@@ -1,0 +1,202 @@
+{
+    "identity": {"$template": "$identity"},
+    "failure_mechanics": {
+        "base_failure_rate": 0.05,
+        "failure_modifiers": {
+            "caster_fatigue": 0.0,
+            "environmental_interference": 0.0,
+            "spell_complexity": 0.0,
+            "component_quality": 0.0,
+            "emotional_state": 0.0
+        },
+        "failure_threshold": 95,
+        "critical_failure_threshold": 5
+    },
+    "failure_types": {
+        "minor_failure": {
+            "probability": 0.6,
+            "effects": {
+                "spell_fizzle": {
+                    "description": "spell_simply_fails_to_manifest",
+                    "mana_loss": 0.5,
+                    "component_loss": false,
+                    "backlash_damage": 0
+                },
+                "reduced_effect": {
+                    "description": "spell_works_at_reduced_power",
+                    "power_reduction": 0.5,
+                    "duration_reduction": 0.3,
+                    "range_reduction": 0.2
+                },
+                "delayed_effect": {
+                    "description": "spell_activates_after_delay",
+                    "delay_time": 6,
+                    "uncertainty": true,
+                    "control_loss": false
+                }
+            }
+        },
+        "moderate_failure": {
+            "probability": 0.3,
+            "effects": {
+                "misdirected_spell": {
+                    "description": "spell_targets_wrong_location_or_person",
+                    "random_targeting": true,
+                    "friendly_fire_risk": 0.3,
+                    "environmental_damage": 0.2
+                },
+                "spell_reversal": {
+                    "description": "spell_affects_caster_instead",
+                    "self_targeting": true,
+                    "effect_inversion": false,
+                    "damage_to_caster": 0.8
+                },
+                "component_explosion": {
+                    "description": "material_components_explode",
+                    "explosion_damage": 10,
+                    "explosion_radius": 3,
+                    "component_destruction": true
+                }
+            }
+        },
+        "major_failure": {
+            "probability": 0.08,
+            "effects": {
+                "magical_backlash": {
+                    "description": "raw_magic_damages_caster",
+                    "backlash_damage": 25,
+                    "mana_burn": 0.8,
+                    "temporary_spell_lock": 3600
+                },
+                "wild_magic_surge": {
+                    "description": "unpredictable_magical_effects",
+                    "random_spell_effect": true,
+                    "area_of_chaos": 10,
+                    "duration_of_chaos": 300
+                },
+                "dimensional_rift": {
+                    "description": "tear_in_reality_opens",
+                    "rift_size": 2,
+                    "rift_duration": 60,
+                    "entity_summoning_risk": 0.3
+                }
+            }
+        },
+        "critical_failure": {
+            "probability": 0.02,
+            "effects": {
+                "magical_catastrophe": {
+                    "description": "devastating_magical_explosion",
+                    "explosion_damage": 100,
+                    "explosion_radius": 20,
+                    "permanent_magical_scarring": true
+                },
+                "soul_damage": {
+                    "description": "damage_to_casters_soul",
+                    "soul_damage_amount": 10,
+                    "permanent_mana_loss": 5,
+                    "spell_casting_penalty": 0.1
+                },
+                "planar_displacement": {
+                    "description": "caster_transported_to_random_plane",
+                    "displacement_duration": 86400,
+                    "return_difficulty": "extreme",
+                    "survival_challenge": true
+                }
+            }
+        }
+    },
+    "failure_prevention": {
+        "preparation_methods": {
+            "careful_preparation": {
+                "failure_reduction": 0.02,
+                "preparation_time": 300,
+                "cost_increase": 0.1
+            },
+            "quality_components": {
+                "failure_reduction": 0.03,
+                "component_cost": 2.0,
+                "availability": "limited"
+            },
+            "protective_circles": {
+                "failure_reduction": 0.01,
+                "backlash_protection": 0.5,
+                "setup_time": 600
+            },
+            "meditation": {
+                "failure_reduction": 0.015,
+                "emotional_stability": 0.8,
+                "time_required": 1800
+            }
+        },
+        "environmental_factors": {
+            "ley_line_proximity": {
+                "failure_reduction": 0.02,
+                "power_amplification": 1.1,
+                "stability_bonus": 0.1
+            },
+            "sacred_ground": {
+                "failure_reduction": 0.025,
+                "divine_protection": 0.3,
+                "spell_purity": 1.2
+            },
+            "magical_laboratory": {
+                "failure_reduction": 0.04,
+                "precision_bonus": 0.2,
+                "component_efficiency": 1.1
+            }
+        }
+    },
+    "failure_recovery": {
+        "immediate_response": {
+            "damage_mitigation": {
+                "$options": ["magical_shield", "emergency_teleport", "damage_absorption", "reality_anchor"],
+                "$default": "magical_shield"
+            },
+            "containment_procedures": {
+                "$options": ["magical_barrier", "dimensional_lock", "energy_dissipation", "emergency_banishment"],
+                "$default": "magical_barrier"
+            }
+        },
+        "long_term_recovery": {
+            "mana_restoration": {
+                "natural_recovery": 0.1,
+                "potion_assistance": 0.3,
+                "ritual_healing": 0.5,
+                "divine_intervention": 0.8
+            },
+            "spell_lock_removal": {
+                "time_based_recovery": 3600,
+                "magical_treatment": 1800,
+                "divine_healing": 300,
+                "artifact_assistance": 60
+            },
+            "soul_healing": {
+                "natural_healing": 0.001,
+                "spiritual_healing": 0.01,
+                "divine_restoration": 0.1,
+                "artifact_restoration": 0.05
+            }
+        }
+    },
+    "failure_learning": {
+        "experience_gain": {
+            "minor_failure": 1,
+            "moderate_failure": 3,
+            "major_failure": 5,
+            "critical_failure": 10
+        },
+        "skill_improvement": {
+            "failure_analysis": 0.01,
+            "prevention_techniques": 0.02,
+            "recovery_methods": 0.015,
+            "magical_theory": 0.005
+        },
+        "failure_resistance": {
+            "adaptation_rate": 0.001,
+            "maximum_resistance": 0.1,
+            "resistance_decay": 0.0001,
+            "permanent_improvement": false
+        }
+    }
+}

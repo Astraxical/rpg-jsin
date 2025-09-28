@@ -1,0 +1,165 @@
+{
+    "identity": {"$template": "$identity"},
+    "banking_services": {
+        "account_types": {
+            "savings_account": {
+                "minimum_balance": 100,
+                "interest_rate": 0.02,
+                "withdrawal_limits": 5,
+                "fees": {
+                    "monthly_fee": 1,
+                    "overdraft_fee": 25,
+                    "transfer_fee": 2
+                }
+            },
+            "checking_account": {
+                "minimum_balance": 50,
+                "interest_rate": 0.005,
+                "withdrawal_limits": 20,
+                "fees": {
+                    "monthly_fee": 5,
+                    "overdraft_fee": 30,
+                    "transfer_fee": 1
+                }
+            },
+            "merchant_account": {
+                "minimum_balance": 500,
+                "interest_rate": 0.01,
+                "withdrawal_limits": 50,
+                "fees": {
+                    "monthly_fee": 10,
+                    "transaction_fee": 0.03,
+                    "transfer_fee": 5
+                }
+            }
+        },
+        "lending_services": {
+            "personal_loans": {
+                "maximum_amount": 10000,
+                "interest_rate": 0.08,
+                "term_length": 60,
+                "collateral_required": false
+            },
+            "business_loans": {
+                "maximum_amount": 100000,
+                "interest_rate": 0.06,
+                "term_length": 120,
+                "collateral_required": true
+            },
+            "property_loans": {
+                "maximum_amount": 500000,
+                "interest_rate": 0.04,
+                "term_length": 360,
+                "collateral_required": true
+            }
+        }
+    },
+    "financial_instruments": {
+        "currency_exchange": {
+            "supported_currencies": ["gold", "silver", "copper", "trade_tokens"],
+            "exchange_rates": {
+                "gold_to_silver": 10,
+                "silver_to_copper": 10,
+                "gold_to_trade_tokens": 100
+            },
+            "exchange_fees": 0.02,
+            "daily_limits": {
+                "individual": 1000,
+                "merchant": 10000,
+                "institutional": 100000
+            }
+        },
+        "investment_products": {
+            "certificates_of_deposit": {
+                "minimum_deposit": 1000,
+                "interest_rates": {
+                    "6_months": 0.025,
+                    "1_year": 0.03,
+                    "2_years": 0.035,
+                    "5_years": 0.04
+                },
+                "early_withdrawal_penalty": 0.1
+            },
+            "bonds": {
+                "government_bonds": {
+                    "minimum_purchase": 100,
+                    "interest_rate": 0.03,
+                    "maturity_periods": [1, 5, 10, 20]
+                },
+                "corporate_bonds": {
+                    "minimum_purchase": 500,
+                    "interest_rate": 0.05,
+                    "maturity_periods": [2, 5, 10]
+                }
+            }
+        }
+    },
+    "banking_infrastructure": {
+        "branch_network": {
+            "main_branch": 1,
+            "local_branches": 5,
+            "remote_offices": 10,
+            "mobile_services": false,
+            "magical_communication": false
+        },
+        "security_measures": {
+            "vault_security": {
+                "$options": ["basic", "enhanced", "magical", "divine", "technological"],
+                "$default": "enhanced"
+            },
+            "guard_presence": 24,
+            "magical_protections": [],
+            "identification_methods": {
+                "$options": ["signature", "seal", "magical_signature", "biometric", "divine_blessing"],
+                "$default": "signature"
+            }
+        },
+        "record_keeping": {
+            "ledger_system": {
+                "$options": ["manual", "magical", "mechanical", "divine_record"],
+                "$default": "manual"
+            },
+            "backup_systems": 2,
+            "audit_frequency": 30,
+            "record_retention": 2555
+        }
+    },
+    "regulatory_framework": {
+        "banking_regulations": {
+            "reserve_requirements": 0.1,
+            "capital_requirements": 0.08,
+            "lending_limits": 0.25,
+            "interest_rate_caps": {
+                "personal_loans": 0.15,
+                "business_loans": 0.12,
+                "savings_accounts": 0.05
+            }
+        },
+        "oversight_bodies": {
+            "government_oversight": true,
+            "guild_oversight": false,
+            "divine_oversight": false,
+            "self_regulation": true
+        }
+    },
+    "risk_management": {
+        "credit_assessment": {
+            "assessment_criteria": ["income", "assets", "reputation", "guarantors"],
+            "risk_categories": {
+                "$options": ["low_risk", "moderate_risk", "high_risk", "extreme_risk"],
+                "$default": "moderate_risk"
+            },
+            "default_rates": {
+                "personal_loans": 0.05,
+                "business_loans": 0.08,
+                "property_loans": 0.03
+            }
+        },
+        "insurance_coverage": {
+            "deposit_insurance": true,
+            "loan_insurance": false,
+            "operational_insurance": true,
+            "magical_insurance": false
+        }
+    }
+}

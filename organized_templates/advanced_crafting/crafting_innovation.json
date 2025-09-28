@@ -1,0 +1,52 @@
+{
+    "identity": {"$template": "$identity"},
+    "innovation_potential": {
+        "creativity_level": 50,
+        "experimentation_willingness": 50,
+        "innovation_points": 0,
+        "breakthrough_chance": 0.01,
+        "research_capacity": 0
+    },
+    "new_technique_discovery": {
+        "discovery_methods": [],
+        "research_projects": [],
+        "experimental_results": [],
+        "technique_database": {},
+        "innovation_history": []
+    },
+    "process_improvement": {
+        "efficiency_innovations": [],
+        "quality_improvements": [],
+        "cost_reductions": [],
+        "time_optimizations": [],
+        "safety_enhancements": []
+    },
+    "material_innovations": {
+        "new_material_combinations": [],
+        "material_substitutions": {},
+        "synthetic_materials": [],
+        "enhanced_properties": {},
+        "material_discoveries": []
+    },
+    "tool_innovations": {
+        "tool_improvements": [],
+        "new_tool_designs": [],
+        "automation_developments": [],
+        "precision_enhancements": [],
+        "efficiency_upgrades": []
+    },
+    "knowledge_sharing": {
+        "innovation_publication": false,
+        "patent_system": false,
+        "trade_secrets": [],
+        "collaboration_projects": [],
+        "knowledge_exchange": []
+    },
+    "innovation_risks": {
+        "failure_rate": 0.7,
+        "resource_waste": 0.3,
+        "safety_risks": 0.1,
+        "market_rejection": 0.2,
+        "obsolescence_risk": 0.1
+    }
+}

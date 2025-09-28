@@ -1,0 +1,67 @@
+{
+    "identity": {"$template": "$identity"},
+    "education_systems": {
+        "education_type": "traditional",
+        "education_access": "limited",
+        "literacy_rate": 60,
+        "education_quality": "moderate",
+        "education_funding": "public"
+    },
+    "learning_institutions": {
+        "schools": {
+            "primary_schools": 10,
+            "secondary_schools": 3,
+            "higher_education": 1,
+            "specialized_schools": 2,
+            "private_schools": 1
+        },
+        "libraries": {
+            "public_libraries": 2,
+            "academic_libraries": 1,
+            "specialized_collections": [],
+            "magical_libraries": 0,
+            "restricted_sections": []
+        },
+        "training_centers": {
+            "vocational_training": 5,
+            "apprenticeship_programs": 8,
+            "skill_guilds": 12,
+            "military_academies": 1,
+            "magical_academies": 0
+        }
+    },
+    "curriculum": {
+        "basic_subjects": ["reading", "writing", "arithmetic", "history"],
+        "advanced_subjects": ["mathematics", "natural_philosophy", "rhetoric"],
+        "practical_skills": ["crafting", "agriculture", "trade"],
+        "magical_education": false,
+        "religious_education": true
+    },
+    "teaching_methods": {
+        "instruction_style": "lecture",
+        "hands_on_learning": 30,
+        "group_learning": 20,
+        "individual_tutoring": 10,
+        "practical_application": 40
+    },
+    "educational_progression": {
+        "age_groups": {
+            "early_childhood": [3, 6],
+            "primary_education": [7, 12],
+            "secondary_education": [13, 17],
+            "higher_education": [18, 22],
+            "adult_education": [23, 99]
+        },
+        "advancement_criteria": {},
+        "graduation_requirements": {},
+        "certification_systems": [],
+        "continuing_education": false
+    },
+    "knowledge_preservation": {
+        "written_records": 80,
+        "oral_traditions": 60,
+        "practical_demonstrations": 70,
+        "magical_preservation": 0,
+        "knowledge_loss_rate": 0.05
+    }
+}

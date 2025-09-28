@@ -1,0 +1,62 @@
+{
+    "identity": {"$template": "$identity"},
+    "celestial_phenomena": {
+        "event_type": "none",
+        "event_frequency": "rare",
+        "event_duration": 0,
+        "event_intensity": "moderate",
+        "event_predictability": "high"
+    },
+    "astronomical_events": {
+        "eclipses": {
+            "solar_eclipse": {"frequency": "rare", "duration": 300, "magical_effects": true},
+            "lunar_eclipse": {"frequency": "uncommon", "duration": 180, "magical_effects": true},
+            "planetary_eclipse": {"frequency": "very_rare", "duration": 60, "magical_effects": true}
+        },
+        "conjunctions": {
+            "planetary_alignment": {"frequency": "very_rare", "duration": 24, "power_amplification": 2.0},
+            "stellar_conjunction": {"frequency": "rare", "duration": 12, "divination_bonus": 1.5},
+            "lunar_conjunction": {"frequency": "monthly", "duration": 6, "magical_enhancement": 1.2}
+        },
+        "meteor_events": {
+            "meteor_shower": {"frequency": "annual", "duration": 8, "magical_materials": true},
+            "meteor_impact": {"frequency": "very_rare", "duration": 1, "catastrophic_effects": true},
+            "magical_meteors": {"frequency": "legendary", "duration": 1, "artifact_creation": true}
+        }
+    },
+    "magical_effects": {
+        "magic_amplification": 1.0,
+        "spell_enhancement": {},
+        "mana_regeneration": 1.0,
+        "magical_instability": 0,
+        "planar_effects": []
+    },
+    "environmental_effects": {
+        "weather_changes": [],
+        "tidal_effects": [],
+        "gravitational_anomalies": [],
+        "electromagnetic_effects": [],
+        "atmospheric_phenomena": []
+    },
+    "cultural_significance": {
+        "religious_importance": 50,
+        "prophetic_meaning": [],
+        "festival_celebrations": [],
+        "ritual_timing": [],
+        "cultural_interpretations": []
+    },
+    "event_preparation": {
+        "prediction_methods": [],
+        "preparation_rituals": [],
+        "protective_measures": [],
+        "observation_techniques": [],
+        "recording_methods": []
+    },
+    "event_consequences": {
+        "immediate_effects": [],
+        "long_term_effects": [],
+        "magical_consequences": [],
+        "social_impacts": [],
+        "economic_effects": []
+    }
+}

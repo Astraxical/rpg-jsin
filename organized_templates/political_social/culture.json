@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "cultural_practices": {
+        "traditions": [],
+        "customs": [],
+        "rituals": [],
+        "ceremonies": [],
+        "festivals": []
+    },
+    "cultural_values": {
+        "core_values": [],
+        "moral_principles": [],
+        "social_norms": [],
+        "behavioral_expectations": [],
+        "taboos": []
+    },
+    "cultural_identity": {
+        "ethnic_groups": [],
+        "cultural_heritage": [],
+        "historical_narratives": [],
+        "cultural_symbols": [],
+        "national_identity": ""
+    },
+    "arts_and_expression": {
+        "visual_arts": [],
+        "performing_arts": [],
+        "literature": [],
+        "music": [],
+        "crafts": []
+    },
+    "social_structure": {
+        "social_classes": [],
+        "social_mobility": "moderate",
+        "family_structure": "nuclear",
+        "gender_roles": {},
+        "age_hierarchy": true
+    },
+    "cultural_transmission": {
+        "education_methods": [],
+        "storytelling_traditions": [],
+        "apprenticeship_systems": [],
+        "cultural_preservation": [],
+        "innovation_acceptance": 50
+    },
+    "cultural_interactions": {
+        "multiculturalism": 30,
+        "cultural_exchange": [],
+        "cultural_conflicts": [],
+        "assimilation_policies": [],
+        "cultural_diplomacy": []
+    },
+    "cultural_evolution": {
+        "change_rate": "slow",
+        "adaptation_mechanisms": [],
+        "cultural_innovations": [],
+        "external_influences": [],
+        "preservation_efforts": []
+    }
+}

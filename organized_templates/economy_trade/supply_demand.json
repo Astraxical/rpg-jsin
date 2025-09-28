@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "supply_levels": {
+        "current_supply": {},
+        "supply_capacity": {},
+        "supply_sources": {},
+        "supply_reliability": {},
+        "supply_fluctuations": {}
+    },
+    "demand_levels": {
+        "current_demand": {},
+        "demand_trends": {},
+        "demand_drivers": {},
+        "seasonal_demand": {},
+        "demand_elasticity": {}
+    },
+    "market_equilibrium": {
+        "equilibrium_price": {},
+        "equilibrium_quantity": {},
+        "market_stability": 70,
+        "price_volatility": 0.2,
+        "market_efficiency": 0.8
+    },
+    "supply_factors": {
+        "production_capacity": {},
+        "resource_availability": {},
+        "technology_level": {},
+        "supplier_competition": {},
+        "production_costs": {}
+    },
+    "demand_factors": {
+        "consumer_preferences": {},
+        "income_levels": {},
+        "population_size": 0,
+        "substitute_goods": {},
+        "complementary_goods": {}
+    },
+    "market_dynamics": {
+        "supply_shocks": [],
+        "demand_shocks": [],
+        "market_interventions": [],
+        "external_factors": [],
+        "regulatory_impacts": []
+    },
+    "price_mechanisms": {
+        "price_discovery": "market",
+        "price_controls": false,
+        "price_supports": false,
+        "price_transparency": 80,
+        "price_manipulation": 0
+    },
+    "market_predictions": {
+        "supply_forecasts": {},
+        "demand_forecasts": {},
+        "price_predictions": {},
+        "trend_analysis": {},
+        "market_outlook": "stable"
+    }
+}

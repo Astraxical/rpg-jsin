@@ -1,0 +1,153 @@
+{
+    "identity": {"$template": "$identity"},
+    "seasonal_transitions": {
+        "current_season": {
+            "$options": ["spring", "summer", "autumn", "winter"],
+            "$default": "spring"
+        },
+        "season_progress": 0.5,
+        "transition_speed": {
+            "$options": ["very_slow", "slow", "normal", "fast", "very_fast", "instant"],
+            "$default": "normal"
+        },
+        "seasonal_intensity": {
+            "$options": ["mild", "moderate", "strong", "extreme", "magical"],
+            "$default": "moderate"
+        },
+        "climate_stability": 80
+    },
+    "seasonal_effects": {
+        "spring": {
+            "temperature_range": [10, 20],
+            "growth_bonus": 1.5,
+            "fertility_increase": 2.0,
+            "energy_renewal": 1.3,
+            "magical_awakening": 1.2
+        },
+        "summer": {
+            "temperature_range": [20, 35],
+            "activity_bonus": 1.3,
+            "fire_magic_bonus": 1.4,
+            "drought_risk": 0.2,
+            "heat_stress": 0.3
+        },
+        "autumn": {
+            "temperature_range": [5, 15],
+            "harvest_bonus": 1.8,
+            "preservation_bonus": 1.5,
+            "wisdom_enhancement": 1.2,
+            "melancholy_effect": 0.8
+        },
+        "winter": {
+            "temperature_range": [-10, 5],
+            "ice_magic_bonus": 1.4,
+            "survival_challenge": 1.6,
+            "introspection_bonus": 1.3,
+            "hibernation_tendency": 1.5
+        }
+    },
+    "seasonal_activities": {
+        "spring_activities": ["planting", "renewal_rituals", "courtship", "exploration"],
+        "summer_activities": ["harvesting", "festivals", "travel", "combat"],
+        "autumn_activities": ["gathering", "preparation", "crafting", "trading"],
+        "winter_activities": ["storytelling", "planning", "study", "reflection"]
+    },
+    "seasonal_resources": {
+        "seasonal_availability": {
+            "spring": {
+                "fresh_herbs": 1.5,
+                "young_animals": 1.3,
+                "spring_water": 1.2,
+                "new_growth_wood": 1.4
+            },
+            "summer": {
+                "fruits": 2.0,
+                "grains": 1.8,
+                "fish": 1.3,
+                "solar_crystals": 1.5
+            },
+            "autumn": {
+                "nuts": 2.0,
+                "root_vegetables": 1.8,
+                "preserved_goods": 1.5,
+                "hardwood": 1.3
+            },
+            "winter": {
+                "ice_crystals": 2.0,
+                "winter_furs": 1.8,
+                "preserved_meat": 1.5,
+                "rare_minerals": 1.2
+            }
+        },
+        "resource_quality": {
+            "spring": "fresh_and_potent",
+            "summer": "abundant_and_ripe",
+            "autumn": "mature_and_rich",
+            "winter": "concentrated_and_pure"
+        },
+        "harvest_timing": {
+            "early_spring": ["sap", "early_herbs"],
+            "late_spring": ["flowers", "young_shoots"],
+            "early_summer": ["berries", "early_grains"],
+            "late_summer": ["fruits", "mature_grains"],
+            "early_autumn": ["nuts", "root_vegetables"],
+            "late_autumn": ["preserved_goods", "winter_preparations"],
+            "early_winter": ["ice_harvesting", "fur_trapping"],
+            "late_winter": ["deep_mining", "crystal_gathering"]
+        },
+        "storage_requirements": {
+            "perishable": "immediate_use",
+            "semi_perishable": "short_term_storage",
+            "preserved": "long_term_storage",
+            "magical": "special_containment"
+        },
+        "preservation_methods": {
+            "drying": "herbs_and_meat",
+            "smoking": "fish_and_meat",
+            "salting": "meat_and_vegetables",
+            "freezing": "winter_storage",
+            "magical_stasis": "valuable_items"
+        }
+    },
+    "seasonal_magic": {
+        "seasonal_spells": {
+            "spring": ["growth_acceleration", "fertility_blessing", "renewal_ritual", "nature_awakening"],
+            "summer": ["solar_empowerment", "fire_mastery", "energy_amplification", "light_blessing"],
+            "autumn": ["harvest_blessing", "preservation_magic", "wisdom_enhancement", "balance_ritual"],
+            "winter": ["ice_mastery", "hibernation_spell", "crystal_formation", "introspection_enhancement"]
+        },
+        "elemental_alignment": {
+            "spring": "earth_and_water",
+            "summer": "fire_and_air",
+            "autumn": "earth_and_air",
+            "winter": "water_and_earth"
+        },
+        "ritual_timing": {
+            "spring_equinox": "renewal_and_growth_rituals",
+            "summer_solstice": "power_and_energy_rituals",
+            "autumn_equinox": "balance_and_harvest_rituals",
+            "winter_solstice": "reflection_and_preservation_rituals"
+        },
+        "power_fluctuations": {
+            "spring": {"nature_magic": 1.5, "healing_magic": 1.3, "growth_magic": 2.0},
+            "summer": {"fire_magic": 1.8, "light_magic": 1.6, "energy_magic": 1.4},
+            "autumn": {"earth_magic": 1.4, "wisdom_magic": 1.5, "preservation_magic": 1.6},
+            "winter": {"ice_magic": 1.8, "crystal_magic": 1.6, "meditation_magic": 1.4}
+        },
+        "magical_phenomena": []
+    },
+    "seasonal_challenges": {
+        "weather_hazards": {},
+        "resource_scarcity": {},
+        "seasonal_diseases": {},
+        "migration_patterns": {},
+        "survival_requirements": {}
+    },
+    "cultural_adaptations": {
+        "seasonal_festivals": {},
+        "cultural_practices": {},
+        "seasonal_clothing": {},
+        "architectural_adaptations": {},
+        "social_patterns": {}
+    }
+}

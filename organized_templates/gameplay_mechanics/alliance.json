@@ -1,0 +1,75 @@
+{
+    "identity": {"$template": "$identity"},
+    "cooperative_agreements": {
+        "active_alliances": [],
+        "alliance_types": {},
+        "alliance_strength": {},
+        "alliance_duration": {},
+        "alliance_terms": {}
+    },
+    "alliance_categories": {
+        "military_alliance": {
+            "mutual_defense": true,
+            "joint_operations": false,
+            "resource_sharing": "limited",
+            "command_structure": "independent",
+            "war_obligations": []
+        },
+        "trade_alliance": {
+            "preferential_trading": true,
+            "shared_markets": false,
+            "joint_ventures": [],
+            "economic_cooperation": 70,
+            "trade_protection": true
+        },
+        "political_alliance": {
+            "diplomatic_support": true,
+            "voting_coordination": false,
+            "information_sharing": "limited",
+            "joint_representation": false,
+            "policy_alignment": 60
+        },
+        "research_alliance": {
+            "knowledge_sharing": true,
+            "joint_research": [],
+            "technology_transfer": "restricted",
+            "innovation_cooperation": 80,
+            "intellectual_property": "shared"
+        }
+    },
+    "alliance_benefits": {
+        "mutual_support": true,
+        "resource_pooling": false,
+        "risk_sharing": true,
+        "enhanced_capabilities": {},
+        "diplomatic_leverage": 1.3
+    },
+    "alliance_obligations": {
+        "support_requirements": [],
+        "resource_contributions": {},
+        "loyalty_expectations": 80,
+        "conflict_participation": [],
+        "information_sharing": "basic"
+    },
+    "alliance_management": {
+        "communication_frequency": "regular",
+        "decision_making": "consensus",
+        "dispute_resolution": [],
+        "leadership_structure": "equal",
+        "coordination_mechanisms": []
+    },
+    "alliance_challenges": {
+        "trust_issues": 20,
+        "conflicting_interests": [],
+        "power_imbalances": 10,
+        "external_pressures": [],
+        "internal_disputes": []
+    },
+    "alliance_evolution": {
+        "strengthening_factors": [],
+        "weakening_factors": [],
+        "expansion_potential": 40,
+        "dissolution_risks": 20,
+        "transformation_possibilities": []
+    }
+}

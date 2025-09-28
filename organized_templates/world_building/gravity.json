@@ -1,0 +1,52 @@
+{
+    "identity": {"$template": "$identity"},
+    "gravity_variations": {
+        "base_gravity": 9.8,
+        "gravity_modifier": 1.0,
+        "local_variations": {},
+        "altitude_effects": true,
+        "mass_influences": true
+    },
+    "gravity_effects": {
+        "movement_modifier": 1.0,
+        "jump_height_modifier": 1.0,
+        "fall_damage_modifier": 1.0,
+        "projectile_arc_modifier": 1.0,
+        "flight_difficulty": 1.0
+    },
+    "gravitational_anomalies": {
+        "zero_gravity_zones": [],
+        "high_gravity_areas": [],
+        "gravity_wells": [],
+        "anti_gravity_fields": [],
+        "gravity_storms": []
+    },
+    "gravity_manipulation": {
+        "gravity_control": false,
+        "gravity_magic": [],
+        "gravitational_artifacts": [],
+        "gravity_technology": [],
+        "personal_gravity_field": false
+    },
+    "environmental_gravity": {
+        "planetary_gravity": 9.8,
+        "moon_gravity": 1.6,
+        "space_gravity": 0.0,
+        "underwater_buoyancy": -2.0,
+        "magical_realm_gravity": 9.8
+    },
+    "gravity_adaptation": {
+        "adaptation_time": 168,
+        "adaptation_effects": {},
+        "gravity_sickness": 0,
+        "bone_density_changes": 0,
+        "muscle_atrophy": 0
+    },
+    "gravitational_physics": {
+        "tidal_forces": false,
+        "orbital_mechanics": true,
+        "gravitational_waves": false,
+        "time_dilation": false,
+        "relativistic_effects": false
+    }
+}

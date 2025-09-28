@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "languages": {
+        "primary_language": "common",
+        "official_languages": [],
+        "regional_languages": [],
+        "minority_languages": [],
+        "extinct_languages": []
+    },
+    "dialects": {
+        "regional_dialects": {},
+        "social_dialects": {},
+        "professional_jargon": {},
+        "age_variations": {},
+        "dialect_prestige": {}
+    },
+    "translation": {
+        "translation_services": false,
+        "magical_translation": false,
+        "universal_translator": false,
+        "translation_accuracy": 0.8,
+        "interpretation_skills": {}
+    },
+    "linguistic_features": {
+        "writing_system": "alphabetic",
+        "grammar_complexity": "moderate",
+        "phonetic_complexity": "moderate",
+        "vocabulary_size": 50000,
+        "linguistic_evolution": "slow"
+    },
+    "language_learning": {
+        "learning_difficulty": {},
+        "educational_systems": [],
+        "immersion_opportunities": [],
+        "language_schools": [],
+        "self_study_resources": []
+    },
+    "magical_languages": {
+        "arcane_languages": [],
+        "divine_languages": [],
+        "elemental_tongues": [],
+        "planar_languages": [],
+        "ancient_languages": []
+    },
+    "communication_methods": {
+        "spoken_language": true,
+        "written_language": true,
+        "sign_language": false,
+        "telepathic_communication": false,
+        "magical_messaging": false
+    },
+    "language_policies": {
+        "language_preservation": [],
+        "language_standardization": [],
+        "multilingual_education": false,
+        "language_rights": [],
+        "linguistic_discrimination": []
+    }
+}

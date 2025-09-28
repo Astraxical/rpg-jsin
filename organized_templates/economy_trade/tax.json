@@ -1,0 +1,94 @@
+{
+    "identity": {"$template": "$identity"},
+    "taxation_systems": {
+        "tax_structure": "progressive",
+        "tax_authority": "government",
+        "collection_method": "direct",
+        "tax_compliance": 80,
+        "evasion_rate": 0.15
+    },
+    "tax_types": {
+        "income_tax": {
+            "tax_rate": 0.2,
+            "exemption_threshold": 1000,
+            "progressive_brackets": {
+                "0-1000": 0.0,
+                "1001-5000": 0.1,
+                "5001-10000": 0.2,
+                "10001-25000": 0.3,
+                "25001+": 0.4
+            },
+            "deductions_allowed": [],
+            "collection_frequency": "annual"
+        },
+        "property_tax": {
+            "tax_rate": 0.02,
+            "assessment_method": "market_value",
+            "assessment_frequency": "annual",
+            "exemptions": [],
+            "collection_frequency": "annual"
+        },
+        "trade_tax": {
+            "tax_rate": 0.1,
+            "taxable_goods": [],
+            "exemptions": [],
+            "collection_point": "market",
+            "collection_frequency": "per_transaction"
+        },
+        "luxury_tax": {
+            "tax_rate": 0.3,
+            "luxury_threshold": 10000,
+            "luxury_categories": [],
+            "exemptions": [],
+            "collection_frequency": "per_purchase"
+        }
+    },
+    "tax_collection": {
+        "collection_efficiency": 85,
+        "collection_costs": 0.05,
+        "collection_methods": ["direct", "withholding", "self_assessment"],
+        "enforcement_mechanisms": [],
+        "penalty_system": {
+            "late_payment": 0.05,
+            "underpayment": 0.1,
+            "tax_evasion": 0.5,
+            "fraud": 1.0,
+            "interest_rate": 0.08
+        }
+    },
+    "tax_revenue": {
+        "total_revenue": 0,
+        "revenue_allocation": {
+            "military": 0.3,
+            "infrastructure": 0.25,
+            "education": 0.15,
+            "healthcare": 0.1,
+            "administration": 0.1,
+            "other": 0.1
+        },
+        "budget_dependency": 0.8,
+        "revenue_stability": 0.7,
+        "growth_rate": 0.03
+    },
+    "tax_policy": {
+        "policy_objectives": [],
+        "economic_incentives": {},
+        "social_objectives": [],
+        "revenue_targets": {},
+        "policy_changes": []
+    },
+    "tax_compliance": {
+        "voluntary_compliance": 70,
+        "audit_rate": 0.05,
+        "penalty_rates": {},
+        "appeal_process": [],
+        "dispute_resolution": []
+    },
+    "tax_exemptions": {
+        "religious_exemptions": [],
+        "charitable_exemptions": [],
+        "economic_incentives": [],
+        "social_exemptions": [],
+        "temporary_exemptions": []
+    }
+}

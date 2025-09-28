@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "caravan_composition": {
+        "caravan_size": "medium",
+        "wagon_count": 5,
+        "guard_count": 8,
+        "merchant_count": 3,
+        "total_personnel": 20
+    },
+    "caravan_cargo": {
+        "cargo_capacity": 2000,
+        "current_cargo": 0,
+        "cargo_types": [],
+        "cargo_value": 0,
+        "cargo_security": "standard"
+    },
+    "caravan_route": {
+        "origin": "unknown",
+        "destination": "unknown",
+        "route_distance": 0,
+        "estimated_travel_time": 0,
+        "waypoints": []
+    },
+    "caravan_security": {
+        "security_level": "moderate",
+        "guard_equipment": [],
+        "defensive_measures": [],
+        "threat_assessment": {},
+        "insurance_coverage": false
+    },
+    "caravan_logistics": {
+        "supply_management": {},
+        "route_planning": {},
+        "schedule_adherence": 80,
+        "emergency_protocols": [],
+        "communication_methods": []
+    },
+    "caravan_economics": {
+        "operating_costs": {},
+        "profit_margins": {},
+        "trade_agreements": [],
+        "payment_methods": [],
+        "financial_backing": []
+    },
+    "caravan_hazards": {
+        "bandit_risk": 0.2,
+        "weather_risk": 0.3,
+        "monster_risk": 0.1,
+        "mechanical_failure": 0.15,
+        "political_risk": 0.05
+    },
+    "caravan_services": {
+        "passenger_transport": false,
+        "message_delivery": true,
+        "escort_services": false,
+        "trade_brokerage": true,
+        "information_exchange": true
+    }
+}

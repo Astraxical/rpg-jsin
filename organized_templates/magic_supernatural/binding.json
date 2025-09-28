@@ -1,0 +1,68 @@
+{
+    "identity": {"$template": "$identity"},
+    "magical_contracts": {
+        "contract_type": "none",
+        "contract_terms": [],
+        "contract_duration": 0,
+        "contract_enforcement": "magical",
+        "contract_penalties": []
+    },
+    "binding_types": {
+        "soul_binding": {
+            "binding_strength": 0,
+            "soul_connection": false,
+            "binding_permanence": false,
+            "soul_damage_risk": 0.1,
+            "binding_benefits": {}
+        },
+        "magical_binding": {
+            "binding_power": 0,
+            "magical_enforcement": true,
+            "binding_conditions": [],
+            "binding_loopholes": [],
+            "magical_penalties": {}
+        },
+        "divine_binding": {
+            "divine_authority": null,
+            "divine_enforcement": false,
+            "sacred_oath": false,
+            "divine_punishment": [],
+            "divine_rewards": []
+        },
+        "planar_binding": {
+            "planar_entity": null,
+            "binding_circle": false,
+            "planar_laws": [],
+            "binding_duration": 0,
+            "escape_conditions": []
+        }
+    },
+    "binding_creation": {
+        "binding_ritual": [],
+        "required_components": [],
+        "ritual_complexity": "moderate",
+        "creation_cost": 0,
+        "success_rate": 0.8
+    },
+    "binding_effects": {
+        "compulsion_effects": [],
+        "restriction_effects": [],
+        "enhancement_effects": [],
+        "protective_effects": [],
+        "punishment_effects": []
+    },
+    "binding_resistance": {
+        "resistance_methods": [],
+        "breaking_conditions": [],
+        "resistance_strength": 0,
+        "escape_attempts": 0,
+        "binding_weakening": 0
+    },
+    "binding_consequences": {
+        "violation_penalties": [],
+        "fulfillment_rewards": [],
+        "binding_completion": [],
+        "binding_failure": [],
+        "collateral_effects": []
+    }
+}

@@ -5,17 +5,33 @@
         "growth_points": 0,
         "evolution_requirements": [],
         "maximum_evolution": 10,
-        "evolution_path": "linear"
+        "evolution_path": {
+            "$options": ["linear", "branching", "circular", "random", "user_directed", "environmental", "combat_based", "magical_based"],
+            "$default": "linear"
+        }
     },
     "transformation_system": {
         "transformation_triggers": [],
         "transformation_materials": [],
         "transformation_rituals": [],
-        "transformation_costs": {},
+        "transformation_costs": {
+            "gold_cost": 0,
+            "material_cost": {},
+            "time_cost": 0,
+            "experience_cost": 0,
+            "mana_cost": 0
+        },
         "transformation_time": 0
     },
     "evolution_benefits": {
-        "stat_improvements": {},
+        "stat_improvements": {
+            "damage_increase": 0,
+            "defense_increase": 0,
+            "durability_increase": 0,
+            "accuracy_increase": 0,
+            "speed_increase": 0,
+            "magical_power_increase": 0
+        },
         "new_abilities": [],
         "enhanced_properties": {},
         "visual_changes": [],

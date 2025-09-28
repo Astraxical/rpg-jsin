@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "tunnel_structure": {
+        "tunnel_type": "mountain_pass",
+        "tunnel_length": 200,
+        "tunnel_height": 3,
+        "tunnel_width": 4,
+        "construction_method": "excavation"
+    },
+    "underground_passages": {
+        "excavation_depth": 10,
+        "geological_conditions": "stable_rock",
+        "groundwater_issues": false,
+        "structural_support": "stone_arches",
+        "ventilation_system": "natural"
+    },
+    "tunnel_construction": {
+        "construction_cost": 100000,
+        "construction_time": 730,
+        "excavation_volume": 2400,
+        "support_materials": {"timber": 500, "stone": 800},
+        "specialized_workers": 30
+    },
+    "tunnel_safety": {
+        "structural_stability": 90,
+        "collapse_risk": 0.02,
+        "flooding_risk": 0.05,
+        "air_quality": "adequate",
+        "emergency_exits": 2
+    },
+    "tunnel_maintenance": {
+        "maintenance_frequency": 60,
+        "maintenance_cost": 1000,
+        "structural_inspections": 30,
+        "drainage_maintenance": 14,
+        "ventilation_upkeep": 7
+    },
+    "tunnel_usage": {
+        "traffic_capacity": 50,
+        "usage_restrictions": [],
+        "toll_system": false,
+        "lighting_system": "torches",
+        "security_measures": []
+    },
+    "environmental_factors": {
+        "temperature_control": "natural",
+        "humidity_levels": "high",
+        "air_circulation": "limited",
+        "water_drainage": "gravity",
+        "pest_control": "minimal"
+    },
+    "strategic_value": {
+        "military_importance": "high",
+        "trade_significance": "major",
+        "defensive_potential": "excellent",
+        "alternative_routes": "none",
+        "control_importance": "critical"
+    }
+}

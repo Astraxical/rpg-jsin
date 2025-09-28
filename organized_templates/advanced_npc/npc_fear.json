@@ -1,0 +1,68 @@
+{
+    "identity": {"$template": "$identity"},
+    "fear_response": {
+        "fear_sensitivity": 50,
+        "fight_or_flight": "flight",
+        "fear_recovery_time": 300,
+        "fear_threshold": 50,
+        "panic_susceptibility": 30
+    },
+    "phobias": {
+        "specific_phobias": [],
+        "phobia_severity": {},
+        "phobia_triggers": {},
+        "avoidance_behaviors": {},
+        "phobia_origins": {}
+    },
+    "fear_categories": {
+        "survival_fears": {
+            "death": 80,
+            "injury": 60,
+            "starvation": 40,
+            "exposure": 30,
+            "predators": 70
+        },
+        "social_fears": {
+            "rejection": 40,
+            "humiliation": 50,
+            "isolation": 30,
+            "judgment": 35,
+            "conflict": 45
+        },
+        "existential_fears": {
+            "meaninglessness": 20,
+            "unknown": 40,
+            "change": 30,
+            "loss_of_control": 50,
+            "failure": 45
+        }
+    },
+    "fear_management": {
+        "coping_mechanisms": [],
+        "fear_tolerance": 50,
+        "courage_development": 30,
+        "support_systems": [],
+        "professional_help": false
+    },
+    "fear_effects": {
+        "behavioral_changes": [],
+        "decision_impact": 0.3,
+        "performance_degradation": 0.2,
+        "social_withdrawal": 0.1,
+        "physical_symptoms": []
+    },
+    "fear_learning": {
+        "fear_conditioning": [],
+        "trauma_responses": [],
+        "fear_generalization": 0.2,
+        "fear_extinction": 0.1,
+        "resilience_building": 0.3
+    },
+    "protective_behaviors": {
+        "risk_assessment": 70,
+        "safety_seeking": 60,
+        "preparation_behaviors": [],
+        "escape_planning": 40,
+        "protective_rituals": []
+    }
+}

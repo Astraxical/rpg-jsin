@@ -1,0 +1,178 @@
+{
+    "identity": {"$template": "$identity"},
+    "currency_system": {
+        "primary_currency": {
+            "$options": ["gold_standard", "silver_standard", "fiat_currency", "commodity_backed", "magical_energy", "divine_blessing", "trade_tokens"],
+            "$default": "gold_standard"
+        },
+        "currency_backing": {
+            "$options": ["precious_metals", "government_promise", "magical_energy", "divine_authority", "commodity_basket", "labor_value"],
+            "$default": "precious_metals"
+        },
+        "issuing_authority": {
+            "$options": ["central_government", "royal_treasury", "merchant_guild", "banking_consortium", "divine_temple", "magical_institution"],
+            "$default": "central_government"
+        }
+    },
+    "denominations": {
+        "coins": {
+            "copper_piece": {
+                "value": 1,
+                "material": "copper",
+                "weight": 3.5,
+                "diameter": 19,
+                "common_usage": "daily_transactions"
+            },
+            "silver_piece": {
+                "value": 10,
+                "material": "silver",
+                "weight": 3.0,
+                "diameter": 18,
+                "common_usage": "moderate_purchases"
+            },
+            "gold_piece": {
+                "value": 100,
+                "material": "gold",
+                "weight": 3.2,
+                "diameter": 17,
+                "common_usage": "major_transactions"
+            },
+            "platinum_piece": {
+                "value": 1000,
+                "material": "platinum",
+                "weight": 3.0,
+                "diameter": 16,
+                "common_usage": "luxury_purchases"
+            }
+        },
+        "paper_money": {
+            "promissory_note": {
+                "value": "variable",
+                "backing": "bank_guarantee",
+                "security_features": ["watermark", "special_ink", "magical_seal"],
+                "acceptance": "limited"
+            },
+            "government_bond": {
+                "value": "variable",
+                "backing": "government_promise",
+                "interest_bearing": true,
+                "maturity_period": 365
+            }
+        },
+        "alternative_currencies": {
+            "trade_tokens": {
+                "value": "variable",
+                "backing": "guild_guarantee",
+                "usage": "specific_trades",
+                "transferability": "limited"
+            },
+            "magical_crystals": {
+                "value": "energy_dependent",
+                "backing": "stored_mana",
+                "usage": "magical_transactions",
+                "volatility": "high"
+            }
+        }
+    },
+    "exchange_rates": {
+        "internal_rates": {
+            "copper_to_silver": 10,
+            "silver_to_gold": 10,
+            "gold_to_platinum": 10,
+            "stability": 0.95
+        },
+        "foreign_exchange": {
+            "neighboring_kingdoms": {
+                "kingdom_a": 1.2,
+                "kingdom_b": 0.8,
+                "kingdom_c": 1.5
+            },
+            "trade_empire": 2.0,
+            "merchant_republics": 1.1,
+            "exchange_volatility": 0.1
+        },
+        "black_market_rates": {
+            "premium": 0.2,
+            "discount": 0.15,
+            "risk_factor": 0.3,
+            "availability": "limited"
+        }
+    },
+    "monetary_policy": {
+        "money_supply": {
+            "total_circulation": 1000000,
+            "growth_rate": 0.03,
+            "distribution": {
+                "government": 0.3,
+                "banks": 0.4,
+                "public": 0.3
+            }
+        },
+        "interest_rates": {
+            "central_rate": 0.05,
+            "lending_rate": 0.08,
+            "savings_rate": 0.02,
+            "rate_stability": 0.9
+        },
+        "inflation_control": {
+            "target_inflation": 0.02,
+            "tolerance_band": 0.01,
+            "control_mechanisms": ["money_supply", "interest_rates", "reserve_requirements"]
+        }
+    },
+    "currency_security": {
+        "anti_counterfeiting": {
+            "physical_security": ["complex_minting", "special_alloys", "unique_designs"],
+            "magical_security": ["enchanted_metals", "magical_signatures", "divine_blessings"],
+            "detection_methods": ["weight_testing", "magical_scanning", "expert_examination"]
+        },
+        "legal_framework": {
+            "counterfeiting_penalties": {
+                "$options": ["fine", "imprisonment", "exile", "death", "magical_punishment"],
+                "$default": "imprisonment"
+            },
+            "currency_crimes": ["counterfeiting", "debasement", "hoarding", "illegal_exchange"],
+            "enforcement_agencies": ["royal_guard", "merchant_police", "magical_investigators"]
+        }
+    },
+    "economic_indicators": {
+        "currency_strength": {
+            "purchasing_power": 1.0,
+            "international_confidence": 0.8,
+            "stability_index": 0.85,
+            "liquidity_ratio": 0.9
+        },
+        "circulation_metrics": {
+            "velocity_of_money": 4.2,
+            "hoarding_rate": 0.15,
+            "transaction_frequency": 1.2,
+            "economic_activity": 0.8
+        }
+    },
+    "special_currencies": {
+        "ceremonial_currency": {
+            "ritual_coins": {
+                "value": "symbolic",
+                "usage": "religious_ceremonies",
+                "material": "blessed_metals",
+                "circulation": "restricted"
+            }
+        },
+        "emergency_currency": {
+            "siege_tokens": {
+                "value": "temporary",
+                "usage": "crisis_periods",
+                "backing": "future_promise",
+                "acceptance": "mandatory"
+            }
+        },
+        "magical_currency": {
+            "mana_crystals": {
+                "value": "energy_content",
+                "usage": "magical_transactions",
+                "volatility": "extreme",
+                "storage_requirements": "special"
+            }
+        }
+    }
+}

@@ -1,11 +1,26 @@
 {
     "identity": {"$template": "$identity"},
     "summoning_system": {
-        "summoning_type": "creature",
-        "summoning_method": "ritual",
-        "power_source": "mana",
-        "control_mechanism": "binding",
-        "dismissal_method": "command"
+        "summoning_type": {
+            "$options": ["creature", "object", "energy", "spirit", "elemental", "demon", "angel", "construct", "undead"],
+            "$default": "creature"
+        },
+        "summoning_method": {
+            "$options": ["ritual", "spell", "artifact", "natural_ability", "divine_intervention", "pact", "sacrifice"],
+            "$default": "ritual"
+        },
+        "power_source": {
+            "$options": ["mana", "life_force", "divine_power", "elemental_energy", "soul_energy", "planar_energy", "artifact_power"],
+            "$default": "mana"
+        },
+        "control_mechanism": {
+            "$options": ["binding", "contract", "domination", "persuasion", "friendship", "payment", "threat"],
+            "$default": "binding"
+        },
+        "dismissal_method": {
+            "$options": ["command", "ritual", "time_limit", "task_completion", "mutual_agreement", "banishment", "destruction"],
+            "$default": "command"
+        }
     },
     "creature_summoning": {
         "summonable_creatures": {
@@ -15,10 +30,34 @@
             "angels": {"difficulty": "extreme", "mana_cost": 200, "duration": 300, "loyalty": "conditional"},
             "familiars": {"difficulty": "easy", "mana_cost": 20, "duration": "permanent", "loyalty": "devoted"}
         },
-        "creature_abilities": {},
-        "creature_limitations": {},
-        "creature_personalities": {},
-        "creature_requirements": {}
+        "creature_abilities": {
+            "elementals": ["elemental_mastery", "environmental_immunity", "energy_projection"],
+            "spirits": ["intangibility", "possession", "spiritual_sight", "memory_access"],
+            "demons": ["corruption", "temptation", "dark_magic", "fear_aura"],
+            "angels": ["divine_magic", "healing", "purification", "divine_sight"],
+            "familiars": ["telepathic_link", "spell_storage", "enhanced_senses"]
+        },
+        "creature_limitations": {
+            "elementals": ["opposing_element_weakness", "planar_binding"],
+            "spirits": ["holy_vulnerability", "anchor_dependence"],
+            "demons": ["holy_weakness", "true_name_binding", "contract_obligations"],
+            "angels": ["evil_environment_weakness", "divine_mission_priority"],
+            "familiars": ["caster_dependence", "limited_power"]
+        },
+        "creature_personalities": {
+            "elementals": "primal_and_instinctual",
+            "spirits": "mysterious_and_knowledgeable",
+            "demons": "cunning_and_malicious",
+            "angels": "righteous_and_dutiful",
+            "familiars": "loyal_and_helpful"
+        },
+        "creature_requirements": {
+            "elementals": ["elemental_focus", "planar_connection"],
+            "spirits": ["spiritual_medium", "ancestral_link"],
+            "demons": ["protective_circle", "binding_contract", "soul_protection"],
+            "angels": ["pure_intent", "divine_blessing", "holy_ground"],
+            "familiars": ["bonding_ritual", "mutual_consent"]
+        }
     },
     "summoning_requirements": {
         "skill_requirements": {

@@ -1,0 +1,66 @@
+{
+    "identity": {"$template": "$identity"},
+    "ancestral_connections": {
+        "known_ancestors": [],
+        "ancestral_lineage": [],
+        "family_tree_depth": 0,
+        "ancestral_communication": false,
+        "spiritual_heritage": []
+    },
+    "ancestor_guidance": {
+        "guidance_frequency": "never",
+        "guidance_clarity": 0,
+        "guidance_accuracy": 0,
+        "guidance_methods": [],
+        "guidance_topics": []
+    },
+    "ancestral_powers": {
+        "inherited_abilities": [],
+        "ancestral_blessings": [],
+        "family_magic": [],
+        "bloodline_powers": [],
+        "generational_knowledge": []
+    },
+    "spirit_manifestation": {
+        "manifestation_ability": false,
+        "manifestation_frequency": "never",
+        "manifestation_strength": 0,
+        "manifestation_duration": 0,
+        "manifestation_triggers": []
+    },
+    "ancestral_wisdom": {
+        "accumulated_knowledge": [],
+        "life_experiences": [],
+        "historical_insights": [],
+        "cultural_memory": [],
+        "practical_skills": []
+    },
+    "ancestral_obligations": {
+        "family_duties": [],
+        "ancestral_requests": [],
+        "unfinished_business": [],
+        "family_honor": 50,
+        "legacy_preservation": []
+    },
+    "ancestral_protection": {
+        "protective_presence": 0,
+        "warning_systems": [],
+        "spiritual_shields": [],
+        "curse_resistance": 0,
+        "family_guardianship": 0
+    },
+    "ancestral_conflicts": {
+        "family_feuds": [],
+        "ancestral_enemies": [],
+        "generational_curses": [],
+        "spiritual_disputes": [],
+        "legacy_conflicts": []
+    },
+    "veneration_practices": {
+        "ancestor_worship": false,
+        "memorial_rituals": [],
+        "offering_practices": [],
+        "shrine_maintenance": false,
+        "remembrance_ceremonies": []
+    }
+}

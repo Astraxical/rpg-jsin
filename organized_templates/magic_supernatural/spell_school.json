@@ -1,0 +1,160 @@
+{
+    "identity": {"$template": "$identity"},
+    "magic_school_classifications": {
+        "primary_school": {
+            "$options": ["none", "evocation", "abjuration", "conjuration", "divination", "enchantment", "illusion", "necromancy", "transmutation"],
+            "$default": "none"
+        },
+        "secondary_schools": [],
+        "school_mastery": {
+            "evocation": 0,
+            "abjuration": 0,
+            "conjuration": 0,
+            "divination": 0,
+            "enchantment": 0,
+            "illusion": 0,
+            "necromancy": 0,
+            "transmutation": 0
+        },
+        "school_restrictions": [],
+        "school_bonuses": {
+            "evocation": {
+                "damage_bonus": 0,
+                "range_bonus": 0,
+                "casting_speed": 0
+            },
+            "abjuration": {
+                "protection_bonus": 0,
+                "dispel_bonus": 0,
+                "ward_strength": 0
+            },
+            "conjuration": {
+                "summoning_bonus": 0,
+                "creation_bonus": 0,
+                "duration_bonus": 0
+            },
+            "divination": {
+                "accuracy_bonus": 0,
+                "range_bonus": 0,
+                "clarity_bonus": 0
+            },
+            "enchantment": {
+                "influence_bonus": 0,
+                "duration_bonus": 0,
+                "resistance_penetration": 0
+            },
+            "illusion": {
+                "realism_bonus": 0,
+                "complexity_bonus": 0,
+                "detection_resistance": 0
+            },
+            "necromancy": {
+                "undead_control_bonus": 0,
+                "death_magic_bonus": 0,
+                "soul_manipulation_bonus": 0
+            },
+            "transmutation": {
+                "transformation_bonus": 0,
+                "permanence_bonus": 0,
+                "complexity_bonus": 0
+            }
+        }
+    },
+    "arcane_schools": {
+        "evocation": {
+            "specialization_level": 0,
+            "spell_power_bonus": 0,
+            "casting_efficiency": 1.0,
+            "elemental_focus": [],
+            "destruction_mastery": 0
+        },
+        "abjuration": {
+            "specialization_level": 0,
+            "protection_bonus": 0,
+            "ward_efficiency": 1.0,
+            "dispel_mastery": 0,
+            "defensive_focus": []
+        },
+        "conjuration": {
+            "specialization_level": 0,
+            "summoning_bonus": 0,
+            "creation_efficiency": 1.0,
+            "planar_mastery": 0,
+            "manifestation_focus": []
+        },
+        "divination": {
+            "specialization_level": 0,
+            "knowledge_bonus": 0,
+            "prediction_accuracy": 1.0,
+            "scrying_mastery": 0,
+            "information_focus": []
+        },
+        "enchantment": {
+            "specialization_level": 0,
+            "influence_bonus": 0,
+            "charm_efficiency": 1.0,
+            "mind_mastery": 0,
+            "control_focus": []
+        },
+        "illusion": {
+            "specialization_level": 0,
+            "deception_bonus": 0,
+            "illusion_realism": 1.0,
+            "phantasm_mastery": 0,
+            "trickery_focus": []
+        },
+        "necromancy": {
+            "specialization_level": 0,
+            "death_bonus": 0,
+            "undead_control": 1.0,
+            "soul_mastery": 0,
+            "darkness_focus": []
+        },
+        "transmutation": {
+            "specialization_level": 0,
+            "change_bonus": 0,
+            "transformation_efficiency": 1.0,
+            "alteration_mastery": 0,
+            "modification_focus": []
+        }
+    },
+    "school_relationships": {
+        "opposing_schools": {
+            "evocation": ["abjuration"],
+            "abjuration": ["evocation"],
+            "conjuration": ["abjuration"],
+            "divination": ["illusion"],
+            "enchantment": ["necromancy"],
+            "illusion": ["divination"],
+            "necromancy": ["enchantment"],
+            "transmutation": ["abjuration"]
+        },
+        "complementary_schools": {
+            "evocation": ["transmutation", "conjuration"],
+            "abjuration": ["divination", "enchantment"],
+            "conjuration": ["evocation", "transmutation"],
+            "divination": ["abjuration", "enchantment"],
+            "enchantment": ["illusion", "divination"],
+            "illusion": ["enchantment", "transmutation"],
+            "necromancy": ["conjuration", "transmutation"],
+            "transmutation": ["evocation", "illusion"]
+        },
+        "forbidden_combinations": [],
+        "synergistic_effects": {},
+        "school_conflicts": []
+    },
+    "school_training": {
+        "formal_education": [],
+        "self_taught_schools": [],
+        "mentor_training": {},
+        "institutional_learning": [],
+        "experimental_discovery": []
+    },
+    "school_philosophy": {
+        "magical_worldview": {},
+        "ethical_stance": {},
+        "power_philosophy": {},
+        "knowledge_approach": {},
+        "application_principles": []
+    }
+}

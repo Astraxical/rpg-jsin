@@ -1,9 +1,18 @@
 {
     "identity": {"$template": "$identity"},
     "political_systems": {
-        "government_type": "monarchy",
-        "power_structure": "centralized",
-        "succession_method": "hereditary",
+        "government_type": {
+            "$options": ["monarchy", "republic", "democracy", "oligarchy", "theocracy", "autocracy", "federation", "confederation", "city_state", "tribal_council"],
+            "$default": "monarchy"
+        },
+        "power_structure": {
+            "$options": ["centralized", "decentralized", "federal", "confederate", "unitary", "feudal"],
+            "$default": "centralized"
+        },
+        "succession_method": {
+            "$options": ["hereditary", "elected", "appointed", "meritocratic", "divine_selection", "trial_by_combat", "lottery"],
+            "$default": "hereditary"
+        },
         "term_limits": false,
         "election_system": "none"
     },
@@ -52,7 +61,13 @@
         "military_service": "voluntary"
     },
     "foreign_relations": {
-        "diplomatic_status": {},
+        "diplomatic_status": {
+            "allied_nations": [],
+            "neutral_nations": [],
+            "hostile_nations": [],
+            "trade_partners": [],
+            "diplomatic_immunity": true
+        },
         "trade_agreements": [],
         "military_alliances": [],
         "territorial_disputes": [],

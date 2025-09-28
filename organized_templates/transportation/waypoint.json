@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "navigation_markers": {
+        "marker_type": "stone_cairn",
+        "marker_visibility": "high",
+        "marker_durability": 90,
+        "marker_maintenance": 180,
+        "marker_accuracy": 95
+    },
+    "waypoint_information": {
+        "location_coordinates": [0, 0],
+        "elevation": 0,
+        "landmark_description": "stone_marker",
+        "distance_markers": {},
+        "direction_indicators": []
+    },
+    "navigation_aids": {
+        "compass_bearings": {},
+        "distance_measurements": {},
+        "route_directions": [],
+        "hazard_warnings": [],
+        "resource_information": []
+    },
+    "waypoint_network": {
+        "connected_waypoints": [],
+        "network_coverage": 70,
+        "route_redundancy": 2,
+        "network_maintenance": 90,
+        "information_consistency": 85
+    },
+    "waypoint_services": {
+        "rest_area": false,
+        "water_source": false,
+        "shelter": false,
+        "supply_cache": false,
+        "emergency_supplies": false
+    },
+    "waypoint_construction": {
+        "construction_cost": 100,
+        "construction_time": 1,
+        "required_materials": {"stone": 50, "metal": 5},
+        "skilled_labor": 1,
+        "maintenance_access": "easy"
+    },
+    "environmental_factors": {
+        "weather_resistance": 80,
+        "visibility_conditions": {},
+        "seasonal_accessibility": {},
+        "natural_hazards": [],
+        "wildlife_interference": 0.1
+    },
+    "strategic_importance": {
+        "navigation_criticality": "moderate",
+        "route_alternatives": 2,
+        "military_significance": "low",
+        "trade_importance": "moderate",
+        "emergency_value": "high"
+    }
+}

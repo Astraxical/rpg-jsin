@@ -1,0 +1,68 @@
+{
+    "identity": {"$template": "$identity"},
+    "void_dimension": {
+        "access_methods": ["void_magic", "reality_tears", "dimensional_breach", "void_artifacts"],
+        "access_difficulty": "impossible",
+        "dimensional_stability": "chaotic",
+        "void_density": "absolute",
+        "time_flow": "nonexistent"
+    },
+    "void_characteristics": {
+        "absolute_emptiness": true,
+        "reality_absence": true,
+        "concept_negation": true,
+        "existence_erosion": true,
+        "entropy_acceleration": "extreme"
+    },
+    "void_entities": {
+        "void_spawn": {
+            "existence_level": "questionable",
+            "reality_interaction": "destructive",
+            "communication": "impossible",
+            "hostility": "absolute",
+            "comprehension": "beyond_mortal"
+        },
+        "entropy_lords": {
+            "power_level": "cosmic",
+            "reality_manipulation": "absolute",
+            "existence_threat": "universal",
+            "motivation": "entropy",
+            "defeat_possibility": "none"
+        },
+        "void_echoes": {
+            "nature": "memory_fragments",
+            "coherence": "minimal",
+            "information_value": "corrupted",
+            "interaction_safety": "dangerous",
+            "reality_impact": "negative"
+        }
+    },
+    "void_effects": {
+        "existence_drain": 1.0,
+        "reality_weakening": 0.9,
+        "concept_erosion": 0.8,
+        "memory_dissolution": 0.7,
+        "identity_loss": 0.6
+    },
+    "void_dangers": {
+        "complete_annihilation": 1.0,
+        "reality_corruption": 0.9,
+        "existence_forgetting": 0.8,
+        "concept_deletion": 0.7,
+        "universal_threat": 0.1
+    },
+    "void_protection": {
+        "protection_methods": ["reality_anchors", "existence_shields", "concept_barriers"],
+        "protection_effectiveness": 0.1,
+        "protection_duration": 1,
+        "protection_cost": "extreme",
+        "protection_availability": "legendary"
+    },
+    "void_research": {
+        "research_safety": "impossible",
+        "knowledge_corruption": true,
+        "researcher_survival": 0.0,
+        "information_reliability": 0.0,
+        "research_value": "negative"
+    }
+}

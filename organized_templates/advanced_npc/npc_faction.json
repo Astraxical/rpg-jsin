@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "faction_allegiances": {
+        "primary_faction": null,
+        "secondary_factions": [],
+        "faction_loyalty": {},
+        "faction_rank": {},
+        "faction_standing": {}
+    },
+    "faction_conflicts": {
+        "enemy_factions": [],
+        "allied_factions": [],
+        "neutral_factions": [],
+        "conflict_intensity": {},
+        "war_participation": []
+    },
+    "faction_involvement": {
+        "membership_level": "none",
+        "participation_frequency": "never",
+        "contribution_level": 0,
+        "leadership_role": false,
+        "recruitment_activity": 0
+    },
+    "faction_benefits": {
+        "protection_received": 0,
+        "resource_access": [],
+        "information_sharing": 0,
+        "social_status": 0,
+        "economic_advantages": []
+    },
+    "faction_obligations": {
+        "loyalty_requirements": [],
+        "service_duties": [],
+        "financial_contributions": 0,
+        "combat_obligations": [],
+        "secrecy_requirements": []
+    },
+    "faction_relationships": {
+        "faction_contacts": [],
+        "mentor_figures": [],
+        "rival_members": [],
+        "trusted_allies": [],
+        "suspected_enemies": []
+    },
+    "faction_knowledge": {
+        "faction_secrets": [],
+        "strategic_information": [],
+        "member_intelligence": {},
+        "operational_knowledge": [],
+        "historical_knowledge": []
+    },
+    "faction_goals": {
+        "personal_faction_goals": [],
+        "faction_mission_alignment": 50,
+        "ideological_commitment": 30,
+        "pragmatic_involvement": 70,
+        "long_term_vision": []
+    }
+}

@@ -27,8 +27,20 @@
     "combat_techniques": {"$ref": "common_structures/technique_collection.json"},
     "weapon_bonding": {
         "bonded_weapons": [],
-        "bond_strength": {},
-        "bond_benefits": {},
+        "bond_strength": {
+            "none": 0.0,
+            "familiar": 0.2,
+            "attuned": 0.5,
+            "bonded": 0.8,
+            "soul_bound": 1.0
+        },
+        "bond_benefits": {
+            "accuracy_bonus": 0.0,
+            "damage_bonus": 0.0,
+            "critical_chance": 0.0,
+            "durability_bonus": 0.0,
+            "special_abilities": []
+        },
         "bond_requirements": []
     }
 }

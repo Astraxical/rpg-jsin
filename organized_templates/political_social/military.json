@@ -1,0 +1,68 @@
+{
+    "identity": {"$template": "$identity"},
+    "military_structure": {
+        "military_type": "feudal",
+        "command_structure": "hierarchical",
+        "total_forces": 1000,
+        "active_personnel": 800,
+        "reserve_forces": 200
+    },
+    "military_organization": {
+        "army_divisions": {
+            "infantry": 600,
+            "cavalry": 150,
+            "archers": 100,
+            "siege_engineers": 50,
+            "support_staff": 100
+        },
+        "naval_forces": {
+            "warships": 5,
+            "transport_ships": 10,
+            "naval_personnel": 200,
+            "coastal_defenses": 3,
+            "naval_bases": 2
+        },
+        "special_forces": {
+            "elite_guards": 20,
+            "scouts": 30,
+            "magical_units": 0,
+            "intelligence": 10,
+            "specialists": 15
+        }
+    },
+    "military_ranks": {
+        "officer_ranks": ["general", "colonel", "major", "captain", "lieutenant"],
+        "enlisted_ranks": ["sergeant", "corporal", "private"],
+        "promotion_criteria": {},
+        "rank_privileges": {},
+        "command_authority": {}
+    },
+    "military_training": {
+        "basic_training": 12,
+        "advanced_training": 24,
+        "specialized_training": {},
+        "combat_readiness": 70,
+        "training_facilities": 3
+    },
+    "military_equipment": {
+        "standard_weapons": ["sword", "spear", "bow"],
+        "armor_types": ["leather", "chainmail", "plate"],
+        "siege_equipment": ["catapult", "ballista"],
+        "equipment_quality": "standard",
+        "equipment_maintenance": 80
+    },
+    "military_strategy": {
+        "defensive_strategy": "castle_defense",
+        "offensive_capabilities": "limited",
+        "tactical_doctrines": [],
+        "intelligence_gathering": 40,
+        "strategic_planning": 60
+    },
+    "military_logistics": {
+        "supply_lines": [],
+        "logistics_capacity": 70,
+        "medical_support": 50,
+        "communication_systems": ["messengers", "signal_fires"],
+        "transportation": ["horses", "carts"]
+    }
+}

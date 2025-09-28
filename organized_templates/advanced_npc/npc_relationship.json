@@ -1,0 +1,94 @@
+{
+    "identity": {"$template": "$identity"},
+    "relationship_dynamics": {
+        "relationship_types": {
+            "family": {
+                "parents": [],
+                "siblings": [],
+                "children": [],
+                "extended_family": [],
+                "family_closeness": 50
+            },
+            "friends": {
+                "close_friends": [],
+                "casual_friends": [],
+                "childhood_friends": [],
+                "friendship_quality": 50,
+                "social_circle_size": 5
+            },
+            "romantic": {
+                "current_partner": null,
+                "past_relationships": [],
+                "romantic_interests": [],
+                "relationship_status": "single",
+                "romantic_experience": 0
+            },
+            "professional": {
+                "colleagues": [],
+                "mentors": [],
+                "students": [],
+                "business_partners": [],
+                "professional_network": 10
+            },
+            "enemies": {
+                "active_enemies": [],
+                "past_conflicts": [],
+                "rivalry_level": 0,
+                "hostility_reasons": [],
+                "reconciliation_potential": 30
+            }
+        },
+        "relationship_strength": {},
+        "relationship_history": {},
+        "relationship_status": {}
+    },
+    "social_connections": {
+        "social_network_size": 0,
+        "close_relationships": 0,
+        "acquaintances": 0,
+        "professional_contacts": 0,
+        "social_influence": 0
+    },
+    "relationship_management": {
+        "relationship_maintenance": 50,
+        "conflict_resolution": 60,
+        "emotional_intelligence": 50,
+        "social_skills": 50,
+        "empathy_level": 50
+    },
+    "trust_system": {
+        "trust_levels": {},
+        "trust_building": 50,
+        "trust_breaking": [],
+        "forgiveness_capacity": 50,
+        "betrayal_sensitivity": 50
+    },
+    "communication_patterns": {
+        "communication_style": "direct",
+        "listening_skills": 50,
+        "expression_clarity": 50,
+        "emotional_expression": 50,
+        "conflict_communication": 40
+    },
+    "relationship_goals": {
+        "desired_relationships": [],
+        "relationship_priorities": {},
+        "social_aspirations": [],
+        "relationship_fears": [],
+        "intimacy_comfort": 50
+    },
+    "social_behavior": {
+        "social_energy": 50,
+        "group_dynamics": 50,
+        "leadership_tendency": 30,
+        "followership_tendency": 70,
+        "social_adaptability": 60
+    },
+    "relationship_challenges": {
+        "social_anxieties": [],
+        "relationship_patterns": [],
+        "attachment_style": "secure",
+        "boundary_setting": 50,
+        "codependency_risk": 20
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "identity": {"$template": "$identity"},
+    "spell_power_levels": {
+        "cantrip": {"power_level": 0, "mana_cost": 1, "casting_time": 1, "difficulty": "trivial"},
+        "first_level": {"power_level": 1, "mana_cost": 5, "casting_time": 6, "difficulty": "easy"},
+        "second_level": {"power_level": 2, "mana_cost": 10, "casting_time": 12, "difficulty": "moderate"},
+        "third_level": {"power_level": 3, "mana_cost": 20, "casting_time": 18, "difficulty": "hard"},
+        "fourth_level": {"power_level": 4, "mana_cost": 35, "casting_time": 24, "difficulty": "very_hard"},
+        "fifth_level": {"power_level": 5, "mana_cost": 55, "casting_time": 30, "difficulty": "extreme"}
+    },
+    "spell_tiers": {
+        "basic_tier": {"levels": [0, 1, 2], "accessibility": "common", "learning_difficulty": "easy"},
+        "advanced_tier": {"levels": [3, 4, 5], "accessibility": "uncommon", "learning_difficulty": "hard"},
+        "master_tier": {"levels": [6, 7, 8], "accessibility": "rare", "learning_difficulty": "extreme"},
+        "legendary_tier": {"levels": [9], "accessibility": "unique", "learning_difficulty": "impossible"}
+    },
+    "level_requirements": {
+        "caster_level_requirements": {},
+        "skill_requirements": {},
+        "attribute_requirements": {},
+        "knowledge_requirements": {},
+        "experience_requirements": {}
+    },
+    "level_effects": {
+        "damage_scaling": {},
+        "duration_scaling": {},
+        "range_scaling": {},
+        "area_scaling": {},
+        "target_scaling": {}
+    },
+    "spell_progression": {
+        "spell_advancement": {},
+        "metamagic_options": {},
+        "spell_mastery": {},
+        "spell_specialization": {},
+        "spell_innovation": {}
+    },
+    "level_restrictions": {
+        "daily_spell_limits": {},
+        "preparation_requirements": {},
+        "component_requirements": {},
+        "environmental_requirements": {},
+        "moral_restrictions": {}
+    }
+}

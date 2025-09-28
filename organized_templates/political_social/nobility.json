@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "noble_titles": {
+        "title_hierarchy": ["emperor", "king", "duke", "marquis", "earl", "viscount", "baron", "knight"],
+        "current_title": "commoner",
+        "inherited_title": false,
+        "title_privileges": {},
+        "title_responsibilities": {}
+    },
+    "noble_hierarchy": {
+        "feudal_system": true,
+        "vassalage_relationships": {},
+        "liege_lord": null,
+        "vassals": [],
+        "feudal_obligations": []
+    },
+    "noble_privileges": {
+        "land_ownership": 0,
+        "tax_exemptions": [],
+        "legal_privileges": [],
+        "social_privileges": [],
+        "economic_privileges": []
+    },
+    "noble_responsibilities": {
+        "military_service": false,
+        "tax_collection": false,
+        "law_enforcement": false,
+        "land_management": false,
+        "vassal_protection": false
+    },
+    "court_life": {
+        "court_attendance": false,
+        "court_position": "none",
+        "court_influence": 0,
+        "court_ceremonies": [],
+        "court_etiquette": 0
+    },
+    "noble_education": {
+        "classical_education": false,
+        "martial_training": false,
+        "diplomatic_training": false,
+        "cultural_refinement": 0,
+        "language_skills": []
+    },
+    "noble_wealth": {
+        "land_holdings": [],
+        "income_sources": [],
+        "wealth_level": "moderate",
+        "financial_obligations": [],
+        "inheritance_rights": []
+    },
+    "political_influence": {
+        "political_power": 0,
+        "voting_rights": false,
+        "advisory_roles": [],
+        "diplomatic_immunity": false,
+        "succession_rights": false
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "formal_agreements": {
+        "contract_type": "service",
+        "contract_status": "draft",
+        "contract_duration": 30,
+        "contract_value": 1000,
+        "enforcement_method": "legal"
+    },
+    "contract_parties": {
+        "primary_contractor": null,
+        "secondary_contractor": null,
+        "witnesses": [],
+        "guarantors": [],
+        "mediators": []
+    },
+    "contract_terms": {
+        "service_requirements": [],
+        "payment_terms": {},
+        "delivery_schedule": {},
+        "quality_standards": {},
+        "performance_metrics": {}
+    },
+    "contract_conditions": {
+        "fulfillment_conditions": [],
+        "termination_conditions": [],
+        "renewal_conditions": [],
+        "modification_conditions": [],
+        "dispute_conditions": []
+    },
+    "contract_enforcement": {
+        "legal_binding": true,
+        "magical_binding": false,
+        "divine_binding": false,
+        "social_binding": true,
+        "economic_binding": true
+    },
+    "contract_penalties": {
+        "breach_penalties": {},
+        "late_penalties": {},
+        "quality_penalties": {},
+        "cancellation_penalties": {},
+        "non_performance_penalties": {}
+    },
+    "contract_benefits": {
+        "completion_bonuses": {},
+        "early_completion": {},
+        "quality_bonuses": {},
+        "loyalty_rewards": {},
+        "referral_bonuses": {}
+    },
+    "contract_management": {
+        "progress_tracking": {},
+        "milestone_monitoring": [],
+        "communication_protocols": [],
+        "change_management": [],
+        "risk_management": []
+    }
+}

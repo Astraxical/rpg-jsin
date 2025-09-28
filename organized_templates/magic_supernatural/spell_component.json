@@ -1,0 +1,115 @@
+{
+    "identity": {"$template": "$identity"},
+    "component_requirements": {
+        "verbal_components": {
+            "required": false,
+            "language": {
+                "$options": ["common", "arcane", "divine", "elemental", "draconic", "celestial", "infernal", "primordial"],
+                "$default": "arcane"
+            },
+            "volume_level": {
+                "$options": ["whisper", "normal", "loud", "shout", "thunderous"],
+                "$default": "normal"
+            },
+            "pronunciation_difficulty": {
+                "$options": ["trivial", "easy", "moderate", "hard", "extreme", "impossible"],
+                "$default": "moderate"
+            }
+        },
+        "somatic_components": {
+            "required": false,
+            "gesture_complexity": {
+                "$options": ["simple", "moderate", "complex", "intricate", "impossible"],
+                "$default": "moderate"
+            },
+            "hands_required": 1,
+            "movement_precision": {
+                "$options": ["rough", "approximate", "precise", "exact", "perfect"],
+                "$default": "precise"
+            },
+            "gesture_duration": 3
+        },
+        "material_components": {
+            "required": false,
+            "component_list": [],
+            "component_cost": 0,
+            "component_rarity": {
+                "$options": ["common", "uncommon", "rare", "very_rare", "legendary", "artifact"],
+                "$default": "common"
+            },
+            "consumed_on_casting": false
+        }
+    },
+    "component_substitution": {
+        "verbal_substitutes": {
+            "silent_casting": false,
+            "telepathic_casting": false,
+            "written_incantation": false,
+            "musical_casting": false
+        },
+        "somatic_substitutes": {
+            "focus_item": false,
+            "mental_gestures": false,
+            "eye_movements": false,
+            "breath_patterns": false
+        },
+        "material_substitutes": {
+            "component_pouch": false,
+            "arcane_focus": false,
+            "divine_focus": false,
+            "natural_focus": false,
+            "artificial_substitutes": []
+        }
+    },
+    "component_enhancement": {
+        "superior_components": {
+            "enhanced_power": 1.0,
+            "improved_accuracy": 1.0,
+            "extended_duration": 1.0,
+            "reduced_casting_time": 1.0
+        },
+        "rare_components": {
+            "unique_effects": [],
+            "power_amplification": 1.0,
+            "special_properties": [],
+            "legendary_enhancements": []
+        }
+    },
+    "component_preparation": {
+        "preparation_time": 0,
+        "preparation_requirements": [],
+        "storage_conditions": {
+            "$options": ["normal", "cool_dry", "magical_preservation", "special_container", "living_storage"],
+            "$default": "normal"
+        },
+        "shelf_life": 365,
+        "preparation_skill": 0
+    },
+    "component_acquisition": {
+        "acquisition_methods": [],
+        "source_locations": [],
+        "harvest_timing": {
+            "$options": ["anytime", "seasonal", "lunar_phase", "celestial_event", "magical_confluence"],
+            "$default": "anytime"
+        },
+        "acquisition_difficulty": {
+            "$options": ["trivial", "easy", "moderate", "hard", "extreme", "impossible"],
+            "$default": "moderate"
+        },
+        "legal_restrictions": []
+    },
+    "component_effects": {
+        "spell_modification": {
+            "power_scaling": 1.0,
+            "range_modification": 1.0,
+            "duration_change": 1.0,
+            "area_adjustment": 1.0
+        },
+        "side_effects": {
+            "beneficial_effects": [],
+            "negative_effects": [],
+            "random_effects": [],
+            "environmental_effects": []
+        }
+    }
+}

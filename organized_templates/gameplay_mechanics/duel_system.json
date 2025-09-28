@@ -1,0 +1,59 @@
+{
+    "identity": {"$template": "$identity"},
+    "formal_combat": {
+        "duel_type": "honor_duel",
+        "duel_status": "none",
+        "challenge_issued": false,
+        "challenge_accepted": false,
+        "duel_scheduled": false
+    },
+    "duel_participants": {
+        "challenger": null,
+        "challenged": null,
+        "seconds": [],
+        "witnesses": [],
+        "officials": []
+    },
+    "duel_rules": {
+        "weapon_choice": "swords",
+        "armor_allowed": false,
+        "magic_allowed": false,
+        "victory_conditions": ["first_blood", "surrender", "incapacitation"],
+        "death_allowed": false
+    },
+    "duel_preparation": {
+        "preparation_time": 24,
+        "training_allowed": true,
+        "equipment_inspection": true,
+        "medical_preparation": true,
+        "spiritual_preparation": false
+    },
+    "duel_conduct": {
+        "formal_ceremony": true,
+        "honor_codes": [],
+        "referee_present": true,
+        "spectators_allowed": true,
+        "betting_allowed": false
+    },
+    "duel_outcomes": {
+        "victory_conditions": {},
+        "defeat_consequences": {},
+        "honor_restoration": {},
+        "reputation_effects": {},
+        "legal_consequences": []
+    },
+    "duel_aftermath": {
+        "medical_treatment": true,
+        "honor_satisfaction": false,
+        "grudge_resolution": false,
+        "social_reconciliation": false,
+        "ongoing_consequences": []
+    },
+    "duel_culture": {
+        "cultural_acceptance": 60,
+        "legal_status": "regulated",
+        "social_pressure": 40,
+        "honor_importance": 80,
+        "alternative_resolutions": []
+    }
+}

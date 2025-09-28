@@ -1,0 +1,63 @@
+{
+    "identity": {"$template": "$identity"},
+    "daily_routines": {
+        "wake_time": 6,
+        "sleep_time": 22,
+        "work_schedule": {
+            "start_time": 8,
+            "end_time": 17,
+            "break_times": [12],
+            "work_location": "unknown",
+            "work_type": "unknown"
+        },
+        "meal_times": {
+            "breakfast": 7,
+            "lunch": 12,
+            "dinner": 18,
+            "meal_locations": {},
+            "dietary_preferences": []
+        }
+    },
+    "weekly_patterns": {
+        "work_days": ["monday", "tuesday", "wednesday", "thursday", "friday"],
+        "rest_days": ["saturday", "sunday"],
+        "weekly_activities": {},
+        "social_events": {},
+        "recurring_appointments": []
+    },
+    "seasonal_variations": {
+        "seasonal_schedules": {},
+        "holiday_schedules": {},
+        "weather_adaptations": {},
+        "seasonal_activities": {},
+        "migration_patterns": []
+    },
+    "schedule_flexibility": {
+        "routine_adherence": 80,
+        "spontaneity_level": 20,
+        "schedule_disruption_tolerance": 50,
+        "adaptation_speed": 60,
+        "emergency_response": 90
+    },
+    "activity_priorities": {
+        "survival_needs": 100,
+        "work_obligations": 80,
+        "social_commitments": 60,
+        "personal_interests": 40,
+        "leisure_activities": 20
+    },
+    "location_preferences": {
+        "preferred_locations": [],
+        "avoided_locations": [],
+        "comfort_zones": [],
+        "exploration_tendency": 30,
+        "territorial_behavior": 50
+    },
+    "schedule_interactions": {
+        "group_activities": [],
+        "synchronized_schedules": {},
+        "schedule_conflicts": [],
+        "coordination_ability": 60,
+        "social_obligations": []
+    }
+}

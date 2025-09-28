@@ -1,0 +1,75 @@
+{
+    "identity": {"$template": "$identity"},
+    "market_structure": {
+        "market_type": {
+            "$options": ["basic", "advanced", "magical", "guild_based", "commodity_focused", "international"],
+            "$default": "basic"
+        },
+        "trading_mechanism": {
+            "$options": ["auction", "continuous", "call_market", "negotiated", "magical_binding"],
+            "$default": "auction"
+        },
+        "market_hours": {"open": 9, "close": 16},
+        "trading_days": ["monday", "tuesday", "wednesday", "thursday", "friday"],
+        "market_regulation": {
+            "$options": ["minimal", "moderate", "strict", "guild_controlled", "government_controlled", "self_regulated"],
+            "$default": "minimal"
+        }
+    },
+    "listed_securities": {
+        "company_shares": [],
+        "government_bonds": [],
+        "commodity_futures": [],
+        "magical_contracts": [],
+        "guild_securities": []
+    },
+    "market_participants": {
+        "individual_investors": 0,
+        "institutional_investors": 0,
+        "market_makers": 0,
+        "speculators": 0,
+        "arbitrageurs": 0
+    },
+    "trading_systems": {
+        "order_types": ["market", "limit"],
+        "settlement_period": 3,
+        "clearing_mechanism": "central",
+        "transaction_costs": 0.01,
+        "minimum_trade_size": 1
+    },
+    "market_indices": {
+        "main_index": {"value": 1000, "change": 0, "volatility": 0.15},
+        "sector_indices": {
+            "agriculture": {"value": 800, "change": 0, "volatility": 0.12},
+            "mining": {"value": 1200, "change": 0, "volatility": 0.25},
+            "crafting": {"value": 900, "change": 0, "volatility": 0.18},
+            "trade": {"value": 1100, "change": 0, "volatility": 0.15},
+            "magical_services": {"value": 1500, "change": 0, "volatility": 0.30},
+            "transportation": {"value": 700, "change": 0, "volatility": 0.20},
+            "real_estate": {"value": 600, "change": 0, "volatility": 0.08}
+        },
+        "commodity_index": {"value": 500, "change": 0, "volatility": 0.2},
+        "bond_index": {"value": 200, "change": 0, "volatility": 0.05}
+    },
+    "market_data": {
+        "daily_volume": 0,
+        "market_capitalization": 0,
+        "price_earnings_ratio": 15,
+        "dividend_yield": 0.03,
+        "volatility_index": 0.15
+    },
+    "investment_services": {
+        "brokerage_services": [],
+        "investment_advice": false,
+        "portfolio_management": false,
+        "research_services": false,
+        "custody_services": true
+    },
+    "market_risks": {
+        "market_risk": 0.15,
+        "liquidity_risk": 0.1,
+        "credit_risk": 0.05,
+        "operational_risk": 0.02,
+        "regulatory_risk": 0.03
+    }
+}

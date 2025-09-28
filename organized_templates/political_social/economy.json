@@ -1,0 +1,57 @@
+{
+    "identity": {"$template": "$identity"},
+    "economic_systems": {
+        "economic_model": "mixed",
+        "market_freedom": 70,
+        "government_intervention": 30,
+        "trade_openness": 80,
+        "economic_stability": 75
+    },
+    "trade_routes": {
+        "domestic_trade": {},
+        "international_trade": {},
+        "trade_agreements": [],
+        "trade_barriers": {},
+        "trade_volume": 0
+    },
+    "currency_system": {
+        "primary_currency": "gold",
+        "exchange_rates": {},
+        "inflation_rate": 0.02,
+        "monetary_policy": "stable",
+        "banking_system": "basic"
+    },
+    "economic_indicators": {
+        "gdp": 0,
+        "unemployment_rate": 0.05,
+        "poverty_rate": 0.1,
+        "wealth_distribution": "moderate_inequality",
+        "economic_growth": 0.03
+    },
+    "industries": {
+        "primary_sector": {"agriculture": 30, "mining": 15, "forestry": 10},
+        "secondary_sector": {"manufacturing": 25, "construction": 10, "crafting": 20},
+        "tertiary_sector": {"services": 40, "trade": 30, "finance": 15, "magic": 15}
+    },
+    "labor_market": {
+        "labor_force": 0,
+        "skill_levels": {},
+        "wage_levels": {},
+        "working_conditions": "fair",
+        "labor_rights": []
+    },
+    "economic_policies": {
+        "fiscal_policy": "balanced",
+        "taxation_policy": "progressive",
+        "trade_policy": "free_trade",
+        "monetary_policy": "stable",
+        "development_policy": "sustainable"
+    },
+    "economic_challenges": {
+        "resource_scarcity": [],
+        "market_failures": [],
+        "economic_crises": [],
+        "external_shocks": [],
+        "structural_problems": []
+    }
+}

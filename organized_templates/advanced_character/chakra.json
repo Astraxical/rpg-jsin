@@ -66,15 +66,60 @@
     },
     "power_flow": {
         "energy_flow_rate": 1.0,
-        "flow_direction": "upward",
+        "flow_direction": {
+            "$options": ["upward", "downward", "circular", "spiral", "blocked", "chaotic"],
+            "$default": "upward"
+        },
         "flow_blockages": [],
         "flow_enhancement": [],
         "kundalini_awakening": false
     },
     "chakra_abilities": {
         "unlocked_abilities": [],
-        "ability_strength": {},
-        "ability_mastery": {},
+        "ability_strength": {
+            "root_abilities": {
+                "earth_manipulation": 0,
+                "physical_enhancement": 0,
+                "grounding_others": 0
+            },
+            "sacral_abilities": {
+                "emotional_influence": 0,
+                "creative_inspiration": 0,
+                "water_affinity": 0
+            },
+            "solar_abilities": {
+                "fire_control": 0,
+                "confidence_projection": 0,
+                "energy_manipulation": 0
+            },
+            "heart_abilities": {
+                "empathic_connection": 0,
+                "healing_touch": 0,
+                "love_projection": 0
+            },
+            "throat_abilities": {
+                "truth_detection": 0,
+                "persuasive_speech": 0,
+                "sound_manipulation": 0
+            },
+            "third_eye_abilities": {
+                "clairvoyance": 0,
+                "precognition": 0,
+                "aura_sight": 0
+            },
+            "crown_abilities": {
+                "divine_connection": 0,
+                "cosmic_awareness": 0,
+                "transcendence": 0
+            }
+        },
+        "ability_mastery": {
+            "beginner": 0,
+            "intermediate": 0,
+            "advanced": 0,
+            "master": 0,
+            "transcendent": 0
+        },
         "forbidden_abilities": []
     }
 }

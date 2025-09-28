@@ -1,0 +1,77 @@
+{
+    "identity": {"$template": "$identity"},
+    "bridge_structure": {
+        "bridge_type": {
+            "$options": ["stone_arch", "wooden_beam", "rope_suspension", "drawbridge", "pontoon", "magical_energy", "living_tree", "ice_bridge"],
+            "$default": "stone_arch"
+        },
+        "bridge_length": 50,
+        "bridge_width": 5,
+        "load_capacity": 1000,
+        "construction_material": {
+            "$options": ["stone", "wood", "iron", "steel", "rope", "magical_crystal", "living_wood", "bone", "ice", "composite"],
+            "$default": "stone"
+        }
+    },
+    "crossing_points": {
+        "water_crossings": {
+            "river_width": 30,
+            "water_depth": 5,
+            "current_strength": {
+                "$options": ["none", "weak", "moderate", "strong", "very_strong", "torrential"],
+                "$default": "moderate"
+            },
+            "seasonal_variations": true,
+            "flood_risk": 0.1
+        },
+        "land_crossings": {
+            "ravine_depth": 0,
+            "terrain_difficulty": "moderate",
+            "geological_stability": 90,
+            "weather_exposure": "high",
+            "maintenance_access": "difficult"
+        }
+    },
+    "bridge_construction": {
+        "construction_cost": 50000,
+        "construction_time": 365,
+        "required_materials": {"stone": 1000, "mortar": 200, "iron": 50},
+        "skilled_workers": 20,
+        "construction_challenges": []
+    },
+    "bridge_maintenance": {
+        "maintenance_frequency": 90,
+        "maintenance_cost": 500,
+        "structural_inspections": 30,
+        "repair_requirements": [],
+        "weather_damage": 0.05
+    },
+    "traffic_management": {
+        "weight_limits": 500,
+        "width_restrictions": 4,
+        "traffic_flow": "bidirectional",
+        "toll_collection": false,
+        "usage_monitoring": false
+    },
+    "bridge_safety": {
+        "safety_features": ["railings", "drainage"],
+        "accident_prevention": [],
+        "emergency_procedures": [],
+        "structural_integrity": 95,
+        "safety_inspections": 180
+    },
+    "strategic_importance": {
+        "military_value": "high",
+        "economic_importance": "moderate",
+        "trade_route_significance": "major",
+        "defensive_considerations": [],
+        "alternative_routes": []
+    },
+    "environmental_impact": {
+        "wildlife_disruption": "minimal",
+        "water_flow_impact": "none",
+        "landscape_integration": "good",
+        "environmental_mitigation": [],
+        "ecological_monitoring": false
+    }
+}

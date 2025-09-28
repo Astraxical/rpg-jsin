@@ -16,16 +16,28 @@
     },
     "dimensional_phenomena": {
         "dimensional_storms": {
-            "frequency": "rare",
-            "intensity": "moderate",
+            "frequency": {
+                "$options": ["never", "very_rare", "rare", "uncommon", "common", "frequent", "constant"],
+                "$default": "rare"
+            },
+            "intensity": {
+                "$options": ["negligible", "mild", "moderate", "strong", "severe", "catastrophic"],
+                "$default": "moderate"
+            },
             "duration": 60,
             "effects": ["reality_distortion", "magic_fluctuation"],
             "warning_signs": []
         },
         "reality_tears": {
-            "occurrence_rate": "very_rare",
+            "occurrence_rate": {
+                "$options": ["never", "very_rare", "rare", "uncommon", "common", "frequent"],
+                "$default": "very_rare"
+            },
             "size_range": [1, 10],
-            "stability": "unstable",
+            "stability": {
+                "$options": ["stable", "mostly_stable", "unstable", "highly_unstable", "chaotic", "collapsing"],
+                "$default": "unstable"
+            },
             "closure_time": 3600,
             "danger_level": "extreme"
         },
