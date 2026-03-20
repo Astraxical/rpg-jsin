@@ -7,13 +7,12 @@
         "HP": {"$template":"$amount"},
         "VIT": {"$template":"$amount"}
     },
-    "physical":
+    "physical": {
         "AGI": {"$template":"$amount"},
         "ATK": {"$template":"$amount"},
         "DEX": {"$template":"$amount"},
         "HP": {"$template":"$amount"},
         "VIT": {"$template":"$amount"}
-        
     },
     
     "INT": {"$template":"$amount"},
@@ -28,13 +27,12 @@
         "HP": {"$template":"$amount"},
         "VIT": {"$template":"$amount"}
     },
-    "physical":
+    "physical": {
         "AGI": {"$template":"$amount"},
         "ATK": {"$template":"$amount"},
         "DEX": {"$template":"$amount"},
         "HP": {"$template":"$amount"},
         "VIT": {"$template":"$amount"}
-        
     },
     
     "INT": {"$template":"$amount"},

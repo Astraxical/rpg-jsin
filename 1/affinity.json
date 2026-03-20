@@ -4,5 +4,5 @@
     "curse": false,
     "identity": {"$template":"$identity"},
     "data": [],
-    "core": {"$template":"$core"},
+    "core": {"$template":"$core"}
 }

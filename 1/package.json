@@ -1,7 +1,7 @@
 {
     "identity": {"$template":"$identity"},
     "from": "---",
-    "to": "---"
+    "to": "---",
     "description": ["---"],
     "expiration": 0,
     "obtain": false,

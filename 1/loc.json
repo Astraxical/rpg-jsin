@@ -27,7 +27,7 @@
             "pitch": 0,
             "yaw": 0
         },
-        "humidity": 0
+        "humidity": 0,
         "pressure": 0
     }
 }

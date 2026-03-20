@@ -1,7 +1,7 @@
 {
     "target": {
         "attacking": {"$template":"$identity"},
-        "defending": {"$template":"$identity"},
+        "defending": {"$template":"$identity"}
     },
     "emotion": {
         "happy": 0,

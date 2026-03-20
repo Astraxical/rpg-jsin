@@ -1,5 +1,5 @@
 {
-        "identity": {"$template":"$identity"}
+        "identity": {"$template":"$identity"},
         "rank": "---",
         "placement": "---",
         "completionrate": "avalable_after_5_quest",

@@ -1,0 +1,29 @@
+{
+    "keybinds": {
+        "movement": {
+            "forward": {"$keyboard": "w"},
+            "backward": {"$keyboard": "s"},
+            "strafe_left": {"$keyboard": "a"},
+            "strafe_right": {"$keyboard": "d"},
+            "sprint": {"$keyboard": "left_shift"},
+            "jump": {"$keyboard": "space"},
+            "crouch": {"$keyboard": "control"},
+            "duck": {"$keyboard": "control + left_alt"}
+        },
+        "combat": {
+            "attack": {
+                "primary": {"$mouse":"left"},
+                "secondary":{"$mouse":"right"}
+            },
+            "block": {"$mouse":"left"},
+            "dodge": {"$mouse":"right"}
+        },
+        "inventory": {
+            "openInventory": {"$keyboard": "B"},
+            "useItem": {"$keyboard": "E"},
+            "dropItem": {"$keyboard": "Q"},
+            "equipItem": {"$keyboard": "E"},
+            "inspectItem": {"$keyboard": "I"}
+        }
+    }
+}
